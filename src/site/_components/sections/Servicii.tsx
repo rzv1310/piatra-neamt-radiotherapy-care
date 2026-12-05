@@ -82,7 +82,7 @@ export function Servicii({ services }: { services: ServiceCard[] }) {
         data-plate-tone="page"
         className="servicii-sticky plate-card sticky isolate flex flex-col overflow-hidden rounded-[28px] border border-line bg-paper text-ink md:rounded-[32px]"
         style={{
-          top: "var(--top-inset)",
+          top: "calc(var(--top-inset) - 24px)", // same 24px lift as Plate
           height: "calc(var(--plate-vh) - var(--top-inset) - var(--gap))",
         }}
       >

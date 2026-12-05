@@ -41,6 +41,9 @@ type Props = {
  * is a transparent floating overlay, so a frozen tall plate's top is cut by
  * the viewport edge (normal scrolled-content look), never by a header bar.
  */
+/** Extra distance a card keeps scrolling before it pins and the next card covers it. */
+const STACK_LIFT = 24;
+
 export function Plate({
   children,
   tone = "page",
@@ -64,7 +67,7 @@ export function Plate({
       const visible = vh - topInset - gap; // a card's available height in the gutter
       // +1: a fill plate measures exactly `visible`; rounding must not flip it
       // into the tall branch.
-      setTopOffset(h > visible + 1 ? vh - gap - h : topInset);
+      setTopOffset((h > visible + 1 ? vh - gap - h : topInset) - STACK_LIFT);
     };
     update();
     const ro = new ResizeObserver(update);
