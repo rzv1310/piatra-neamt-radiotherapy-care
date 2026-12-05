@@ -8,7 +8,7 @@ import {
   type Variants,
 } from "motion/react";
 import { clinic } from "../../_lib/clinic";
-import { homeAnchors, primaryNav } from "../../_lib/nav";
+import { primaryNav } from "../../_lib/nav";
 
 const EASE = [0.2, 0.8, 0.2, 1] as const;
 
@@ -84,7 +84,7 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
       </div>
 
       <nav className="mx-auto flex w-full max-w-xl flex-col px-5 py-4 sm:px-8">
-        {[...primaryNav, ...homeAnchors].map((n) => (
+        {primaryNav.map((n) => (
           <motion.div key={n.href} variants={line}>
             <Link
               href={n.href}
