@@ -82,7 +82,7 @@ export function Hero() {
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
       <div ref={textRef} className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
-        <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
+        <div className="-mb-3 max-w-3xl max-md:-translate-y-[25px] sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
           <TextReveal
             as="h1"
             text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
