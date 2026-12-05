@@ -79,7 +79,7 @@ export function ContentPage(props: ContentPageProps) {
                   variant="outline"
                   strength={0.2}
                 >
-                  Sună · {clinic.contact.phone}
+                  Sună-mă · {clinic.contact.phone}
                 </MagneticButton>
               </div>
             </FadeIn>

@@ -141,7 +141,7 @@ export default function DoctorPage() {
                   variant="outline"
                   strength={0.2}
                 >
-                  Sună · {clinic.contact.phone}
+                  Sună-mă · {clinic.contact.phone}
                 </MagneticButton>
               </div>
             </FadeIn>

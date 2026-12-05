@@ -28,7 +28,7 @@ export function ContactCta() {
             href={`tel:${clinic.contact.phoneHref}`}
             variant="light"
           >
-            Sună · {clinic.contact.phone}
+            Sună-mă · {clinic.contact.phone}
             <ArrowIcon />
           </MagneticButton>
           <MagneticButton href="/contact" variant="outline" strength={0.2}>

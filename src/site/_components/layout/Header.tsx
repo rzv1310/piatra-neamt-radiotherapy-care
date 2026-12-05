@@ -98,7 +98,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href={`tel:${clinic.contact.phoneHref}`}
-            aria-label={`Sună la ${clinic.contact.phone}`}
+            aria-label={`Sună-mă la ${clinic.contact.phone}`}
             className={`inline-flex h-10 items-center gap-2 rounded-full px-3 text-[13px] font-semibold shadow-soft transition-colors sm:px-4 ${pillClass}`}
           >
             <PhoneGlyph />
