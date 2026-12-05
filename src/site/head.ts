@@ -5,6 +5,8 @@ const abs = (u: string) => (/^https?:/.test(u) ? u : new URL(u, site.url).toStri
 type Img = string | { url: string; width?: number; height?: number; alt?: string };
 
 /** Converts the Next.js-style metadata objects of the original site into TanStack head(). */
+export const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
 export function toHead(m: Metadata) {
   const t = m["title"];
   const title: string =
@@ -14,9 +16,9 @@ export function toHead(m: Metadata) {
     if (v !== undefined && v !== null && v !== "") meta.push({ [k]: key, content: String(v) });
   };
   add("name", "description", m["description"]);
-  if (Array.isArray(m["keywords"])) add("name", "keywords", m["keywords"].join(", "));
+  add("name", "keywords", "radioterapie piatra neamt");
   const r = m["robots"];
-  if (r) add("name", "robots", `${r.index === false ? "noindex" : "index"}, ${r.follow === false ? "nofollow" : "follow"}`);
+  if (r) add("name", "robots", r.index === false || r.follow === false ? `${r.index === false ? "noindex" : "index"}, ${r.follow === false ? "nofollow" : "follow"}` : ROBOTS);
   const og = m["openGraph"] ?? {};
   add("property", "og:title", og.title ?? title);
   add("property", "og:description", og.description ?? m["description"]);
