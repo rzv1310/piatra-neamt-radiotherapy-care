@@ -109,11 +109,11 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
 
       <motion.div
         variants={line}
-        className="mx-auto mt-auto flex w-full max-w-xl flex-col gap-3 px-5 py-6 sm:px-8"
+        className="mx-auto flex w-full max-w-xl flex-col gap-3 px-5 pt-4 pb-8 sm:px-8"
       >
         <a
           href={`tel:${clinic.contact.phoneHref}`}
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-3 text-sm font-semibold text-paper shadow-soft transition-colors hover:bg-teal-deep"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-teal-deep px-6 py-3 text-sm font-semibold text-paper shadow-soft transition-colors hover:bg-teal"
         >
           Sună-mă · {clinic.contact.phone}
         </a>
