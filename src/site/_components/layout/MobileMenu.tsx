@@ -128,7 +128,7 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
         onClick={() => setOpen(true)}
         aria-label="Deschide meniul"
         aria-expanded={open}
-        className={`grid h-10 w-10 place-items-center rounded-full shadow-soft transition-colors ${pillClass}`}
+        className={`grid h-10 w-10 place-items-center rounded-full shadow-soft transition-colors md:hidden ${pillClass}`}
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
           <path
