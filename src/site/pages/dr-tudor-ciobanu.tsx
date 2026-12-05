@@ -116,7 +116,7 @@ export default function DoctorPage() {
                           <a
                             href={r.href}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="nofollow noopener noreferrer"
                             className="text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal"
                           >
                             {r.value}

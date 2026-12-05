@@ -50,7 +50,7 @@ export function Footer() {
               <a href="https://www.instagram.com/dr.tudor.ciobanu/" target="_blank" rel="noopener noreferrer" className={`${fLink} ${underline}`}>
                 Instagram
               </a>
-              <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="noopener" className={`${fLink} ${underline}`}>
+              <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="nofollow noopener" className={`${fLink} ${underline}`}>
                 Profil Amethyst
               </a>
             </address>
