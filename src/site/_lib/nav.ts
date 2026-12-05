@@ -4,7 +4,7 @@ export const doctorPath = "/dr-tudor-ciobanu";
 export const primaryNav = [
   { href: "/servicii", label: "Tratamente" },
   { href: "/afectiuni", label: "Afecțiuni" },
-  { href: doctorPath, label: "Medicul" },
+  { href: doctorPath, label: "Medic" },
   { href: "/contact", label: "Contact" },
 ] as const;
 

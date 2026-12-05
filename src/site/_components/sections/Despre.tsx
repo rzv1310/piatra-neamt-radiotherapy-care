@@ -40,7 +40,7 @@ export function Despre() {
 
       <div className="lg:col-span-7">
         <FadeIn>
-          <Eyebrow index="03">Medicul</Eyebrow>
+          <Eyebrow index="03">Medic</Eyebrow>
           <SectionHeading className="mt-5 max-w-xl">
             Tratamentul are un plan. Tu ai un medic.
           </SectionHeading>
