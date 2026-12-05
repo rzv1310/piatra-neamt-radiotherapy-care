@@ -46,7 +46,7 @@ export const srs: ServiceCopy = {
     {
       heading: "Ziua tratamentului, pas cu pas",
       body: [
-        "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu ții post și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-ne dacă ai un stimulator cardiac sau alte dispozitive implantate.",
+        "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu există restricții alimentare și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-ne dacă ai un stimulator cardiac sau alte dispozitive implantate.",
       ],
       list: [
         "Te așezi pe masă în poziția de la simulare, iar masca se fixează în punctele ei.",

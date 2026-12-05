@@ -42,7 +42,7 @@ export const dibh: ServiceCopy = {
         "Nu ai nevoie de o capacitate pulmonară ieșită din comun, ci de un inspir constant, la fel de fiecare dată. Îl exersăm împreună înaintea CT-ului de simulare, fără grabă și fără cronometru în primele încercări. Cu cât exersezi mai mult acum, cu atât poziția va fi mai ușor de reprodus la fiecare ședință. Așa arată antrenamentul pe care ți-l propunem:",
       ],
       list: [
-        "Culcă-te pe spate și ridică brațele peste cap, exact ca pe masa de tratament.",
+        "Întinde-te pe spate și ridică brațele peste cap, exact ca pe masa de tratament.",
         "Inspiră lent pe nas, până simți pieptul plin, dar fără să forțezi la maximum.",
         "Ține aerul cu umerii relaxați, vreo douăzeci de secunde, numărând în gând.",
         "Expiră liniștit, respiră normal o jumătate de minut, apoi reia.",

@@ -21,7 +21,7 @@ export const radioterapiePaliativa: ServiceCopy = {
     {
       heading: "Radioterapia paliativă: scopul este calitatea vieții",
       body: [
-        "Un tratament paliativ nu urmărește dispariția bolii, ci înlăturarea lucrului care îți strică ziua. Reușita lui se măsoară altfel decât la o schemă curativă: nu printr-o imagine de control, ci prin cât de bine funcționezi. De aceea dozele sunt mai mici, volumele iradiate mai restrânse, iar tratamentul se încheie repede. Cuvântul „paliativ” sperie inutil: el descrie ținta iradierii, nu stadiul opțiunilor rămase. Iradierea se poate relua, iar tratamentul oncologic pe care îl urmezi merge mai departe.",
+        "Un tratament paliativ nu urmărește dispariția bolii, ci înlăturarea simptomului care îți afectează calitatea vieții. Reușita lui se măsoară altfel decât la o schemă curativă: nu printr-o imagine de control, ci prin cât de bine funcționezi. De aceea dozele sunt mai mici, volumele iradiate mai restrânse, iar tratamentul se încheie repede. Cuvântul „paliativ” sperie inutil: el descrie ținta iradierii, nu stadiul opțiunilor rămase. Iradierea se poate relua, iar tratamentul oncologic pe care îl urmezi merge mai departe.",
       ],
     },
     {

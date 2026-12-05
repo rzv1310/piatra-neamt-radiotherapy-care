@@ -22,7 +22,7 @@ export const radioterapieCurativa: ServiceCopy = {
       heading: "Ce înseamnă un tratament cu intenție curativă",
       body: [
         "„Curativă” nu este un cuvânt de încurajare, ci o decizie tehnică. Când echipa stabilește că scopul este vindecarea, se schimbă trei lucruri: doza totală urcă la nivelul necesar pentru distrugerea tuturor celulelor tumorale din regiune, marginile de siguranță se calculează mai strict, iar poziția ta se verifică imagistic înainte de fiecare ședință.",
-        "Doza totală nu se administrează dintr-o dată, ci în porții zilnice. Între ședințe, țesutul sănătos are timp să se refacă, în vreme ce celulele tumorale rămân în urmă cu reparațiile. De aici vine durata unei scheme curative — și de aici și importanța faptului că o parcurgi fără drumuri lungi în fiecare zi.",
+        "Doza totală nu se administrează dintr-o dată, ci în doze zilnice. Între ședințe, țesutul sănătos are timp să se refacă, în vreme ce celulele tumorale rămân în urmă cu reparațiile. De aici vine durata unei scheme curative — și de aici și importanța faptului că o parcurgi fără drumuri lungi în fiecare zi.",
       ],
     },
     {
@@ -46,7 +46,7 @@ export const radioterapieCurativa: ServiceCopy = {
     {
       heading: "Drumul tratamentului: consult, simulare CT, planificare, ședințe",
       body: [
-        "La consult, Dr. Tudor Ciobanu citește documentele pe care le aduci — biopsie, imagini, scrisori medicale — și îți spune limpede dacă radioterapia este indicată și cu ce scop. Dacă vii pentru o a doua opinie, comparăm recomandarea primită cu cea a echipei noastre și îți explicăm unde diferă. De aici, drumul are patru opriri:",
+        "La consult, Dr. Tudor Ciobanu citește documentele pe care le aduci — biopsie, imagini, scrisori medicale — și îți spune explicit dacă radioterapia este indicată și cu ce scop. Dacă vii pentru o a doua opinie, comparăm recomandarea primită cu cea a echipei noastre și îți explicăm unde diferă. De aici, drumul are patru opriri:",
       ],
       list: [
         "Simularea CT — te așezăm în poziția exactă de tratament, pregătim accesoriile de imobilizare și marcăm reperele pe piele.",
@@ -59,7 +59,7 @@ export const radioterapieCurativa: ServiceCopy = {
       heading: "Cât durează: numărul de ședințe și ritmul săptămânal",
       body: [
         "Ședințele se fac de luni până vineri, iar o vizită completă înseamnă în medie un sfert de oră: pregătirea și verificarea poziției durează mai mult decât iradierea. Numărul total diferă mult — unele scheme pentru prostată se încheie în cinci ședințe, la sân se folosesc frecvent scheme de aproximativ trei săptămâni, iar tumorile de cap și gât cer de regulă șase-șapte săptămâni.",
-        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de porții mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivim ora ședinței cu mijloacele de transport.",
+        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de doze mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivim ora ședinței cu mijloacele de transport.",
       ],
     },
     {

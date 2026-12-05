@@ -44,9 +44,9 @@ export const igrt: ServiceCopy = {
       ],
     },
     {
-      heading: "Tratamentele care nu se pot face fără IGRT",
+      heading: "Unde IGRT contează cel mai mult",
       body: [
-        "Pentru unele tratamente, verificarea imagistică nu este un plus de confort, ci o condiție de pornire: marja de siguranță este atât de mică, ori ținta se mișcă atât de mult, încât o abatere nedetectată ar schimba complet distribuția dozei. Sunt tratamentele la care nu pornim ședința fără o imagine proaspătă:",
+        "La noi, toate tratamentele se fac cu verificare imagistică IGRT (CBCT) înaintea fiecărei ședințe. Pentru unele, ea este esențială: marja de siguranță este foarte mică sau ținta se mișcă mult, iar o abatere nedetectată ar schimba complet distribuția dozei:",
       ],
       list: [
         "Radiochirurgia și stereotaxia (SRS, SRT/SBRT) — doze mari în una până la cinci ședințe, cu marje de câțiva milimetri.",
