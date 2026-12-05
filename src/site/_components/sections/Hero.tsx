@@ -6,6 +6,55 @@ import { photos } from "../../_lib/images";
 import { ArrowIcon } from "../ui/Button";
 import { MagneticButton } from "../ui/motion/MagneticButton";
 import { TextReveal } from "../ui/motion/TextReveal";
+import { useEffect, useRef } from "react";
+
+/** Vertical center of the doctor's head in the source photo, as a fraction of its height. */
+const HEAD_Y = 0.235;
+
+/**
+ * From 768px up, slides the photo vertically so the doctor's head sits level
+ * with the first line of the h1. Text layout varies with width, so this is
+ * measured rather than set per breakpoint.
+ */
+function useAlignHeadWithHeadline() {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const text = ref.current;
+    const box = text?.parentElement;
+    const img = box?.querySelector("img");
+    const h1 = text?.querySelector("h1");
+    if (!text || !box || !img || !h1) return;
+    const align = () => {
+      img.style.objectPosition = "";
+      text.style.paddingBottom = "";
+      if (window.innerWidth < 768 || !img.naturalWidth) return;
+      const c = img.getBoundingClientRect();
+      const scale = Math.max(c.width / img.naturalWidth, c.height / img.naturalHeight);
+      const overflow = img.naturalHeight * scale - c.height;
+      const lh = parseFloat(getComputedStyle(h1).lineHeight) || 0;
+      const target = h1.getBoundingClientRect().top - c.top + lh / 2;
+      const head = HEAD_Y * img.naturalHeight * scale;
+      const offset = overflow > 0 ? Math.min(Math.max(head - target, 0), overflow) : 0;
+      if (overflow > 0) img.style.objectPosition = `68% ${(offset / overflow) * 100}%`;
+      // Photo cannot slide far enough: lift the text block instead.
+      const lift = target - (head - offset);
+      if (lift > 0) {
+        const base = parseFloat(getComputedStyle(text).paddingBottom) || 0;
+        text.style.paddingBottom = `${base + lift}px`;
+      }
+    };
+    align();
+    img.addEventListener("load", align);
+    const ro = new ResizeObserver(align);
+    ro.observe(box);
+    ro.observe(h1);
+    return () => {
+      img.removeEventListener("load", align);
+      ro.disconnect();
+    };
+  }, []);
+  return ref;
+}
 
 /**
  * Full-bleed photo plate (hauskit archetype A): doctor portrait covers the
@@ -15,6 +64,7 @@ import { TextReveal } from "../ui/motion/TextReveal";
  * in front.
  */
 export function Hero() {
+  const textRef = useAlignHeadWithHeadline();
   return (
     <>
       <Image
@@ -31,7 +81,7 @@ export function Hero() {
       />
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
-      <div className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
+      <div ref={textRef} className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
         <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[52%] xl:max-w-3xl">
           <TextReveal
             as="h1"
