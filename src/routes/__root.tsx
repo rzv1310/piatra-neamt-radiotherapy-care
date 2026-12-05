@@ -14,6 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import SiteNotFound from "../site/pages/not-found";
 import { CookieConsent } from "../site/_components/layout/CookieConsent";
 import { Footer } from "../site/_components/layout/Footer";
+import { WhatsAppButton } from "../site/_components/layout/WhatsAppButton";
 import { HashScroll } from "../site/_components/layout/HashScroll";
 import { Header } from "../site/_components/layout/Header";
 import { Plate } from "../site/_components/layout/Plate";
@@ -141,6 +142,7 @@ function RootComponent() {
           <Footer />
         </Plate>
       </div>
+      <WhatsAppButton />
       <CookieConsent />
     </QueryClientProvider>
   );
