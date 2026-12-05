@@ -107,6 +107,21 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a href="https://reclamatiisal.anpc.ro/" target="_blank" rel="nofollow noopener noreferrer" className={`${fLink} ${underline}`}>
+                  ANPC-SAL
+                </a>
+              </li>
+              <li>
+                <a href="https://consumer-redress.ec.europa.eu/index_ro" target="_blank" rel="nofollow noopener noreferrer" className={`${fLink} ${underline}`}>
+                  ANPC-SOL
+                </a>
+              </li>
+              <li>
+                <a href="/sitemap.xml" className={`${fLink} ${underline}`}>
+                  Sitemap
+                </a>
+              </li>
             </ul>
           </div>
         </div>
