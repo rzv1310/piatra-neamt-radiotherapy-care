@@ -2,7 +2,7 @@ import { Facebook, Instagram } from "lucide-react";
 import Link from "../../next/link";
 import { clinic } from "../../_lib/clinic";
 import { conditions } from "../../_lib/conditions";
-import { homeAnchors, legalLinks, primaryNav } from "../../_lib/nav";
+import { legalLinks, primaryNav } from "../../_lib/nav";
 import { services } from "../../_lib/services";
 import { conditionPath, servicePath, site } from "../../_lib/site";
 import { Motif } from "../ui/Motif";
@@ -100,7 +100,7 @@ export function Footer() {
               Navigare
             </h3>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
-              {[...primaryNav, ...homeAnchors].map((n) => (
+              {primaryNav.map((n) => (
                 <li key={n.href}>
                   <Link href={n.href} className={`${fLink} ${underline}`}>
                     {n.label}
