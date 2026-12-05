@@ -23,7 +23,7 @@ export function Hero() {
         fill
         priority
         sizes="100vw"
-        className="absolute inset-0 object-cover object-[68%_28%]"
+        className="absolute inset-0 object-cover object-[68%_15%] [@media(max-height:760px)]:object-[68%_0%]"
       />
       <div
         aria-hidden
@@ -32,7 +32,7 @@ export function Hero() {
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
       <div className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
-        <div className="-mb-3 max-w-3xl sm:-mb-2">
+        <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[52%] xl:max-w-3xl">
           <TextReveal
             as="h1"
             text="Radioterapie în Piatra Neamț cu Dr. Tudor Ciobanu."

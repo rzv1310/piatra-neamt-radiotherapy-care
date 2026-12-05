@@ -105,8 +105,14 @@ body {
     --plate-vh: min(100svh, 1100px);
   }
 }
+@media (min-width: 768px) and (max-height: 760px) {
+  :root {
+    --gap: 20px;
+    --top-inset: 92px;
+  }
+}
 .plate-fill {
-  min-height: calc(var(--plate-vh) - var(--top-inset) - var(--gap));
+  min-height: max(520px, calc(var(--plate-vh) - var(--top-inset) - var(--gap)));
 }
 /* Soft warm shadow so a card's edge reads against the one stacking beneath it. */
 .plate-card {
