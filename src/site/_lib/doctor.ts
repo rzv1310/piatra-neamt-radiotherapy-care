@@ -31,9 +31,9 @@ export const doctor = {
    * public profile facts.
    */
   approach: [
-    "Înainte de planificare, analizăm în detaliu diagnosticul, contextul clinic și așteptările tale. Niciun plan nu seamănă cu altul, pentru că niciun pacient nu seamănă cu altul.",
-    "Planurile sunt individualizate și elaborate împreună cu fizicienii medicali și cu medicul oncolog curant, conform protocoalelor internaționale.",
-    "Întrebările tale își au locul în fiecare etapă: la consult, la simulare și la fiecare ședință de tratament.",
+    "Consultația începe cu analiza diagnosticului și a contextului clinic. Discutăm despre așteptările tale înainte de a stabili planul de radioterapie.",
+    "Pentru planificare, colaborez cu fizicienii medicali și cu medicul oncolog curant. Tratamentul este adaptat cazului tău, conform protocoalelor internaționale.",
+    "La consultație, la simulare și pe parcursul ședințelor, discutăm întrebările care apar despre tratamentul tău.",
   ],
   credentials: {
     specialistSince: 2021,

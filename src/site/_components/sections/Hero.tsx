@@ -34,12 +34,13 @@ export function Hero() {
         <div className="-mb-3 max-w-3xl sm:-mb-2">
           <TextReveal
             as="h1"
-            text="Radioterapie în Piatra Neamț, aproape de casă și pe înțelesul tău."
+            text="Radioterapie în Piatra Neamț cu Dr. Tudor Ciobanu."
             className="font-serif text-[clamp(2.25rem,1.4rem+3.2vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
           />
           <p className="mt-5 max-w-xl text-[17px] leading-7 text-paper/85 sm:text-[18px]">
-            {doctor.name} te însoțește de la primul consult până la ultima
-            ședință: fiecare etapă, explicată clar și fără grabă.
+            Consultația, planificarea și ședințele de radioterapie sunt etapele
+            îngrijirii tale. Discută cu {doctor.name} despre diagnosticul tău și
+            opțiunile de tratament.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">

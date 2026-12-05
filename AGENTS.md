@@ -34,3 +34,4 @@ use the editor.
 - `src/site/next/` shims next/link, next/image, next/navigation and the Metadata type; `src/site/head.ts` turns metadata objects into head(). Why: content files stay unchanged from the original.
 - tsconfig has noUncheckedIndexedAccess, noPropertyAccessFromIndexSignature and exactOptionalPropertyTypes off. Why: the ported code was written without them.
 - The contact form posts to `/__forms.html` (Netlify Forms) on purpose; the user chose to keep it. Why: the site is meant to be hosted on Netlify.
+- Sitemap review dates come only from page-specific content metadata; run `bun scripts/update-sitemap.ts` to synchronize dates in the existing public XML. Why: generic site dates do not establish a page review date.

@@ -529,7 +529,7 @@ export function jsonLdLegal(currentPath: string, currentTitle: string) {
 
 export type RouteEntry = {
   path: string;
-  lastModified: string;
+  lastModified?: string;
   priority: number;
   changeFrequency: "weekly" | "monthly" | "yearly";
   images?: string[];
@@ -545,21 +545,19 @@ export function sitemapEntries(): RouteEntry[] {
   return [
     {
       path: "/",
-      lastModified: SITE_LASTMOD,
       priority: 1,
       changeFrequency: "monthly",
       images: [photos.doctorHero, photos.doctorPortrait],
     },
-    { path: "/servicii", lastModified: SITE_LASTMOD, priority: 0.9, changeFrequency: "monthly" },
-    { path: "/afectiuni", lastModified: SITE_LASTMOD, priority: 0.9, changeFrequency: "monthly" },
+    { path: "/servicii", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/afectiuni", priority: 0.9, changeFrequency: "monthly" },
     {
       path: doctorPath,
-      lastModified: SITE_LASTMOD,
       priority: 0.7,
       changeFrequency: "monthly",
       images: [photos.doctorPortrait],
     },
-    { path: "/contact", lastModified: SITE_LASTMOD, priority: 0.7, changeFrequency: "yearly" },
+    { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
     ...services.map((s) => ({
       path: servicePath(s.slug),
       lastModified: s.lastReviewed,
@@ -576,7 +574,6 @@ export function sitemapEntries(): RouteEntry[] {
     ...(LEGAL_INDEXABLE
       ? legal.map((path) => ({
           path,
-          lastModified: LEGAL_LASTMOD,
           priority: 0.3,
           changeFrequency: "yearly" as const,
         }))
