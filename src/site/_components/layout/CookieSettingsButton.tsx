@@ -5,7 +5,7 @@ export function CookieSettingsButton() {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event("consent:reopen"))}
-      className="transition-colors hover:text-paper"
+      className="transition-colors hover:text-ink"
     >
       Cookies
     </button>

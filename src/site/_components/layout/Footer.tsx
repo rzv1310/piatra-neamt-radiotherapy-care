@@ -1,3 +1,4 @@
+import { Facebook, Instagram } from "lucide-react";
 import Link from "../../next/link";
 import { clinic } from "../../_lib/clinic";
 import { conditions } from "../../_lib/conditions";
@@ -9,29 +10,29 @@ import { CookieSettingsButton } from "./CookieSettingsButton";
 
 
 const fLink =
-  "group relative inline-flex w-fit items-center text-paper/72 transition-colors hover:text-paper";
+  "group relative inline-flex w-fit items-center text-muted transition-colors hover:text-ink";
 const underline =
-  "after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-teal-soft after:transition-transform after:duration-300 group-hover:after:scale-x-100";
+  "after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-teal-deep after:transition-transform after:duration-300 group-hover:after:scale-x-100";
 
 export function Footer() {
   return (
-    <footer className="relative w-full text-paper">
-      <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 text-teal-soft opacity-[0.07]">
+    <footer className="relative w-full text-ink">
+      <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 text-teal-deep opacity-[0.07]">
         <Motif className="spin-slow h-full w-full" />
       </div>
 
       <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 pb-10 sm:px-8 sm:pt-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-[30px] leading-none text-paper">
+            <p className="font-serif text-[30px] leading-none text-ink">
               Radioterapie{" "}
-              <span className="text-teal-soft">Piatra Neamț</span>
+              <span className="text-teal-deep">Piatra Neamț</span>
             </p>
-            <p className="mt-4 max-w-xs text-[14px] leading-6 text-paper/72">
+            <p className="mt-4 max-w-xs text-[14px] leading-6 text-muted">
               Radioterapie oncologică modernă, planificată individual pentru
               fiecare pacient.
             </p>
-            <address className="mt-6 flex flex-col gap-2 not-italic text-[14px] text-paper/72">
+            <address className="mt-6 flex flex-col gap-2 not-italic text-[14px] text-muted">
               <span>
                 {clinic.street}, {clinic.postalCode} {clinic.locality}
               </span>
@@ -44,12 +45,14 @@ export function Footer() {
               <span>
                 {clinic.hours.days} {clinic.hours.time}
               </span>
-              <a href="https://www.facebook.com/tudor.ciobanu.3" target="_blank" rel="noopener noreferrer" className={`${fLink} ${underline}`}>
-                Facebook
-              </a>
-              <a href="https://www.instagram.com/dr.tudor.ciobanu/" target="_blank" rel="noopener noreferrer" className={`${fLink} ${underline}`}>
-                Instagram
-              </a>
+              <span className="flex items-center gap-4">
+                <a href="https://www.facebook.com/tudor.ciobanu.3" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted transition-colors hover:text-ink">
+                  <Facebook size={20} strokeWidth={1.75} aria-hidden />
+                </a>
+                <a href="https://www.instagram.com/dr.tudor.ciobanu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted transition-colors hover:text-ink">
+                  <Instagram size={20} strokeWidth={1.75} aria-hidden />
+                </a>
+              </span>
               <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="nofollow noopener" className={`${fLink} ${underline}`}>
                 Profil Amethyst
               </a>
@@ -57,8 +60,8 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-soft">
-              <Link href="/servicii" className="transition-colors hover:text-paper">
+            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
+              <Link href="/servicii" className="transition-colors hover:text-ink">
                 Tratamente
               </Link>
             </p>
@@ -74,8 +77,8 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-soft">
-              <Link href="/afectiuni" className="transition-colors hover:text-paper">
+            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
+              <Link href="/afectiuni" className="transition-colors hover:text-ink">
                 Afecțiuni
               </Link>
             </p>
@@ -91,7 +94,7 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-soft">
+            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
               Navigare
             </p>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
@@ -107,12 +110,12 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="relative border-t border-paper/14">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-4 px-5 py-6 text-[12px] text-paper/62 sm:flex-row sm:justify-between sm:px-8">
+      <div className="relative border-t border-teal-deep/30">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-4 px-5 py-6 text-[12px] text-muted sm:flex-row sm:justify-between sm:px-8">
           <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             {legalLinks.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="transition-colors hover:text-paper">
+                <Link href={l.href} className="transition-colors hover:text-ink">
                   {l.label}
                 </Link>
               </li>

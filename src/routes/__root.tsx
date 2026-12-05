@@ -137,7 +137,7 @@ function RootComponent() {
         <Outlet />
       </main>
       <div className="relative p-[var(--gap)]">
-        <Plate tone="dark" fill={false}>
+        <Plate tone="sand" fill={false} className="border-teal-deep!">
           <Footer />
         </Plate>
       </div>
