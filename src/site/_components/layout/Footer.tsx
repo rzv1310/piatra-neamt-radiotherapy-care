@@ -24,10 +24,10 @@ export function Footer() {
       <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 pb-10 sm:px-8 sm:pt-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-[30px] leading-none text-ink">
+            <h2 className="font-serif text-[22px] leading-none text-ink">
               Radioterapie{" "}
               <span className="text-teal-deep">Piatra Neamț</span>
-            </p>
+            </h2>
             <p className="mt-4 max-w-xs text-[14px] leading-6 text-muted">
               Radioterapie oncologică modernă, planificată individual pentru
               fiecare pacient.
@@ -60,11 +60,11 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
+            <h3 className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
               <Link href="/servicii" className="transition-colors hover:text-ink">
                 Tratamente
               </Link>
-            </p>
+            </h3>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
               {services.map((s) => (
                 <li key={s.slug}>
@@ -77,11 +77,11 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
+            <h3 className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
               <Link href="/afectiuni" className="transition-colors hover:text-ink">
                 Afecțiuni
               </Link>
-            </p>
+            </h3>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
               {conditions.map((c) => (
                 <li key={c.slug}>
@@ -94,9 +94,9 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
+            <h3 className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal-deep">
               Navigare
-            </p>
+            </h3>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
               {[...primaryNav, ...homeAnchors].map((n) => (
                 <li key={n.href}>
