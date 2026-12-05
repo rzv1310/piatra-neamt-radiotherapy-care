@@ -40,9 +40,7 @@ export function Hero() {
           />
           <p className="mt-5 max-w-xl text-[17px] leading-7 text-paper/85 sm:text-[18px]">
             Consultația, planificarea și ședințele de radioterapie sunt etapele
-            îngrijirii tale. Discută cu{" "}
-            <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link>{" "}
-            despre diagnosticul tău și{" "}
+            îngrijirii tale. Discută direct cu mine despre diagnostic și{" "}
             <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiunile de tratament</Link>.
           </p>
 
@@ -57,7 +55,7 @@ export function Hero() {
           </div>
 
           <p className="mt-6 text-[13px] leading-5 text-paper/70">
-            {doctor.name} · {doctor.title} · {clinic.hours.days}{" "}
+            <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link> · {doctor.title} · {clinic.hours.days}{" "}
             {clinic.hours.time}
           </p>
         </div>
