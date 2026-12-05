@@ -37,3 +37,4 @@ use the editor.
 - Sitemap review dates come only from page-specific content metadata; run `bun scripts/update-sitemap.ts` to synchronize dates in the existing public XML. Why: generic site dates do not establish a page review date.
 - Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Why: the user wants no AI-looking typography.
 - Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.
+- Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.
