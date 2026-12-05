@@ -34,10 +34,11 @@ export function HashScroll() {
       if (!wrapper) return null;
 
       const gap = px("--gap", 14);
+      const stackGap = px("--stack-gap", gap);
       const children = Array.from(main.children) as HTMLElement[];
       const idx = children.indexOf(wrapper);
       let y = 0;
-      for (let j = 0; j < idx; j++) y += children[j].offsetHeight + gap;
+      for (let j = 0; j < idx; j++) y += children[j].offsetHeight + stackGap;
       const mainTop = main.getBoundingClientRect().top + window.scrollY;
       const padTop = parseFloat(getComputedStyle(main).paddingTop) || gap;
       return mainTop + padTop + y;

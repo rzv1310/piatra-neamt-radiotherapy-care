@@ -92,6 +92,8 @@ body {
    so the next card slides up and fully covers it. */
 :root {
   --gap: 14px;
+  /* Vertical white space between stacked cards. */
+  --stack-gap: 24px;
   /* Where pinned cards stop: just below the solid header bar. */
   --top-inset: 87px;
   /* Cap viewport height so tall headless crawler viewports (e.g. Googlebot's
@@ -101,6 +103,7 @@ body {
 @media (min-width: 768px) {
   :root {
     --gap: 48px;
+    --stack-gap: 64px;
     --top-inset: 121px;
     --plate-vh: min(100svh, 1100px);
   }
