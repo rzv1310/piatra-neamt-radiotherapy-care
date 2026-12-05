@@ -82,11 +82,11 @@ export function Hero() {
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
       <div ref={textRef} className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
-        <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[52%] xl:max-w-3xl">
+        <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
           <TextReveal
             as="h1"
-            text="Radioterapie în Piatra Neamț cu Dr. Tudor Ciobanu."
-            className="font-serif text-[clamp(2.25rem,1.4rem+3.2vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
+            text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
+            className="font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
           />
           <p className="mt-5 max-w-xl text-[17px] leading-7 text-paper/85 sm:text-[18px]">
             Consultația, planificarea și ședințele de radioterapie sunt etapele

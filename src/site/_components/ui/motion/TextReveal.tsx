@@ -43,7 +43,15 @@ export function TextReveal({
           {i < words.length - 1 ? " " : ""}
         </span>
       ))
-    : text;
+    : text.includes("\n")
+      ? text.split("\n").map((line, i) => (
+          // A "\n" in text forces a line break; each line stays unbroken.
+          <span key={i} className="block whitespace-nowrap">
+            {i > 0 ? " " : ""}
+            {line}
+          </span>
+        ))
+      : text;
 
   if (reduce) {
     return createElement(as, { className }, content);
