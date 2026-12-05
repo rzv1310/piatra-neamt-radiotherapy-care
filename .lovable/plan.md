@@ -11,7 +11,7 @@ Arhiva conține un site complet (Next.js) pentru cabinetul Dr. Tudor Ciobanu. Î
 - Antet cu meniu mobil, subsol, bara de progres la derulare, banner cookie, buton „sus”
 
 ## Ce se schimbă față de original
-- Formularul de contact folosea Netlify Forms, care nu există aici. Mesajele vor fi salvate în Lovable Cloud, ca să nu se piardă niciunul.
+- Formularul de contact rămâne pe Netlify Forms, exact ca în original. Atenție: mesajele ajung doar când site-ul este găzduit pe Netlify; pe adresa Lovable formularul nu va trimite nimic.
 - Titlul simplu de acum de pe pagina principală este înlocuit de pagina completă.
 
 ## Detalii tehnice
@@ -20,9 +20,9 @@ Arhiva conține un site complet (Next.js) pentru cabinetul Dr. Tudor Ciobanu. Î
 - Dependență: `motion`. Componente cu `window` puse în `ClientOnly`/efecte.
 - Imagini (`public/img`, open-graph, iconițe) încărcate ca Lovable Assets; favicon copiat în `public/`.
 - sitemap.xml și robots.txt ca rute server; llms.txt păstrat.
-- Formular: tabel `contact_messages` (insert permis anonim, fără citire publică), server function cu validare Zod.
-- Nu se copiază: `out/`, `.DS_Store`, `node_modules`, configurația Netlify, `docs/`.
-- Verificare: build OK, fiecare rută deschisă în browser, trimitere de test a formularului.
+- Formular: păstrat `public/__forms.html` (formularul ascuns detectat de Netlify) și POST-ul către `/__forms.html` din `ContactForm`, neschimbate.
+- Nu se copiază: `out/`, `.DS_Store`, `node_modules`, `docs/`.
+- Verificare: build OK, fiecare rută deschisă în browser, formularul verificat vizual (trimiterea reală se testează doar pe Netlify).
 
 ## Idei opționale
-- Notificare pe email către contact@radioterapiepiatraneamt.ro la fiecare mesaj nou.
+- Salvarea mesajelor și în Lovable Cloud, ca formularul să funcționeze și pe adresa Lovable.
