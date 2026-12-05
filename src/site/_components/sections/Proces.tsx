@@ -67,8 +67,16 @@ export function Proces() {
               Tehnologia, pe scurt
             </h3>
             <p className="mt-3 max-w-md text-[14px] leading-6 text-paper/65">
-              Tratamentul se face pe un accelerator{" "}
-              {clinic.equipment.accelerator}, cu verificare imagistică înaintea
+              Tratamentul se face pe un{" "}
+              <a
+                href="https://www.elekta.com/products/radiation-therapy/versa-hd/"
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                className="underline underline-offset-2 hover:text-paper"
+              >
+                accelerator {clinic.equipment.accelerator}
+              </a>
+              , cu verificare imagistică înaintea
               fiecărei ședințe. Tehnologia rămâne însă doar instrumentul: planul
               și deciziile sunt ale echipei medicale.
             </p>
