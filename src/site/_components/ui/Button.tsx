@@ -3,7 +3,7 @@ import Link from "../../next/link";
 export type ButtonVariant = "primary" | "ghost" | "light" | "outline";
 
 export const btnBase =
-  "group relative inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-deep";
+  "group relative inline-flex min-h-12 items-center justify-center gap-2 rounded-[9px] px-6 py-3 text-sm font-semibold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-deep";
 
 export const btnVariants: Record<ButtonVariant, string> = {
   // solid brown pill

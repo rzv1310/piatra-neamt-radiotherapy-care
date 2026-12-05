@@ -35,7 +35,7 @@ export function Locatie() {
           href={clinic.maps.short}
           target="_blank"
           rel="noreferrer"
-          className="group mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-teal-deep px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-ink"
+          className="group mt-6 inline-flex min-h-12 items-center gap-2 rounded-[9px] bg-teal-deep px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-ink"
         >
           Deschide în Google Maps
           <ArrowIcon />

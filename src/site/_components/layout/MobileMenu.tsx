@@ -70,7 +70,7 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
           type="button"
           onClick={() => setOpen(false)}
           aria-label="Închide meniul"
-          className="grid h-10 w-10 place-items-center rounded-md border border-line text-ink transition-colors hover:bg-sand"
+          className="grid h-10 w-10 place-items-center rounded-[9px] border border-line text-ink transition-colors hover:bg-sand"
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
             <path
@@ -113,7 +113,7 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
       >
         <a
           href={`tel:${clinic.contact.phoneHref}`}
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-teal-deep px-6 py-3 text-sm font-semibold text-paper shadow-soft transition-colors hover:bg-teal"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-[9px] bg-teal-deep px-6 py-3 text-sm font-semibold text-paper shadow-soft transition-colors hover:bg-teal"
         >
           Sună-mă · {clinic.contact.phone}
         </a>
@@ -128,7 +128,7 @@ export function MobileMenu({ pillClass = "" }: { pillClass?: string }) {
         onClick={() => setOpen(true)}
         aria-label="Deschide meniul"
         aria-expanded={open}
-        className={`grid h-10 w-10 place-items-center rounded-full shadow-soft transition-colors md:hidden ${pillClass}`}
+        className={`grid h-10 w-10 place-items-center rounded-[9px] shadow-soft transition-colors md:hidden ${pillClass}`}
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
           <path
