@@ -16,12 +16,12 @@ export const srs: ServiceCopy = {
   },
   h1: "Radiochirurgie stereotaxică (SRS) în Piatra Neamț",
   intro:
-    "O singură ședință, fără incizie și fără internare — aceasta este radiochirurgia stereotaxică. Doza mare se strânge pe o leziune mică din creier sau de la nivelul coloanei, iar dincolo de conturul ei scade rapid. Pentru pacienții din județul Neamț și din zonele învecinate înseamnă un tratament de mare precizie făcut aproape de casă, fără drumuri lungi într-un alt oraș. Indicația o stabilim împreună cu medicul oncolog curant și, când este cazul, cu neurochirurgul.",
+    "O singură ședință, fără incizie și fără internare: aceasta este radiochirurgia stereotaxică. Doza mare se strânge pe o leziune mică din creier sau de la nivelul coloanei, iar dincolo de conturul ei scade rapid. Pentru pacienții din județul Neamț și din zonele învecinate înseamnă un tratament de mare precizie făcut aproape de casă, fără drumuri lungi într-un alt oraș. Indicația o stabilim împreună cu medicul oncolog curant și, când este cazul, cu neurochirurgul.",
   sections: [
     {
       heading: "De ce se numește radiochirurgie, deși nu există bisturiu",
       body: [
-        "Numele derutează, așa că merită lămurit din prima: nu se face nicio tăietură, craniul rămâne închis, nu ai nevoie de anestezie. Cuvântul chirurgie descrie rezultatul, nu procedura — o doză atât de mare încât leziunea să fie scoasă din joc dintr-o dată. Partea stereotaxică se referă la reperare: ținta primește coordonate față de puncte fixe, iar acceleratorul liniar se rotește în jurul tău trimițând fascicule subțiri din direcții diferite. Fiecare traversează creierul sănătos cu o cantitate mică de radiație; doza mare apare numai acolo unde se suprapun toate.",
+        "Numele derutează, așa că merită lămurit din prima: nu se face nicio tăietură, craniul rămâne închis, nu ai nevoie de anestezie. Cuvântul chirurgie descrie rezultatul, nu procedura - o doză atât de mare încât leziunea să fie scoasă din joc dintr-o dată. Partea stereotaxică se referă la reperare: ținta primește coordonate față de puncte fixe, iar acceleratorul liniar se rotește în jurul tău trimițând fascicule subțiri din direcții diferite. Fiecare traversează creierul sănătos cu o cantitate mică de radiație; doza mare apare numai acolo unde se suprapun toate.",
       ],
     },
     {
@@ -39,7 +39,7 @@ export const srs: ServiceCopy = {
     {
       heading: "Pregătirea: masca de imobilizare și imaginile de planificare",
       body: [
-        "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-ne dinainte — putem lucra cu o mască decupată în dreptul ochilor.",
+        "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-ne dinainte - putem lucra cu o mască decupată în dreptul ochilor.",
         "Urmează CT-ul de simulare, în felii foarte subțiri, la care adăugăm un RMN recent. Fuziunea celor două seturi de imagini se verifică manual, reper cu reper, pentru că orice nepotrivire între ele s-ar traduce într-o eroare de țintire. Pe imaginile combinate, Dr. Tudor Ciobanu desenează leziunea și structurile care trebuie protejate, iar fizicianul medical calculează planul și îl controlează prin măsurători înainte de prima iradiere.",
       ],
     },

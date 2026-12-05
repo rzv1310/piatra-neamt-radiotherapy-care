@@ -1,18 +1,18 @@
-# Radioterapie Piatra Neamț — Dr. Tudor Ciobanu
+# Radioterapie Piatra Neamț - Dr. Tudor Ciobanu
 
 > Centru de radioterapie oncologică în Piatra Neamț, coordonat de Dr. Tudor Ciobanu, medic specialist radioterapie. Tehnici moderne de radioterapie externă: IMRT/VMAT, SRS, SRT/SBRT, DIBH, IGRT, radioterapie curativă și paliativă. Planificare individuală pentru fiecare pacient, explicată pas cu pas.
 
 This is the website of Dr. Tudor Ciobanu, a Romanian radiation oncologist practicing radiotherapy in Piatra Neamț (Strada Ion Ionescu de la Brad 31H, cabinet nr. 1, 610209 Piatra Neamț, județul Neamț). The site presents the radiotherapy techniques offered and patient-facing information about the treatment process. Content is in Romanian.
 
-Contact: contact@radioterapiepiatraneamt.ro · +40 745 987 084 · Luni–Vineri 08:00–18:00.
+Contact: contact@radioterapiepiatraneamt.ro · +40 745 987 084 · Luni-Vineri 08:00-18:00.
 
 ## Pages
 
 - [Pagina principală](https://radioterapiepiatraneamt.ro/): Hero, prezentarea Dr. Tudor Ciobanu, lista celor 7 tratamente de radioterapie, procesul de tratament, echipamente, pregătire, FAQ, locație și formular de programare.
 - [Tratamente](https://radioterapiepiatraneamt.ro/servicii): Toate cele 7 tehnici de radioterapie practicate, cu pagini dedicate pentru fiecare.
 - [Afecțiuni tratate](https://radioterapiepiatraneamt.ro/afectiuni): Cele 6 grupe de afecțiuni tratate cu radioterapie (sân, prostată, plămân, cap și gât, tumori cerebrale, metastaze).
-- [Dr. Tudor Ciobanu](https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu): Pagina medicului — mod de lucru, tehnici practicate, afecțiuni tratate, locație.
-- [Contact & programare](https://radioterapiepiatraneamt.ro/contact): Date de contact și formular de programare. Telefon +40 745 987 084, email contact@radioterapiepiatraneamt.ro, program Luni–Vineri 08:00–18:00.
+- [Dr. Tudor Ciobanu](https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu): Pagina medicului - mod de lucru, tehnici practicate, afecțiuni tratate, locație.
+- [Contact & programare](https://radioterapiepiatraneamt.ro/contact): Date de contact și formular de programare. Telefon +40 745 987 084, email contact@radioterapiepiatraneamt.ro, program Luni-Vineri 08:00-18:00.
 
 ## Servicii
 

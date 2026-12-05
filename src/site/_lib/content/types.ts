@@ -36,11 +36,11 @@ export type ServiceCopy = {
   seo: PageSeo;
   /** Optional richer h1; defaults to `Service.title`. */
   h1?: string;
-  /** Lead paragraph, 60–90 words. */
+  /** Lead paragraph, 60-90 words. */
   intro: string;
-  /** 5–7 sections, each 1–3 paragraphs. */
+  /** 5-7 sections, each 1-3 paragraphs. */
   sections: ContentSection[];
-  /** 4–5 Q&A → FAQPage schema + visible accordion. */
+  /** 4-5 Q&A → FAQPage schema + visible accordion. */
   faq: FaqEntry[];
   /** Curated sibling technique slugs → "Tehnici complementare". */
   related: string[];
@@ -57,7 +57,7 @@ export type ServiceCopy = {
 /** A pathology landing page (`/afectiuni/[slug]`). */
 export type Condition = {
   slug: string;
-  /** "DX.01" … — mirrors the RX.nn service codes. */
+  /** "DX.01" … - mirrors the RX.nn service codes. */
   code: string;
   /** Short display name, e.g. "Cancer de sân". */
   name: string;

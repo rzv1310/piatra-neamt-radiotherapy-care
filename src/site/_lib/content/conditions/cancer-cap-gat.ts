@@ -5,7 +5,7 @@ export const cancerCapGat: Condition = {
   code: "DX.04",
   name: "Cancere de cap și gât",
   short:
-    "Șase–șapte săptămâni de ședințe zilnice, făcute aproape de casă, fără mutare în alt oraș.",
+    "Șase-șapte săptămâni de ședințe zilnice, făcute aproape de casă, fără mutare în alt oraș.",
   seo: {
     title: "Radioterapie cancer cap și gât în Piatra Neamț",
     description:
@@ -21,7 +21,7 @@ export const cancerCapGat: Condition = {
   },
   h1: "Radioterapie pentru cancerele de cap și gât în Piatra Neamț",
   intro:
-    "Cancerele de cap și gât cer unul dintre cele mai lungi tratamente: șase–șapte săptămâni de ședințe zilnice. De aceea distanța până la clinică nu este un detaliu, ci parte din tratament. Pentru pacienții din județul Neamț, iradierea făcută aici înseamnă că dormi acasă și mănânci acasă tocmai în perioada în care gura și gâtul devin sensibile. Planul îl construim împreună cu medicul ORL și cu medicul oncolog curant.",
+    "Cancerele de cap și gât cer unul dintre cele mai lungi tratamente: șase-șapte săptămâni de ședințe zilnice. De aceea distanța până la clinică nu este un detaliu, ci parte din tratament. Pentru pacienții din județul Neamț, iradierea făcută aici înseamnă că dormi acasă și mănânci acasă tocmai în perioada în care gura și gâtul devin sensibile. Planul îl construim împreună cu medicul ORL și cu medicul oncolog curant.",
   sections: [
     {
       heading: "Ce cuprind cancerele de cap și gât",
@@ -32,8 +32,8 @@ export const cancerCapGat: Condition = {
     {
       heading: "Radioterapia ca tratament principal sau după operație",
       body: [
-        "Uneori iradierea este tratamentul principal, nu completarea unei operații. La o tumoră mică de coardă vocală, alegerea înclină des spre radioterapie, fiindcă vocea rămâne folosibilă; schema are în jur de 25–30 de ședințe. În formele avansate local, tratamentul cuprinde 30–35 de ședințe, de regulă împreună cu o chimioterapie pe bază de platină.",
-        "După operație, iradierea nu urmează automat. Se recomandă când marginile de rezecție au rămas invadate sau apropiate, când tumora a depășit capsula unui ganglion ori când au fost prinși mai mulți ganglioni. Momentul contează: ideal, prima ședință vine la patru–șase săptămâni după operație, de îndată ce plaga este vindecată. Dacă ai o recomandare dintr-un alt centru și vrei o a doua opinie, Dr. Tudor Ciobanu îți revede dosarul.",
+        "Uneori iradierea este tratamentul principal, nu completarea unei operații. La o tumoră mică de coardă vocală, alegerea înclină des spre radioterapie, fiindcă vocea rămâne folosibilă; schema are în jur de 25-30 de ședințe. În formele avansate local, tratamentul cuprinde 30-35 de ședințe, de regulă împreună cu o chimioterapie pe bază de platină.",
+        "După operație, iradierea nu urmează automat. Se recomandă când marginile de rezecție au rămas invadate sau apropiate, când tumora a depășit capsula unui ganglion ori când au fost prinși mai mulți ganglioni. Momentul contează: ideal, prima ședință vine la patru-șase săptămâni după operație, de îndată ce plaga este vindecată. Dacă ai o recomandare dintr-un alt centru și vrei o a doua opinie, Dr. Tudor Ciobanu îți revede dosarul.",
       ],
     },
     {
@@ -46,7 +46,7 @@ export const cancerCapGat: Condition = {
       heading: "Masca de imobilizare și verificarea zilnică a poziției",
       body: [
         "Un plan de cap și gât lucrează cu margini de siguranță de câțiva milimetri, iar capul trebuie să revină în aceeași poziție de peste treizeci de ori. De aceea îți facem o mască individuală: o plasă din material termoplastic se încălzește, se așază peste față, cap și umeri, iar în câteva minute se rigidizează, păstrând forma ta.",
-        "Înainte de fiecare ședință facem o verificare imagistică pe aparat, masa corectează diferențele față de plan, apoi începe iradierea. În șase–șapte săptămâni tumora se micșorează, iar mulți pacienți slăbesc, așa că masca se poate lărgi. O urmărim la fiecare vizită și, dacă nu mai fixează bine, refacem simularea și planul.",
+        "Înainte de fiecare ședință facem o verificare imagistică pe aparat, masa corectează diferențele față de plan, apoi începe iradierea. În șase-șapte săptămâni tumora se micșorează, iar mulți pacienți slăbesc, așa că masca se poate lărgi. O urmărim la fiecare vizită și, dacă nu mai fixează bine, refacem simularea și planul.",
       ],
     },
     {

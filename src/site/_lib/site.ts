@@ -8,7 +8,7 @@ import { photos } from "./images";
 import { doctorPath } from "./nav";
 import { getService, services } from "./services";
 
-/* —— site-wide constants —— */
+/* -- site-wide constants -- */
 
 export const site = {
   name: "Radioterapie Piatra Neamț",
@@ -63,7 +63,7 @@ export function abs(path: string): string {
 export const servicePath = (slug: string) => `/servicii/${slug}`;
 export const conditionPath = (slug: string) => `/afectiuni/${slug}`;
 
-/* —— shared social-share image (1.91:1, used for OpenGraph + Twitter) —— */
+/* -- shared social-share image (1.91:1, used for OpenGraph + Twitter) -- */
 
 export const ogImage = {
   url: "/open-graph.png",
@@ -72,7 +72,7 @@ export const ogImage = {
   alt: "Radioterapie oncologică de precizie în Piatra Neamț · Dr. Tudor Ciobanu",
 } as const;
 
-/* —— per-page Metadata helper —— */
+/* -- per-page Metadata helper -- */
 
 type PageMetaInput = {
   /** A plain string goes through the layout title template; `{ absolute }` is rendered as-is. */
@@ -137,7 +137,7 @@ export function buildMetadata(input: PageMetaInput): Metadata {
   };
 }
 
-/* —— JSON-LD builders —— */
+/* -- JSON-LD builders -- */
 
 const clinicId = `${site.url}/#clinic`;
 const websiteId = `${site.url}/#website`;
@@ -525,7 +525,7 @@ export function jsonLdLegal(currentPath: string, currentTitle: string) {
   };
 }
 
-/* —— Routes for sitemap —— */
+/* -- Routes for sitemap -- */
 
 export type RouteEntry = {
   path: string;

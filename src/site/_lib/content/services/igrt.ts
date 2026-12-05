@@ -49,10 +49,10 @@ export const igrt: ServiceCopy = {
         "La noi, toate tratamentele se fac cu verificare imagistică IGRT (CBCT) înaintea fiecărei ședințe. Pentru unele, ea este esențială: marja de siguranță este foarte mică sau ținta se mișcă mult, iar o abatere nedetectată ar schimba complet distribuția dozei:",
       ],
       list: [
-        "Radiochirurgia și stereotaxia (SRS, SRT/SBRT) — doze mari în una până la cinci ședințe, cu marje de câțiva milimetri.",
-        "Prostata — glanda se deplasează de la o zi la alta odată cu conținutul rectului și al vezicii urinare.",
-        "Cap și gât — masca ține poziția, dar scăderea în greutate și regresia tumorii modifică anatomia pe parcurs.",
-        "Plămân — tumora se mișcă odată cu respirația, iar imaginea confirmă că ținta rămâne în volumul planificat.",
+        "Radiochirurgia și stereotaxia (SRS, SRT/SBRT): doze mari în una până la cinci ședințe, cu marje de câțiva milimetri.",
+        "Prostata: glanda se deplasează de la o zi la alta odată cu conținutul rectului și al vezicii urinare.",
+        "Cap și gât: masca ține poziția, dar scăderea în greutate și regresia tumorii modifică anatomia pe parcurs.",
+        "Plămân: tumora se mișcă odată cu respirația, iar imaginea confirmă că ținta rămâne în volumul planificat.",
       ],
     },
     {

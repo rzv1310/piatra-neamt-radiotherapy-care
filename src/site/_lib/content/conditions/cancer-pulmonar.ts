@@ -9,7 +9,7 @@ export const cancerPulmonar: Condition = {
   seo: {
     title: "Radioterapie cancer pulmonar în Piatra Neamț · Dr. Ciobanu",
     description:
-      "Radioterapie pentru cancerul pulmonar în Piatra Neamț: SBRT în 3–5 ședințe, tratament asociat chimioterapiei și scheme paliative scurte.",
+      "Radioterapie pentru cancerul pulmonar în Piatra Neamț: SBRT în 3-5 ședințe, tratament asociat chimioterapiei și scheme paliative scurte.",
     keywords: [
       "radioterapie cancer pulmonar Piatra Neamț",
       "SBRT pulmonar județul Neamț",
@@ -31,13 +31,13 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Tumori mici, pacienți inoperabili: SBRT ca alternativă",
       body: [
-        "Pentru o leziune de mici dimensiuni, cu ganglioni indemni, chirurgia rămâne varianta preferată. Dacă plămânul nu mai are rezerva necesară, dacă există boli de inimă asociate sau dacă refuzi intervenția, radioterapia stereotaxică preia aceeași intenție curativă: o doză foarte mare, strânsă pe leziune, împărțită de obicei în 3–5 ședințe date la o zi–două distanță. Leziunile așezate lângă bronhiile mari, lângă esofag sau lângă vasele din mijlocul toracelui cer prudență, cu doze mai mici pe ședință și mai multe fracții. Nu presupune anestezie sau spitalizare: vii, stai nemișcat un sfert de oră și pleci acasă.",
+        "Pentru o leziune de mici dimensiuni, cu ganglioni indemni, chirurgia rămâne varianta preferată. Dacă plămânul nu mai are rezerva necesară, dacă există boli de inimă asociate sau dacă refuzi intervenția, radioterapia stereotaxică preia aceeași intenție curativă: o doză foarte mare, strânsă pe leziune, împărțită de obicei în 3-5 ședințe date la o zi-două distanță. Leziunile așezate lângă bronhiile mari, lângă esofag sau lângă vasele din mijlocul toracelui cer prudență, cu doze mai mici pe ședință și mai multe fracții. Nu presupune anestezie sau spitalizare: vii, stai nemișcat un sfert de oră și pleci acasă.",
       ],
     },
     {
       heading: "Boala local avansată și asocierea cu chimioterapia",
       body: [
-        "În stadiul III, boala a ieșit din plămân sau a ajuns în ganglionii mediastinali, rămânând totuși închisă în torace. Aici standardul este iradierea administrată în paralel cu o chimioterapie care conține un derivat de platină, pentru că fiecare o ajută pe cealaltă; schema obișnuită are 30–33 de ședințe zilnice, adică aproape șase săptămâni. Dacă starea generală nu îngăduie combinația, cele două se dau pe rând. Iradiem tumora și ganglionii care captează la PET-CT, nu tot mediastinul, iar planul modulat ține doza departe de plămânul sănătos, de esofag, de inimă și de măduva spinării. La final, medicul oncolog curant poate trece la imunoterapia de consolidare.",
+        "În stadiul III, boala a ieșit din plămân sau a ajuns în ganglionii mediastinali, rămânând totuși închisă în torace. Aici standardul este iradierea administrată în paralel cu o chimioterapie care conține un derivat de platină, pentru că fiecare o ajută pe cealaltă; schema obișnuită are 30-33 de ședințe zilnice, adică aproape șase săptămâni. Dacă starea generală nu îngăduie combinația, cele două se dau pe rând. Iradiem tumora și ganglionii care captează la PET-CT, nu tot mediastinul, iar planul modulat ține doza departe de plămânul sănătos, de esofag, de inimă și de măduva spinării. La final, medicul oncolog curant poate trece la imunoterapia de consolidare.",
       ],
     },
     {
@@ -55,14 +55,14 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Simptomele care se ameliorează prin radioterapie paliativă",
       body: [
-        "Când boala este avansată, iradierea rămâne cel mai rapid mijloc de a reda confortul. Câteva ședințe pot opri o hemoptizie, pot redeschide o bronșie îngustată, pot calma durerea din peretele toracic sau dintr-o metastază osoasă și pot descărca presiunea pe vena cavă superioară, iar efectul apare de obicei în una–trei săptămâni. Schemele au între una și zece ședințe, tocmai pentru ca timpul petrecut în tratament să rămână mic. Slăbiciunea în picioare sau tulburările de continență apărute brusc, alături de durere de spate, pot însemna o compresiune a măduvei: sună-ne în aceeași zi.",
+        "Când boala este avansată, iradierea rămâne cel mai rapid mijloc de a reda confortul. Câteva ședințe pot opri o hemoptizie, pot redeschide o bronșie îngustată, pot calma durerea din peretele toracic sau dintr-o metastază osoasă și pot descărca presiunea pe vena cavă superioară, iar efectul apare de obicei în una-trei săptămâni. Schemele au între una și zece ședințe, tocmai pentru ca timpul petrecut în tratament să rămână mic. Slăbiciunea în picioare sau tulburările de continență apărute brusc, alături de durere de spate, pot însemna o compresiune a măduvei: sună-ne în aceeași zi.",
       ],
     },
     {
       heading: "Efectele secundare toracice și urmărirea lor",
       body: [
-        "Esofagul trece prin mijlocul zonei tratate, așa că spre a doua–a treia săptămână poate apărea usturimea la înghițit sau senzația că mâncarea coboară greu; chimioterapia asociată o accentuează. O ținem sub control cu mâncare moale și rece, cu preparate care protejează mucoasa și cu medicația stabilită la vizita săptămânală, iar simptomul cedează în primele săptămâni de după final. Oboseala se adună treptat și poate ține o lună–două.",
-        "Inflamația pulmonară de iradiere vine mai târziu, între o lună și șase luni de la final: tuse uscată, respirație mai scurtă, uneori subfebrilități. Descoperită la timp, răspunde bine la tratament — de aceea orice tuse nouă trebuie semnalată. Oprirea fumatului înainte și pe parcursul iradierii scade aceste reacții, iar controalele ulterioare le facem în legătură cu medicul oncolog curant.",
+        "Esofagul trece prin mijlocul zonei tratate, așa că spre a doua-a treia săptămână poate apărea usturimea la înghițit sau senzația că mâncarea coboară greu; chimioterapia asociată o accentuează. O ținem sub control cu mâncare moale și rece, cu preparate care protejează mucoasa și cu medicația stabilită la vizita săptămânală, iar simptomul cedează în primele săptămâni de după final. Oboseala se adună treptat și poate ține o lună-două.",
+        "Inflamația pulmonară de iradiere vine mai târziu, între o lună și șase luni de la final: tuse uscată, respirație mai scurtă, uneori subfebrilități. Descoperită la timp, răspunde bine la tratament - de aceea orice tuse nouă trebuie semnalată. Oprirea fumatului înainte și pe parcursul iradierii scade aceste reacții, iar controalele ulterioare le facem în legătură cu medicul oncolog curant.",
       ],
     },
   ],
@@ -74,7 +74,7 @@ export const cancerPulmonar: Condition = {
     },
     {
       q: "Ce se întâmplă dacă tușesc în timpul ședinței?",
-      a: "Te urmărim permanent pe monitor și prin interfon. Dacă tușești sau te miști, iradierea se oprește și se reia după ce te liniștești; nimic nu se pierde. Spune-ne dacă tusea este frecventă — o putem trata înainte de a începe schema.",
+      a: "Te urmărim permanent pe monitor și prin interfon. Dacă tușești sau te miști, iradierea se oprește și se reia după ce te liniștești; nimic nu se pierde. Spune-ne dacă tusea este frecventă - o putem trata înainte de a începe schema.",
     },
     {
       q: "Radioterapia se poate combina cu imunoterapia?",

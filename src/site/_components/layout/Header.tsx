@@ -34,7 +34,7 @@ function detectHeaderTone(): Tone {
 /**
  * Transparent floating header (hauskit model): no bar, just the brand lockup
  * and two pills floating over the plates, recoloured per the plate beneath.
- * Plates slide under it freely — there is no header band to collide with.
+ * Plates slide under it freely - there is no header band to collide with.
  */
 export function Header() {
   const pathname = usePathname();

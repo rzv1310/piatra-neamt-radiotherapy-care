@@ -70,7 +70,7 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  /* No overflow container here — it would break the sticky card-stack. */
+  /* No overflow container here - it would break the sticky card-stack. */
 }
 
 ::selection {
@@ -87,7 +87,7 @@ body {
   }
 }
 
-/* —— card-stack gutter & sizing (ported from hauskit) ——
+/* -- card-stack gutter & sizing (ported from hauskit) --
    Every stack card floats inside a white gutter (--gap) and fills the viewport,
    so the next card slides up and fully covers it. */
 :root {
@@ -114,7 +114,7 @@ body {
   box-shadow: var(--shadow-lift);
 }
 
-/* —— display typography —— */
+/* -- display typography -- */
 .text-display {
   font-size: var(--text-display);
   line-height: 0.95;
@@ -131,7 +131,7 @@ body {
   color: var(--color-teal);
 }
 
-/* —— flat white card surfaces —— */
+/* -- flat white card surfaces -- */
 .glass {
   background: #ffffff;
   border: 1px solid var(--color-line);
@@ -151,7 +151,7 @@ body {
   box-shadow: var(--shadow-lift);
 }
 
-/* —— colour blobs removed: flat white background —— */
+/* -- colour blobs removed: flat white background -- */
 .blob {
   display: none;
 }
@@ -171,7 +171,7 @@ body {
   animation-delay: -3s;
 }
 
-/* —— imagery —— */
+/* -- imagery -- */
 .image-frame {
   position: relative;
   overflow: hidden;
@@ -190,7 +190,7 @@ body {
   content: none;
 }
 
-/* —— dark sections: warm espresso brown —— */
+/* -- dark sections: warm espresso brown -- */
 .dark-grid {
   position: relative;
   color: var(--color-paper);
@@ -201,7 +201,7 @@ body {
     radial-gradient(60% 60% at 75% 100%, rgba(90, 70, 48, 0.45), transparent 70%);
 }
 
-/* —— marquee —— */
+/* -- marquee -- */
 .marquee-track {
   display: flex;
   width: max-content;
@@ -221,7 +221,7 @@ body {
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 
-/* —— keyframes —— */
+/* -- keyframes -- */
 @keyframes drift {
   0% {
     transform: translate3d(0, 0, 0) scale(1);
@@ -247,7 +247,7 @@ body {
   animation: spin-slow 60s linear infinite;
 }
 
-/* —— scroll reveal fallback —— */
+/* -- scroll reveal fallback -- */
 [data-reveal] {
   opacity: 0;
   transform: translateY(18px);
@@ -318,7 +318,7 @@ body {
   }
 }
 
-/* —— FAQ accordion (native <details>) ——
+/* -- FAQ accordion (native <details>) --
    Answers are always in the DOM so the FAQPage JSON-LD matches the rendered
    content; only the open/close animation is progressive enhancement. */
 .faq > summary::-webkit-details-marker {

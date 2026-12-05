@@ -1,6 +1,6 @@
 export const doctorPath = "/dr-tudor-ciobanu";
 
-/** Primary navigation — real pages, rendered server-side in the header. */
+/** Primary navigation - real pages, rendered server-side in the header. */
 export const primaryNav = [
   { href: "/servicii", label: "Tratamente" },
   { href: "/afectiuni", label: "Afecțiuni" },

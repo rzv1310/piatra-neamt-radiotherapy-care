@@ -141,7 +141,7 @@ const baseServices: ServiceBase[] = [
   },
 ];
 
-/* —— merge presentation data with long-form copy —— */
+/* -- merge presentation data with long-form copy -- */
 
 const conditionSlugs = new Set(conditionList.map((c) => c.slug));
 

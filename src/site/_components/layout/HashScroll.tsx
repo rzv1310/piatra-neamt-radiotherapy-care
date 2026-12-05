@@ -6,7 +6,7 @@ import { useEffect } from "react";
  *
  * Native hash scrolling is broken here on two counts:
  *  1. It measures a pinned card at its *pinned* position, not its real document
- *     position — so jumping back up to an already-pinned card barely moves
+ *     position - so jumping back up to an already-pinned card barely moves
  *     ("can't go back").
  *  2. `scroll-behavior: smooth` snaps back to 0 when the sticky stack is present.
  *

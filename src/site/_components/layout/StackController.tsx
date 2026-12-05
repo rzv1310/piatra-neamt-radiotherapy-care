@@ -6,7 +6,7 @@ import { useEffect } from "react";
  *
  * In the sticky card-stack, a card is "fully covered" when the next section has
  * pinned at the top (its top edge is at the gutter offset). We then set the
- * covered card's painted surface to `visibility: hidden` — it keeps its layout
+ * covered card's painted surface to `visibility: hidden` - it keeps its layout
  * space (so scroll height and stacking don't change), it just stops painting,
  * so it can never peek through a gap during later transitions. Restored when
  * you scroll back up. Each paintable surface is marked `[data-stack-surface]`.

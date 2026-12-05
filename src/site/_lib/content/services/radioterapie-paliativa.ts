@@ -16,7 +16,7 @@ export const radioterapiePaliativa: ServiceCopy = {
   },
   h1: "Radioterapie paliativă în Piatra Neamț",
   intro:
-    "Când boala s-a extins dincolo de ce poate fi vindecat, iradierea primește altă misiune: să îți redea somnul, mersul, respirația. Tratamentul este scurt — uneori o singură ședință — și urmărește un rezultat pe care îl poți verifica singur: nopți dormite fără trezire, pași făcuți fără sprijin, analgezice reduse. Pentru oamenii din județul Neamț, faptul că totul se întâmplă la Piatra Neamț contează dublu, tocmai când energia pentru drumuri lungi lipsește.",
+    "Când boala s-a extins dincolo de ce poate fi vindecat, iradierea primește altă misiune: să îți redea somnul, mersul, respirația. Tratamentul este scurt - uneori o singură ședință - și urmărește un rezultat pe care îl poți verifica singur: nopți dormite fără trezire, pași făcuți fără sprijin, analgezice reduse. Pentru oamenii din județul Neamț, faptul că totul se întâmplă la Piatra Neamț contează dublu, tocmai când energia pentru drumuri lungi lipsește.",
   sections: [
     {
       heading: "Radioterapia paliativă: scopul este calitatea vieții",
@@ -28,7 +28,7 @@ export const radioterapiePaliativa: ServiceCopy = {
       heading: "Durerea din metastazele osoase și cum o calmăm",
       body: [
         "Osul invadat doare fiindcă tumora îl slăbește și întinde periostul, membrana bogată în terminații nervoase care îl acoperă. Iradierea reduce masa tumorală locală și lasă osul să se recalcifieze: durerea scade, iar rezistența segmentului afectat se poate îmbunătăți. Coloana, bazinul, coastele și femurul sunt localizările pe care le tratăm cel mai des.",
-        "Ameliorarea nu vine în aceeași zi. Cei mai mulți pacienți observă schimbarea la două-patru săptămâni, iar în primele zile durerea poate crește temporar — un fenomen așteptat, pe care îl anticipăm cu corticosteroid administrat câteva zile. Până se instalează efectul nu opri analgezicele: le reducem treptat, împreună cu medicul care ți le-a prescris.",
+        "Ameliorarea nu vine în aceeași zi. Cei mai mulți pacienți observă schimbarea la două-patru săptămâni, iar în primele zile durerea poate crește temporar - un fenomen așteptat, pe care îl anticipăm cu corticosteroid administrat câteva zile. Până se instalează efectul nu opri analgezicele: le reducem treptat, împreună cu medicul care ți le-a prescris.",
       ],
     },
     {
@@ -58,14 +58,14 @@ export const radioterapiePaliativa: ServiceCopy = {
     {
       heading: "Ce simți în timpul și după tratament",
       body: [
-        "Iradierea nu se simte deloc: nici căldură, nici înțepătură, auzi doar aparatul mișcându-se în jurul tău. Partea care poate fi incomodă este statul nemișcat câteva minute, mai ales dacă te doare — ia o doză de analgezic înainte de programare și arată-ne cum stai cel mai comod, pentru că poziția și sprijinul se pot adapta.",
+        "Iradierea nu se simte deloc: nici căldură, nici înțepătură, auzi doar aparatul mișcându-se în jurul tău. Partea care poate fi incomodă este statul nemișcat câteva minute, mai ales dacă te doare - ia o doză de analgezic înainte de programare și arată-ne cum stai cel mai comod, pentru că poziția și sprijinul se pot adapta.",
         "Efectele adverse rămân de regulă discrete, fiindcă doza se împarte pe un volum mic: greață ușoară când tratăm abdomenul, gât iritat la coloana toracică, pielea puțin înroșită, iar la nivel cerebral somnolență și pierderea părului în zona tratată. Toate se urmăresc la fiecare vizită și se tratează pe parcurs, cu medicație simplă.",
       ],
     },
     {
       heading: "Radioterapia alături de tratamentul oncologic și de îngrijirea de suport",
       body: [
-        "Iradierea nu ia locul tratamentului sistemic și nu îl oprește definitiv. Împreună cu medicul oncolog curant stabilim ce trebuie amânat în jurul ședințelor — de obicei chimioterapia sau terapiile țintite — și ce poate merge nemodificat, cum sunt tratamentul hormonal și medicamentele care protejează osul. Restul îngrijirii continuă în paralel: medicația pentru durere, alimentația, sprijinul psihologic și, unde e cazul, echipa de paliație. Înainte să pleci notăm împreună ce urmează, la ce semne trebuie să revii mai devreme și numărul la care ne găsești.",
+        "Iradierea nu ia locul tratamentului sistemic și nu îl oprește definitiv. Împreună cu medicul oncolog curant stabilim ce trebuie amânat în jurul ședințelor - de obicei chimioterapia sau terapiile țintite - și ce poate merge nemodificat, cum sunt tratamentul hormonal și medicamentele care protejează osul. Restul îngrijirii continuă în paralel: medicația pentru durere, alimentația, sprijinul psihologic și, unde e cazul, echipa de paliație. Înainte să pleci notăm împreună ce urmează, la ce semne trebuie să revii mai devreme și numărul la care ne găsești.",
       ],
     },
   ],
@@ -76,7 +76,7 @@ export const radioterapiePaliativa: ServiceCopy = {
     },
     {
       q: "Pot primi radioterapie paliativă dacă sunt slăbit și mă deplasez greu?",
-      a: "De cele mai multe ori, da — tocmai pentru astfel de situații există schemele foarte scurte. Contează să poți sta întins câteva minute; restul adaptăm noi, de la poziție și sprijin până la ora programării. Dacă vii în scaun rulant sau cu targa, spune-ne dinainte, ca să pregătim ședința.",
+      a: "De cele mai multe ori, da - tocmai pentru astfel de situații există schemele foarte scurte. Contează să poți sta întins câteva minute; restul adaptăm noi, de la poziție și sprijin până la ora programării. Dacă vii în scaun rulant sau cu targa, spune-ne dinainte, ca să pregătim ședința.",
     },
     {
       q: "Cum îmi dau seama că tratamentul a funcționat?",

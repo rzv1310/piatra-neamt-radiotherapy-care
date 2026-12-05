@@ -22,7 +22,7 @@ export const processSteps: ProcessStep[] = [
     n: "03",
     title: "Planificare dozimetrică",
     body: "Fizicianul medical elaborează planul; medicul aprobă schema înainte de începerea tratamentului.",
-    tag: "săpt. 1–2",
+    tag: "săpt. 1-2",
   },
   {
     n: "04",

@@ -2,7 +2,7 @@ import type { FaqEntry } from "../../_lib/content/types";
 
 /**
  * FAQ accordion built on native <details>, so every answer is present in the
- * static HTML — the FAQPage JSON-LD and the visible content stay identical.
+ * static HTML - the FAQPage JSON-LD and the visible content stay identical.
  * Server component; the open/close transition is pure CSS (see globals.css)
  * and is disabled under `prefers-reduced-motion`.
  */

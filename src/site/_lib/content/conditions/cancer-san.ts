@@ -32,7 +32,7 @@ export const cancerSan: Condition = {
     {
       heading: "Ce se iradiază după operația conservatoare și după mastectomie",
       body: [
-        "Când sânul a fost păstrat, volumul tratat este sânul rămas în întregime; în cazuri atent selecționate, cu risc foarte scăzut, se poate iradia doar regiunea din jurul cavității operatorii. După mastectomie, ținta este peretele toracic împreună cu pielea și cicatricea, iar indicația apare mai ales la tumorile mari, la marginile de rezecție apropiate sau atunci când ganglionii axilari au fost invadați. Reconstrucția nu împiedică tratamentul: planul se croiește în jurul implantului sau al lamboului. Când analiza ganglionilor arată invazie, volumul poate cuprinde și stațiile regionale — axila, regiunea supraclaviculară și uneori lanțul mamar intern de lângă stern.",
+        "Când sânul a fost păstrat, volumul tratat este sânul rămas în întregime; în cazuri atent selecționate, cu risc foarte scăzut, se poate iradia doar regiunea din jurul cavității operatorii. După mastectomie, ținta este peretele toracic împreună cu pielea și cicatricea, iar indicația apare mai ales la tumorile mari, la marginile de rezecție apropiate sau atunci când ganglionii axilari au fost invadați. Reconstrucția nu împiedică tratamentul: planul se croiește în jurul implantului sau al lamboului. Când analiza ganglionilor arată invazie, volumul poate cuprinde și stațiile regionale - axila, regiunea supraclaviculară și uneori lanțul mamar intern de lângă stern.",
       ],
     },
     {
@@ -44,7 +44,7 @@ export const cancerSan: Condition = {
     {
       heading: "Scheme scurte: de ce trei săptămâni sunt de obicei suficiente",
       body: [
-        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15–16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: zece drumuri mai puțin înseamnă zece dimineți în care nu pleci devreme din Roman, Târgu Neamț sau Bicaz.",
+        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15-16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: zece drumuri mai puțin înseamnă zece dimineți în care nu pleci devreme din Roman, Târgu Neamț sau Bicaz.",
       ],
     },
     {
@@ -56,7 +56,7 @@ export const cancerSan: Condition = {
     {
       heading: "Îngrijirea pielii și efectele secundare",
       body: [
-        "Reacția cea mai frecventă este a pielii: din a doua sau a treia săptămână, zona tratată se poate înroși, usca sau deveni sensibilă, ca după o expunere prea lungă la soare, și se ameliorează în două–patru săptămâni de la ultima ședință. Oboseala este moderată și se adună treptat, iar o senzație de tensiune în sân poate persista câteva luni. Pe termen lung rămân uneori mici diferențe de culoare sau de fermitate a țesutului.",
+        "Reacția cea mai frecventă este a pielii: din a doua sau a treia săptămână, zona tratată se poate înroși, usca sau deveni sensibilă, ca după o expunere prea lungă la soare, și se ameliorează în două-patru săptămâni de la ultima ședință. Oboseala este moderată și se adună treptat, iar o senzație de tensiune în sân poate persista câteva luni. Pe termen lung rămân uneori mici diferențe de culoare sau de fermitate a țesutului.",
       ],
       list: [
         "Spală zona cu apă călduță și săpun neutru, fără frecare.",

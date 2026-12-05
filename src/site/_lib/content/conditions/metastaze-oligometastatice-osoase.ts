@@ -21,12 +21,12 @@ export const metastazeOligometastaticeOsoase: Condition = {
   },
   h1: "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț",
   intro:
-    "Nu toate metastazele cer același lucru. Uneori scopul este să scapi de o durere care nu mai cedează la calmante; alteori boala se rezumă la două–trei leziuni și merită tratată cu intenția de a câștiga timp. Radioterapia acoperă ambele situații, ambulatoriu, în una până la zece ședințe. Pentru pacienții din județul Neamț se face aproape de casă, într-un moment în care fiecare drum lung costă energie.",
+    "Nu toate metastazele cer același lucru. Uneori scopul este să scapi de o durere care nu mai cedează la calmante; alteori boala se rezumă la două-trei leziuni și merită tratată cu intenția de a câștiga timp. Radioterapia acoperă ambele situații, ambulatoriu, în una până la zece ședințe. Pentru pacienții din județul Neamț se face aproape de casă, într-un moment în care fiecare drum lung costă energie.",
   sections: [
     {
       heading: "Ce înseamnă boala oligometastatică",
       body: [
-        "Termenul descrie o boală răspândită, dar puțin răspândită: un număr mic de metastaze, de regulă până la trei–cinci, la un pacient la care tumora de origine este sub control. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În loc să tratăm doar leziunea care doare, putem trata toate leziunile vizibile cu doze mari, cu intenția de a le distruge. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
+        "Termenul descrie o boală răspândită, dar puțin răspândită: un număr mic de metastaze, de regulă până la trei-cinci, la un pacient la care tumora de origine este sub control. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În loc să tratăm doar leziunea care doare, putem trata toate leziunile vizibile cu doze mari, cu intenția de a le distruge. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
       ],
     },
     {
@@ -45,7 +45,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "SBRT pentru un număr mic de metastaze",
       body: [
-        "Radioterapia stereotaxică livrează, în una până la cinci ședințe, o doză mult mai mare pe ședință decât cea paliativă obișnuită, cu o cădere abruptă imediat în afara țintei. O folosim în boala oligometastatică, la leziunile care răspund slab la iradierea clasică — renale, melanom, sarcom — sau când regiunea a mai primit o dată iradiere. Cere planificare laborioasă, imobilizare fermă și verificare imagistică. O evităm însă când vertebra și-a pierdut stabilitatea ori când măduva este deja comprimată.",
+        "Radioterapia stereotaxică livrează, în una până la cinci ședințe, o doză mult mai mare pe ședință decât cea paliativă obișnuită, cu o cădere abruptă imediat în afara țintei. O folosim în boala oligometastatică, la leziunile care răspund slab la iradierea clasică - renale, melanom, sarcom - sau când regiunea a mai primit o dată iradiere. Cere planificare laborioasă, imobilizare fermă și verificare imagistică. O evităm însă când vertebra și-a pierdut stabilitatea ori când măduva este deja comprimată.",
       ],
     },
     {
@@ -62,7 +62,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Ce se întâmplă după tratament: durerea, mobilitatea, controalele",
       body: [
-        "Ameliorarea nu vine peste noapte. Sunt pacienți la care durerea se atenuează după câteva zile, dar cel mai des schimbarea se simte după două–patru săptămâni, iar efectul complet se judecă abia la șase. Se întâmplă și invers: imediat după iradiere durerea poate crește o zi sau două, iar un antiinflamator rezolvă situația. Nu opri antalgicele când începe tratamentul și nu le tăia brusc când durerea cedează.",
+        "Ameliorarea nu vine peste noapte. Sunt pacienți la care durerea se atenuează după câteva zile, dar cel mai des schimbarea se simte după două-patru săptămâni, iar efectul complet se judecă abia la șase. Se întâmplă și invers: imediat după iradiere durerea poate crește o zi sau două, iar un antiinflamator rezolvă situația. Nu opri antalgicele când începe tratamentul și nu le tăia brusc când durerea cedează.",
         "Pe măsură ce durerea scade, mișcarea redevine posibilă, iar osul se recalcifică în lunile următoare; de aceea kinetoterapia și încărcarea progresivă, stabilite cu ortopedul, contează mult. Reacțiile locale țin de regiunea tratată: la coloana dorsală o senzație de nod la înghițit, la bazin greață ușoară sau scaune moi. Anunță-ne dacă durerea se întoarce ori se mută în alt os: o leziune nouă poate fi tratată la rândul ei.",
       ],
     },

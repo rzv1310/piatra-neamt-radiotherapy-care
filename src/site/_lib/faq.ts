@@ -8,7 +8,7 @@ export type FaqEntry = { q: string; a: string };
 export const faqs: FaqEntry[] = [
   {
     q: "Se simte ceva în timpul iradierii?",
-    a: "Nu. Ședința nu doare și nu se simte în niciun fel — auzi doar aparatul care se rotește. Reacțiile apar treptat, după primele săptămâni, doar în zona tratată, și le urmărim la fiecare vizită.",
+    a: "Nu. Ședința nu doare și nu se simte în niciun fel - auzi doar aparatul care se rotește. Reacțiile apar treptat, după primele săptămâni, doar în zona tratată, și le urmărim la fiecare vizită.",
   },
   {
     q: "Cât durează un tratament complet?",

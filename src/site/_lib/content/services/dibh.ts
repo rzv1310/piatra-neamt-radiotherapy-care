@@ -16,7 +16,7 @@ export const dibh: ServiceCopy = {
   },
   h1: "DIBH în Piatra Neamț: iradiere în inspir profund",
   intro:
-    "La radioterapia sânului stâng, inima se află chiar sub zona de tratat. DIBH — iradierea în inspir profund menținut — rezolvă această vecinătate incomodă fără să scadă doza dată bolii: fasciculul lucrează doar în secundele în care ții aerul în piept. Este o manevră pe care o înveți în câteva minute și o repeți la fiecare ședință, aici, în Piatra Neamț, fără să te deplasezi într-un alt județ.",
+    "La radioterapia sânului stâng, inima se află chiar sub zona de tratat. DIBH - iradierea în inspir profund menținut - rezolvă această vecinătate incomodă fără să scadă doza dată bolii: fasciculul lucrează doar în secundele în care ții aerul în piept. Este o manevră pe care o înveți în câteva minute și o repeți la fiecare ședință, aici, în Piatra Neamț, fără să te deplasezi într-un alt județ.",
   sections: [
     {
       heading: "Ce este DIBH și ce problemă rezolvă",
@@ -27,7 +27,7 @@ export const dibh: ServiceCopy = {
     {
       heading: "De ce inima se depărtează la inspir profund",
       body: [
-        "Explicația este mecanică, nu misterioasă. Aerul care intră destinde plămânul stâng, diafragmul coboară, sternul urcă puțin, iar cordul — care nu poate ocupa același loc cu plămânul expandat — alunecă în jos și spre spate. Între peretele toracic iradiat și suprafața inimii se interpune o pernă de țesut pulmonar aerat, peste care trece câmpul de tratament. Câștigul nu rămâne o presupunere: la simulare se pot obține două seturi de imagini, unul în respirație obișnuită și altul cu aerul ținut în piept, iar planurile calculate pe fiecare arată limpede cât ar primi cordul în fiecare variantă.",
+        "Explicația este mecanică, nu misterioasă. Aerul care intră destinde plămânul stâng, diafragmul coboară, sternul urcă puțin, iar cordul - care nu poate ocupa același loc cu plămânul expandat - alunecă în jos și spre spate. Între peretele toracic iradiat și suprafața inimii se interpune o pernă de țesut pulmonar aerat, peste care trece câmpul de tratament. Câștigul nu rămâne o presupunere: la simulare se pot obține două seturi de imagini, unul în respirație obișnuită și altul cu aerul ținut în piept, iar planurile calculate pe fiecare arată limpede cât ar primi cordul în fiecare variantă.",
       ],
     },
     {
@@ -52,7 +52,7 @@ export const dibh: ServiceCopy = {
     {
       heading: "Cum se controlează respirația în timpul ședinței",
       body: [
-        "Nimic nu se lasă pe seama memoriei sau a intuiției. Un sistem de monitorizare a respirației urmărește poziția toracelui și o compară cu cea înregistrată la simulare, iar aparatul de tratament este legat de el printr-un prag: fasciculul pornește doar cât timp te afli în fereastra stabilită și se oprește de la sine în clipa în care ieși din ea. Nu contează dacă motivul este expirul, o tuse sau o mișcare involuntară — iradierea se întrerupe automat, fără urmări. Înainte de reprize se face verificarea imagistică obișnuită, iar echipa îți spune prin interfon când să inspiri, când să menții și când poți respira liber.",
+        "Nimic nu se lasă pe seama memoriei sau a intuiției. Un sistem de monitorizare a respirației urmărește poziția toracelui și o compară cu cea înregistrată la simulare, iar aparatul de tratament este legat de el printr-un prag: fasciculul pornește doar cât timp te afli în fereastra stabilită și se oprește de la sine în clipa în care ieși din ea. Nu contează dacă motivul este expirul, o tuse sau o mișcare involuntară - iradierea se întrerupe automat, fără urmări. Înainte de reprize se face verificarea imagistică obișnuită, iar echipa îți spune prin interfon când să inspiri, când să menții și când poți respira liber.",
       ],
     },
     {
@@ -64,7 +64,7 @@ export const dibh: ServiceCopy = {
     {
       heading: "De ce contează doza cardiacă pe termen lung",
       body: [
-        "Radioterapia sânului este un tratament urmat, cel mai adesea, de mulți ani de viață. Tocmai de aceea privim dincolo de săptămânile de acum: efectele asupra inimii nu se manifestă imediat, ci după un deceniu sau mai mult, iar riscul urmează doza primită de cord — cu cât rămâne mai mică, cu atât mai bine. În comparație cu o ședință în respirație liberă, doza încasată de cord scade cu până la 63%, iar arterele coronare din vecinătate primesc, la rândul lor, mai puțin. Scrisorile medicale și rezultatele controalelor ajung la medicul oncolog curant, ca urmărirea de după tratament să rămână coerentă.",
+        "Radioterapia sânului este un tratament urmat, cel mai adesea, de mulți ani de viață. Tocmai de aceea privim dincolo de săptămânile de acum: efectele asupra inimii nu se manifestă imediat, ci după un deceniu sau mai mult, iar riscul urmează doza primită de cord - cu cât rămâne mai mică, cu atât mai bine. În comparație cu o ședință în respirație liberă, doza încasată de cord scade cu până la 63%, iar arterele coronare din vecinătate primesc, la rândul lor, mai puțin. Scrisorile medicale și rezultatele controalelor ajung la medicul oncolog curant, ca urmărirea de după tratament să rămână coerentă.",
       ],
     },
   ],

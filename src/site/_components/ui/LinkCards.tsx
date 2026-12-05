@@ -9,7 +9,7 @@ export type LinkCardItem = {
   sub?: string;
 };
 
-/** Grid of link cards — related treatments, conditions, hub listings. */
+/** Grid of link cards - related treatments, conditions, hub listings. */
 export function LinkCardGrid({
   items,
   columns = 3,

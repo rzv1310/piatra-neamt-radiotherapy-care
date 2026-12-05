@@ -35,7 +35,7 @@ export type ContentPageProps = {
 
 /**
  * Long-form page shell shared by treatment (`/servicii/*`) and condition
- * (`/afectiuni/*`) pages: intro plate → article → FAQ plate → related links →
+ * (`/afectiuni/*`) pages: intro plate → article → FAQ plate → related links
  * contact CTA. Server component; motion comes from the client primitives.
  */
 export function ContentPage(props: ContentPageProps) {

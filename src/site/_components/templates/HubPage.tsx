@@ -80,7 +80,7 @@ export function HubPage({
               href={crossLink.href}
               className="text-[15px] font-semibold text-teal-deep underline-offset-4 hover:underline"
             >
-              {crossLink.label} →
+              {crossLink.label}
             </Link>
           </div>
         </FadeIn>

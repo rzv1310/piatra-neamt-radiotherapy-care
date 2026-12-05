@@ -2,7 +2,7 @@ import { doctor } from "../../_lib/doctor";
 import { formatRoDate } from "../../_lib/format";
 
 /**
- * Visible counterpart of `MedicalWebPage.lastReviewed` / `reviewedBy` —
+ * Visible counterpart of `MedicalWebPage.lastReviewed` / `reviewedBy` -
  * Google expects medical content to show who reviewed it and when.
  */
 export function ReviewedBy({

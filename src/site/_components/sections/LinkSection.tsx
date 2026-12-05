@@ -35,7 +35,7 @@ export function LinkSection({
               href={moreHref}
               className="text-[14px] font-semibold text-teal-deep underline-offset-4 hover:underline"
             >
-              {moreLabel} →
+              {moreLabel}
             </Link>
           ) : null}
         </div>

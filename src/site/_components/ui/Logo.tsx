@@ -2,7 +2,7 @@ import Link from "../../next/link";
 
 /**
  * Brand mark: an open ring (the aperture / care) cradling a focal point, with a
- * warm beam striking that focus — the convergence of a single shaped beam on
+ * warm beam striking that focus - the convergence of a single shaped beam on
  * one target, the essence of modern radiotherapy. Deliberately abstract, not a
  * genre cliché (no crosshair, atom, ribbon or cross), and built from plain
  * paths so it renders identically in the header and as a favicon.

@@ -31,12 +31,12 @@ type Props = {
 /**
  * The signature surface of the site. A rounded full-width card inside a
  * horizontal gutter. The outer wrapper is `position: sticky` so each plate
- * pins to the viewport and the next plate slides up over it — the card-stack
+ * pins to the viewport and the next plate slides up over it - the card-stack
  * effect ported from hauskit.
  *
  * Smart sticky offset (hauskit behavior): plates that fit pin at
- * `--top-inset`; plates taller than the viewport scroll fully through —
- * exposing all content top-to-bottom — then pin with their bottom flush
+ * `--top-inset`; plates taller than the viewport scroll fully through -
+ * exposing all content top-to-bottom - then pin with their bottom flush
  * against the viewport bottom while the next plate covers them. The header
  * is a transparent floating overlay, so a frozen tall plate's top is cut by
  * the viewport edge (normal scrolled-content look), never by a header bar.

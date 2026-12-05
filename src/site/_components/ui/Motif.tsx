@@ -1,5 +1,5 @@
 /**
- * Precision-ring motif — concentric dose-contour rings with a crosshair.
+ * Precision-ring motif - concentric dose-contour rings with a crosshair.
  * A recurring brand mark evoking radiotherapy targeting. Pure SVG (server-safe);
  * pair with `.spin-slow` on a wrapper for a slow, optional rotation.
  */

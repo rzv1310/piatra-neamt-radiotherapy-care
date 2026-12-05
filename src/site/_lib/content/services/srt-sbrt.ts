@@ -4,7 +4,7 @@ export const srtSbrt: ServiceCopy = {
   seo: {
     title: "SBRT și SRT în Piatra Neamț · radioterapie stereotaxică",
     description:
-      "SRT/SBRT în Piatra Neamț: doze mari în 3–5 ședințe, cu precizie milimetrică, pentru leziuni pulmonare, hepatice, prostatice sau vertebrale.",
+      "SRT/SBRT în Piatra Neamț: doze mari în 3-5 ședințe, cu precizie milimetrică, pentru leziuni pulmonare, hepatice, prostatice sau vertebrale.",
     keywords: [
       "SBRT Piatra Neamț",
       "radioterapie stereotaxică Piatra Neamț",
@@ -16,13 +16,13 @@ export const srtSbrt: ServiceCopy = {
   },
   h1: "SRT / SBRT în Piatra Neamț: radioterapie stereotaxică",
   intro:
-    "SRT și SBRT descriu aceeași idee: o doză foarte mare, adunată pe un volum mic și livrată în trei, patru sau cinci ședințe. Denumirea SBRT se folosește atunci când ținta nu se află în creier, ci undeva în corp. Tratamentul se încheie într-o săptămână sau două, fără internare — ceea ce contează mult pentru pacienții din județul Neamț și din zonele învecinate. Indicația o stabilim împreună cu medicul oncolog curant.",
+    "SRT și SBRT descriu aceeași idee: o doză foarte mare, adunată pe un volum mic și livrată în trei, patru sau cinci ședințe. Denumirea SBRT se folosește atunci când ținta nu se află în creier, ci undeva în corp. Tratamentul se încheie într-o săptămână sau două, fără internare - ceea ce contează mult pentru pacienții din județul Neamț și din zonele învecinate. Indicația o stabilim împreună cu medicul oncolog curant.",
   sections: [
     {
       heading: "Radioterapia stereotaxică fracționată: doze mari, puține ședințe",
       body: [
-        "Într-o schemă clasică, doza se împarte în douăzeci–treizeci de porții mici, ca țesuturile sănătoase din jur să se refacă între ele. Stereotaxia răstoarnă raportul: volumul iradiat este mult mai mic și net delimitat, așa că doza pe ședință poate crește de câteva ori fără ca structurile din jur să depășească limitele lor de siguranță. Ținta nu mai primește un tratament care o ține în loc, ci unul menit să o distrugă — de aici expresia doză ablativă.",
-        "De ce mai împărțim totuși doza în câteva fracții, în loc să o livrăm dintr-o dată? Pentru că unele ținte sunt mai voluminoase sau au lângă ele organe care nu tolerează un asemenea vârf: bronhia principală, esofagul, măduva, intestinul. Ședințele se programează la una–două zile distanță, nu zilnic, iar în cazuri alese schema ajunge la opt sau zece fracții.",
+        "Într-o schemă clasică, doza se împarte în douăzeci-treizeci de porții mici, ca țesuturile sănătoase din jur să se refacă între ele. Stereotaxia răstoarnă raportul: volumul iradiat este mult mai mic și net delimitat, așa că doza pe ședință poate crește de câteva ori fără ca structurile din jur să depășească limitele lor de siguranță. Ținta nu mai primește un tratament care o ține în loc, ci unul menit să o distrugă - de aici expresia doză ablativă.",
+        "De ce mai împărțim totuși doza în câteva fracții, în loc să o livrăm dintr-o dată? Pentru că unele ținte sunt mai voluminoase sau au lângă ele organe care nu tolerează un asemenea vârf: bronhia principală, esofagul, măduva, intestinul. Ședințele se programează la una-două zile distanță, nu zilnic, iar în cazuri alese schema ajunge la opt sau zece fracții.",
       ],
     },
     {
@@ -46,7 +46,7 @@ export const srtSbrt: ServiceCopy = {
     {
       heading: "Ce face posibilă precizia: imobilizare, imagini, verificare zilnică",
       body: [
-        "Marja lăsată în jurul țintei se măsoară în milimetri, deci fiecare verigă a lanțului trebuie să fie la fel de sigură. Simularea începe cu poziția: te așezăm pe accesoriile de imobilizare alese pentru regiunea tratată — pernă vidată, suport pentru brațe sau abdomen — și le reglăm până când stai comod, fiindcă o poziție comodă este și una repetabilă. Urmează CT-ul de simulare, cu felii subțiri; la țintele care urcă și coboară cu respirația adăugăm o achiziție a întregului ciclu respirator.",
+        "Marja lăsată în jurul țintei se măsoară în milimetri, deci fiecare verigă a lanțului trebuie să fie la fel de sigură. Simularea începe cu poziția: te așezăm pe accesoriile de imobilizare alese pentru regiunea tratată - pernă vidată, suport pentru brațe sau abdomen - și le reglăm până când stai comod, fiindcă o poziție comodă este și una repetabilă. Urmează CT-ul de simulare, cu felii subțiri; la țintele care urcă și coboară cu respirația adăugăm o achiziție a întregului ciclu respirator.",
         "Pe aceste imagini, Dr. Tudor Ciobanu conturează ținta și fiecare organ din vecinătate, iar fizicianul medical construiește planul și îl verifică prin măsurători pe acceleratorul liniar. Nimic legat de poziție nu se ia pe încredere: înaintea fiecărei fracții se face o verificare imagistică pe masă, iar fasciculul pornește doar după ce abaterile coboară sub pragul din protocol.",
       ],
     },
@@ -62,11 +62,11 @@ export const srtSbrt: ServiceCopy = {
         "Fiindcă volumul iradiat este mic, reacțiile rămân de obicei limitate și strict locale. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; ne spui la fiecare vizită ce ai simțit, ca să ajustăm din mers.",
       ],
       list: [
-        "Plămân — tuse seacă și, mai târziu, o inflamație pulmonară locală care se tratează medicamentos.",
-        "Perete toracic — durere la nivelul coastelor, când leziunea este lipită de ele.",
-        "Ficat și pancreas — greață, poftă de mâncare scăzută, disconfort abdominal câteva zile.",
-        "Prostată — urinări mai dese și iritație intestinală trecătoare.",
-        "Coloană — durere accentuată în primele zile, înainte de ameliorare.",
+        "Plămân: tuse seacă și, mai târziu, o inflamație pulmonară locală care se tratează medicamentos.",
+        "Perete toracic: durere la nivelul coastelor, când leziunea este lipită de ele.",
+        "Ficat și pancreas: greață, poftă de mâncare scăzută, disconfort abdominal câteva zile.",
+        "Prostată: urinări mai dese și iritație intestinală trecătoare.",
+        "Coloană: durere accentuată în primele zile, înainte de ameliorare.",
       ],
     },
   ],

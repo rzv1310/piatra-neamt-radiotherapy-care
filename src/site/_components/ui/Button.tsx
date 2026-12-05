@@ -16,7 +16,7 @@ export const btnVariants: Record<ButtonVariant, string> = {
   outline: "border border-white/70 text-paper hover:bg-white/10",
 };
 
-/** Deprecated sheen — kept as a no-op so existing imports don't break. */
+/** Deprecated sheen - kept as a no-op so existing imports don't break. */
 export function ButtonSweep(props: { variant: ButtonVariant }) {
   void props;
   return null;

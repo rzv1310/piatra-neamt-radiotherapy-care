@@ -6,7 +6,7 @@ import { Eyebrow } from "../ui/Section";
 
 /**
  * Minimal card shape. The full `Service` objects carry ~1000 words of page copy
- * each, so the server passes only what the carousel renders — importing
+ * each, so the server passes only what the carousel renders - importing
  * `services` here would ship every treatment page into the client bundle.
  */
 export type ServiceCard = {
@@ -19,7 +19,7 @@ export type ServiceCard = {
 };
 
 /**
- * Servicii — a tall section whose sticky inner pins to the viewport while
+ * Servicii - a tall section whose sticky inner pins to the viewport while
  * vertical scroll progress is translated into horizontal movement through the
  * treatment cards (the hauskit "Lucrări selectate" mechanism, ported here).
  * After the last card the section ends and normal vertical scrolling resumes,
@@ -101,7 +101,7 @@ export function Servicii({ services }: { services: ServiceCard[] }) {
                 href="/servicii"
                 className="ml-1 text-teal underline-offset-4 hover:underline"
               >
-                toate tratamentele →
+                toate tratamentele
               </Link>
             </p>
           </div>

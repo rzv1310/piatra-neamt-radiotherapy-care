@@ -39,7 +39,7 @@ export const cancerProstata: Condition = {
     {
       heading: "Grupele de risc și rolul tratamentului hormonal",
       body: [
-        "Valoarea PSA, grupa de grad (scorul Gleason) și extensia tumorii la RMN împart boala localizată în risc scăzut, intermediar și înalt. Grupa decide ce iradiem — prostata singură, împreună cu veziculele seminale sau, în formele agresive, și ganglionii pelvini — și dacă adăugăm tratament hormonal. Deprivarea androgenică scade testosteronul care hrănește tumora și crește eficiența iradierii: în riscul intermediar durează câteva luni, în cel înalt poate continua doi–trei ani și începe, de regulă, înaintea primei ședințe. Poate da bufeuri, oboseală și scăderea libidoului, motiv pentru care o urmărim împreună cu medicul care ți-a prescris-o.",
+        "Valoarea PSA, grupa de grad (scorul Gleason) și extensia tumorii la RMN împart boala localizată în risc scăzut, intermediar și înalt. Grupa decide ce iradiem - prostata singură, împreună cu veziculele seminale sau, în formele agresive, și ganglionii pelvini - și dacă adăugăm tratament hormonal. Deprivarea androgenică scade testosteronul care hrănește tumora și crește eficiența iradierii: în riscul intermediar durează câteva luni, în cel înalt poate continua doi-trei ani și începe, de regulă, înaintea primei ședințe. Poate da bufeuri, oboseală și scăderea libidoului, motiv pentru care o urmărim împreună cu medicul care ți-a prescris-o.",
       ],
     },
     {
@@ -48,9 +48,9 @@ export const cancerProstata: Condition = {
         "Prostata este sensibilă la fracții mari de doză, iar asta a permis scurtarea tratamentului fără pierderi de eficacitate. Toate cele trei variante de mai jos se administrează ambulatoriu și păstrează aceeași intenție curativă; alegerea între ele ține de grupa de risc, de volumul prostatei, de simptomele urinare pe care le ai și de tratamentele asociate.",
       ],
       list: [
-        "Schema clasică: 37–39 de ședințe zilnice, aproximativ opt săptămâni, folosită azi mai ales când se iradiază și ganglionii pelvini.",
+        "Schema clasică: 37-39 de ședințe zilnice, aproximativ opt săptămâni, folosită azi mai ales când se iradiază și ganglionii pelvini.",
         "Hipofracționarea moderată: în jur de 20 de ședințe în patru săptămâni, varianta obișnuită pentru majoritatea pacienților.",
-        "SBRT: 5 ședințe administrate la o zi–două distanță, pentru cazuri selecționate, cu prostată de volum moderat și simptome urinare minime.",
+        "SBRT: 5 ședințe administrate la o zi-două distanță, pentru cazuri selecționate, cu prostată de volum moderat și simptome urinare minime.",
       ],
     },
     {
@@ -62,7 +62,7 @@ export const cancerProstata: Condition = {
     {
       heading: "Pregătirea de dinaintea fiecărei ședințe",
       body: [
-        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei o cantitate fixă de apă cu un interval fix înainte de tratament — același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-ne înainte de a intra în sală.",
+        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei o cantitate fixă de apă cu un interval fix înainte de tratament - același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-ne înainte de a intra în sală.",
       ],
     },
     {

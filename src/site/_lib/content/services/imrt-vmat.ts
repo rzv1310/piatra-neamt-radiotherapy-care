@@ -43,10 +43,10 @@ export const imrtVmat: ServiceCopy = {
         "Beneficiul crește cu cât organele sensibile stau mai aproape de tumoră și cu cât anatomia lasă mai puțin loc de manevră. Nu orice diagnostic are nevoie de intensitate modulată, dar există localizări în care ea a devenit modul obișnuit de lucru. Acestea sunt situațiile în care o recomandăm cel mai frecvent:",
       ],
       list: [
-        "Prostată — cu rectul și vezica ferite de doza mare, devin posibile scheme cu mai puține ședințe.",
-        "Cap și gât — glandele salivare și structurile înghițirii primesc mai puțin, cu efect asupra vieții de după tratament.",
-        "Plămân și mediastin — doza rămâne sub control la plămânul sănătos, la esofag și la inimă.",
-        "Pelvis — intestinul subțire și vezica se mențin sub limitele stabilite pe toată durata schemei.",
+        "Prostată: cu rectul și vezica ferite de doza mare, devin posibile scheme cu mai puține ședințe.",
+        "Cap și gât: glandele salivare și structurile înghițirii primesc mai puțin, cu efect asupra vieții de după tratament.",
+        "Plămân și mediastin: doza rămâne sub control la plămânul sănătos, la esofag și la inimă.",
+        "Pelvis: intestinul subțire și vezica se mențin sub limitele stabilite pe toată durata schemei.",
       ],
     },
     {
