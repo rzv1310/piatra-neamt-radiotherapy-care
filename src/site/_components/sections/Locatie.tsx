@@ -1,0 +1,50 @@
+import { clinic } from "../../_lib/clinic";
+import { ArrowIcon } from "../ui/Button";
+import { FadeIn } from "../ui/motion/FadeIn";
+import { Eyebrow, SectionHeading } from "../ui/Section";
+import { MapEmbed } from "./MapEmbed";
+
+export function Locatie() {
+  const info: Array<[string, string]> = [
+    ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`],
+    ["Program", `${clinic.hours.days} ${clinic.hours.time}`],
+    ["Telefon", clinic.contact.phone],
+    ["Email", clinic.contact.email],
+  ];
+
+  return (
+    <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:items-start lg:gap-12">
+      <FadeIn className="lg:col-span-5 lg:self-start">
+        <Eyebrow index="07">Locație</Eyebrow>
+        <SectionHeading className="mt-5">
+          Unde ne găsești în Piatra Neamț.
+        </SectionHeading>
+        <dl className="mt-8 border-t border-line">
+          {info.map(([k, v]) => (
+            <div key={k} className="border-b border-line py-4">
+              <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                {k}
+              </dt>
+              <dd className="mt-1 font-serif text-[19px] leading-tight text-ink">
+                {v}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <a
+          href={clinic.maps.short}
+          target="_blank"
+          rel="noreferrer"
+          className="group mt-6 inline-flex min-h-12 items-center gap-2 rounded-full bg-teal-deep px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-ink"
+        >
+          Deschide în Google Maps
+          <ArrowIcon />
+        </a>
+      </FadeIn>
+
+      <FadeIn delay={120} className="lg:col-span-7 lg:self-stretch">
+        <MapEmbed src={clinic.maps.embed} />
+      </FadeIn>
+    </div>
+  );
+}

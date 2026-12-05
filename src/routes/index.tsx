@@ -1,21 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
+import Page, { metadata } from "@/site/pages/home";
+import { toHead } from "@/site/head";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Radioterapie Piatra Neamț" },
-      { name: "description", content: "Radioterapie Piatra Neamț" },
-    ],
-  }),
-  component: Index,
+  head: () => toHead(metadata),
+  component: Page,
 });
-
-function Index() {
-  return (
-    <main className="flex min-h-screen items-center justify-center bg-background px-4">
-      <h1 className="text-center text-4xl font-bold text-foreground md:text-6xl">
-        Radioterapie Piatra Neamț
-      </h1>
-    </main>
-  );
-}

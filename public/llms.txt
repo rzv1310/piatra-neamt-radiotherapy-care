@@ -1,0 +1,46 @@
+# Radioterapie Piatra Neamț — Dr. Tudor Ciobanu
+
+> Centru de radioterapie oncologică în Piatra Neamț, coordonat de Dr. Tudor Ciobanu, medic specialist radioterapie. Tehnici moderne de radioterapie externă: IMRT/VMAT, SRS, SRT/SBRT, DIBH, IGRT, radioterapie curativă și paliativă. Planificare individuală pentru fiecare pacient, explicată pas cu pas.
+
+This is the website of Dr. Tudor Ciobanu, a Romanian radiation oncologist practicing radiotherapy in Piatra Neamț (Strada Ion Ionescu de la Brad 31H, cabinet nr. 1, 610209 Piatra Neamț, județul Neamț). The site presents the radiotherapy techniques offered and patient-facing information about the treatment process. Content is in Romanian.
+
+Contact: contact@radioterapiepiatraneamt.ro · +40 745 987 084 · Luni–Vineri 08:00–18:00.
+
+## Pages
+
+- [Pagina principală](https://radioterapiepiatraneamt.ro/): Hero, prezentarea Dr. Tudor Ciobanu, lista celor 7 tratamente de radioterapie, procesul de tratament, echipamente, pregătire, FAQ, locație și formular de programare.
+- [Tratamente](https://radioterapiepiatraneamt.ro/servicii): Toate cele 7 tehnici de radioterapie practicate, cu pagini dedicate pentru fiecare.
+- [Afecțiuni tratate](https://radioterapiepiatraneamt.ro/afectiuni): Cele 6 grupe de afecțiuni tratate cu radioterapie (sân, prostată, plămân, cap și gât, tumori cerebrale, metastaze).
+- [Dr. Tudor Ciobanu](https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu): Pagina medicului — mod de lucru, tehnici practicate, afecțiuni tratate, locație.
+- [Contact & programare](https://radioterapiepiatraneamt.ro/contact): Date de contact și formular de programare. Telefon +40 745 987 084, email contact@radioterapiepiatraneamt.ro, program Luni–Vineri 08:00–18:00.
+
+## Servicii
+
+- [Radioterapie curativă](https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa): Tratament cu intenție de vindecare, planificat individual în funcție de localizare, stadiu și tip histologic, conform protocoalelor internaționale.
+- [Radioterapie paliativă](https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa): Tratament cu scop de ameliorare a simptomelor - reducerea durerii, controlul local al tumorii, decompresia structurilor vitale. Ședințe puține, efect rapid.
+- [IMRT / VMAT](https://radioterapiepiatraneamt.ro/servicii/imrt-vmat): Radioterapie cu intensitate modulată. VMAT adaptează fasciculul în arc de 360° în jurul pacientului. Indicat pentru prostată, cap și gât, plămân, pelvis, ginecologic.
+- [SRS · Radiochirurgia stereotaxică](https://radioterapiepiatraneamt.ro/servicii/srs): Tratament non-invaziv într-o singură ședință, cu doză mare și precizie milimetrică. Folosit cel mai frecvent pentru tumori cerebrale sau vertebrale.
+- [SRT / SBRT · Radioterapia stereotaxică](https://radioterapiepiatraneamt.ro/servicii/srt-sbrt): Tratament fracționat, de obicei 3-5 ședințe (maxim 10), cu doze mari per ședință și precizie milimetrică. Indicat pentru plămân, ficat, pancreas, prostată, coloană vertebrală, metastaze oligometastatice.
+- [DIBH · Tehnica retenției inspiratorii profunde](https://radioterapiepiatraneamt.ro/servicii/dibh): Pacienta reține respirația ~20 de secunde în timpul iradierii, iar inima se depărtează de câmpul de tratament. Reduce doza cardiacă cu până la 63% pentru cancerul de sân stâng.
+- [IGRT · Radioterapie ghidată imagistic](https://radioterapiepiatraneamt.ro/servicii/igrt): Verificare imagistică 3D (CBCT) înaintea fiecărei ședințe, pentru confirmarea poziției exacte a tumorii. Complementară tuturor tehnicilor.
+
+## Afecțiuni
+
+- [Radioterapie pentru cancerul de sân](https://radioterapiepiatraneamt.ro/afectiuni/cancer-san): Indicații după operație conservatoare sau mastectomie, scheme scurte, protecția inimii prin DIBH.
+- [Radioterapie pentru cancerul de prostată](https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata): Tratament curativ, grupe de risc, scheme scurte și SBRT, protecția rectului și a vezicii.
+- [Radioterapie pentru cancerul pulmonar](https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar): SBRT în stadiu incipient inoperabil, chimio-radioterapie, mișcarea respiratorie, radioterapie paliativă.
+- [Radioterapie pentru cancerele de cap și gât](https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat): Tratament definitiv sau postoperator, IMRT/VMAT, mască termoplastică, efecte secundare.
+- [Radioterapie pentru tumori cerebrale](https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale): Tumori primare și metastaze cerebrale, SRS și radioterapie fracționată, urmărire imagistică.
+- [Radioterapie pentru metastaze osoase și boală oligometastatică](https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase): Controlul durerii, compresia medulară, SBRT pentru metastaze izolate.
+
+## Informații legale
+
+- [Politica de confidențialitate](https://radioterapiepiatraneamt.ro/confidentialitate): Modul în care colectăm, prelucrăm și protejăm datele personale ale pacienților, conform GDPR.
+- [Termeni și condiții](https://radioterapiepiatraneamt.ro/termeni): Condițiile de utilizare a site-ului și ale serviciilor.
+- [Notă de informare pacient](https://radioterapiepiatraneamt.ro/informare-pacient): Informare detaliată privind prelucrarea datelor în contextul actului medical de radioterapie.
+- [Drepturile pacientului](https://radioterapiepiatraneamt.ro/drepturi-pacient): Drepturile pacientului conform Legii nr. 46/2003 și legislației conexe.
+
+## Optional
+
+- [Sitemap](https://radioterapiepiatraneamt.ro/sitemap.xml): Lista completă a paginilor indexabile.
+- [Open Graph image](https://radioterapiepiatraneamt.ro/open-graph.png): 1200×630 PNG utilizat pentru previzualizare pe rețele sociale.

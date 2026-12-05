@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Radioterapie Piatra Neamț (ported from a Next.js site)
+- Site code lives in `src/site/` (`_components`, `_lib`, `pages`) with relative imports kept from the original; routes in `src/routes/` are thin wrappers. Why: keeps the original structure diffable against the source archive.
+- `src/site/next/` shims next/link, next/image, next/navigation and the Metadata type; `src/site/head.ts` turns metadata objects into head(). Why: content files stay unchanged from the original.
+- tsconfig has noUncheckedIndexedAccess, noPropertyAccessFromIndexSignature and exactOptionalPropertyTypes off. Why: the ported code was written without them.
+- The contact form posts to `/__forms.html` (Netlify Forms) on purpose; the user chose to keep it. Why: the site is meant to be hosted on Netlify.

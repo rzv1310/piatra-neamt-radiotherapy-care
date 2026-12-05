@@ -1,0 +1,201 @@
+import type { Metadata } from "../next";
+import Image from "../next/image";
+import { JsonLd } from "../_components/seo/JsonLd";
+import { Plate } from "../_components/layout/Plate";
+import { ContactCta } from "../_components/sections/ContactCta";
+import { LinkSection } from "../_components/sections/LinkSection";
+import { Locatie } from "../_components/sections/Locatie";
+import { ArrowIcon } from "../_components/ui/Button";
+import { Breadcrumbs } from "../_components/ui/Breadcrumbs";
+import { FadeIn } from "../_components/ui/motion/FadeIn";
+import { MagneticButton } from "../_components/ui/motion/MagneticButton";
+import { TextReveal } from "../_components/ui/motion/TextReveal";
+import { Eyebrow } from "../_components/ui/Section";
+import { clinic } from "../_lib/clinic";
+import { conditions } from "../_lib/conditions";
+import { doctor } from "../_lib/doctor";
+import { photos } from "../_lib/images";
+import { doctorPath } from "../_lib/nav";
+import { services } from "../_lib/services";
+import {
+  buildMetadata,
+  conditionPath,
+  jsonLdPhysicianPage,
+  servicePath,
+} from "../_lib/site";
+
+export const metadata: Metadata = buildMetadata({
+  title: { absolute: "Dr. Tudor Ciobanu · Radioterapie Piatra Neamț" },
+  description:
+    "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț: formare, experiență, tehnici practicate și afecțiuni tratate. Programează un consult.",
+  keywords: [
+    "Dr. Tudor Ciobanu",
+    "medic specialist radioterapie Piatra Neamț",
+    "medic radioterapie Piatra Neamț",
+    "radioterapeut Neamț",
+    "consult radioterapie Piatra Neamț",
+    "a doua opinie radioterapie",
+  ],
+  path: doctorPath,
+  type: "profile",
+  image: { url: photos.doctorPortrait, alt: photos.doctorPortraitAlt },
+});
+
+/** Credential rows rendered from verified doctor data. */
+function credentialRows() {
+  const c = doctor.credentials;
+  const rows: { label: string; value: string; href?: string }[] = [];
+  if (c.specialistSince)
+    rows.push({
+      label: "Specialitate",
+      value: `Medic specialist radioterapie (din ${c.specialistSince})`,
+    });
+  if (c.training)
+    rows.push({ label: "Formare profesională", value: c.training });
+  if (c.education) rows.push({ label: "Studii", value: c.education });
+  if (c.affiliation)
+    rows.push({
+      label: "Activitate clinică",
+      value: c.affiliation,
+      href: doctor.sameAs[0],
+    });
+  if (c.srro) rows.push({ label: "Afiliere", value: c.srro });
+  if (c.estro) rows.push({ label: "Afiliere", value: c.estro });
+  if (c.experienceYears)
+    rows.push({ label: "Experiență", value: `${c.experienceYears} ani` });
+  return rows;
+}
+
+export default function DoctorPage() {
+  const rows = credentialRows();
+
+  return (
+    <>
+      <JsonLd data={jsonLdPhysicianPage()} />
+
+      <Plate tone="page" fill={false}>
+        <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:items-center lg:gap-16">
+          <div className="lg:col-span-7">
+            <FadeIn>
+              <Breadcrumbs
+                items={[{ href: "/", label: "Acasă" }, { label: doctor.name }]}
+              />
+            </FadeIn>
+            <FadeIn>
+              <div className="mt-8">
+                <Eyebrow>{doctor.title}</Eyebrow>
+              </div>
+            </FadeIn>
+            <TextReveal
+              as="h1"
+              text={`${doctor.name}, medic specialist radioterapie în Piatra Neamț`}
+              delay={80}
+              className="mt-4 font-serif text-[clamp(1.9rem,1.3rem+2.4vw,3.1rem)] leading-[1.06] text-ink"
+            />
+            <FadeIn delay={200}>
+              <blockquote className="mt-8 border-l-2 border-teal/40 pl-5 font-serif text-[clamp(1.2rem,1rem+1vw,1.6rem)] italic leading-[1.3] text-ink-soft">
+                „{doctor.quote}”
+              </blockquote>
+              <div
+                data-speakable
+                className="mt-7 flex max-w-2xl flex-col gap-4 text-[16px] leading-8 text-muted"
+              >
+                {doctor.approach.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+              {rows.length ? (
+                <dl className="mt-10 grid gap-3 sm:grid-cols-2">
+                  {rows.map((r, i) => (
+                    <div key={i} className="glass rounded-xl p-4">
+                      <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-sage">
+                        {r.label}
+                      </dt>
+                      <dd className="mt-1.5 text-[15px] leading-6 text-ink">
+                        {r.href ? (
+                          <a
+                            href={r.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal"
+                          >
+                            {r.value}
+                          </a>
+                        ) : (
+                          r.value
+                        )}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : null}
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <MagneticButton href="/contact" variant="primary">
+                  Programează un consult
+                  <ArrowIcon />
+                </MagneticButton>
+                <MagneticButton
+                  href={`tel:${clinic.contact.phoneHref}`}
+                  variant="outline"
+                  strength={0.2}
+                >
+                  Sună · {clinic.contact.phone}
+                </MagneticButton>
+              </div>
+            </FadeIn>
+          </div>
+
+          <FadeIn className="lg:col-span-5">
+            <div className="image-frame relative aspect-[4/5] rounded-[24px] shadow-portrait">
+              <Image
+                src={photos.doctorPortrait}
+                alt={photos.doctorPortraitAlt}
+                fill
+                priority
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </FadeIn>
+        </div>
+      </Plate>
+
+      <Plate tone="sand" fill={false}>
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-5 py-14 sm:px-8 sm:py-16">
+          <LinkSection
+            eyebrow="Tratamente"
+            title="Tehnicile pe care le practică"
+            moreHref="/servicii"
+            moreLabel="Toate tratamentele"
+            items={services.map((s) => ({
+              href: servicePath(s.slug),
+              code: s.code,
+              title: s.title,
+              sub: s.short,
+            }))}
+          />
+          <LinkSection
+            eyebrow="Afecțiuni"
+            title="Afecțiuni tratate"
+            moreHref="/afectiuni"
+            moreLabel="Toate afecțiunile"
+            items={conditions.map((c) => ({
+              href: conditionPath(c.slug),
+              code: c.code,
+              title: c.name,
+              sub: c.short,
+            }))}
+          />
+        </div>
+      </Plate>
+
+      <Plate tone="page" fill={false} id="locatie">
+        <Locatie />
+      </Plate>
+
+      <Plate tone="dark" fill={false}>
+        <ContactCta />
+      </Plate>
+    </>
+  );
+}

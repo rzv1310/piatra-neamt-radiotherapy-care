@@ -1,0 +1,51 @@
+/*
+ * Verified from Dr. Tudor Ciobanu's public Amethyst profile
+ * (https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/).
+ * TODO(client): add UMF graduation details, SRRO/ESTRO membership numbers,
+ * and additional public profiles (Google Business Profile, LinkedIn) as available.
+ */
+export const doctor = {
+  name: "Dr. Tudor Ciobanu",
+  shortName: "Dr. Ciobanu",
+  /** Topics for schema.org `knowsAbout` (derived from the treatments offered). */
+  knowsAbout: [
+    "Radioterapie oncologică",
+    "IMRT / VMAT",
+    "Radiochirurgie stereotaxică (SRS)",
+    "Radioterapie stereotaxică (SBRT)",
+    "Radioterapie ghidată imagistic (IGRT)",
+    "DIBH (retenție inspiratorie profundă)",
+  ],
+  /** Public profiles that confirm the doctor's identity (schema.org `sameAs`). */
+  sameAs: [
+    "https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/",
+  ] as string[],
+  title: "Medic specialist radioterapie",
+  specialty: "Radioterapie oncologică",
+  /** Signature line, quoted verbatim on the homepage. */
+  quote:
+    "Fiecare plan de tratament este conceput pentru un singur pacient: al tău.",
+  /*
+   * How the doctor works. Derived from existing site copy (individual
+   * planning, team collaboration, step-by-step explanations) and verified
+   * public profile facts.
+   */
+  approach: [
+    "Înainte de planificare, analizăm în detaliu diagnosticul, contextul clinic și așteptările tale. Niciun plan nu seamănă cu altul, pentru că niciun pacient nu seamănă cu altul.",
+    "Planurile sunt individualizate și elaborate împreună cu fizicienii medicali și cu medicul oncolog curant, conform protocoalelor internaționale.",
+    "Întrebările tale își au locul în fiecare etapă: la consult, la simulare și la fiecare ședință de tratament.",
+  ],
+  credentials: {
+    specialistSince: 2021,
+    training: "Institutul Regional de Oncologie Iași",
+    affiliation: "Centrul Medical Amethyst Piatra Neamț",
+  } as {
+    specialistSince?: number;
+    training?: string;
+    affiliation?: string;
+    srro?: string;
+    estro?: string;
+    education?: string;
+    experienceYears?: number;
+  },
+} as const;

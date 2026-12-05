@@ -1,156 +1,364 @@
-/*
- * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
- * - Keep every @import in this top block, above @theme and the rest of the file. Install an
- *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
- *   build resolves @import from the filesystem. Load those with a <link> in the head() of
- *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
- */
+/* Design system ported from the original site (globals.css). Fonts load via <link> in __root.tsx. */
 @import "tailwindcss" source(none);
 @source "../src";
-@import "tw-animate-css";
-
-@custom-variant dark (&:is(.dark *));
 
 /*
- * Design system definition.
- *
- * The design lives in this file: oklch color tokens on the shadcn variables
- * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
- * new tokens as needed, font tokens, and custom styles and animations.
- *
- * The @theme inline block maps CSS custom properties to Tailwind utility
- * classes (e.g. --color-primary -> bg-primary, text-primary).
- *
- * The :root and .dark blocks define the actual color values using oklch.
- * All colors MUST use oklch format.
- *
- * To add a new semantic color:
- * 1. Add the variable to :root (light value) and .dark (dark value)
- * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ * Design system: warm beige & brown, editorial, on a soft cream ground.
+ * White plates with a hairline border and a soft shadow float on the cream
+ * body, brown accents, calm serif heading accents. Warm and trustworthy,
+ * calm enough for an oncology clinic. Motion is fluid but never frantic.
  */
+@theme {
+  --color-cream: #faf8f3;
+  --color-paper: #ffffff;
+  --color-sand: #f1ebe0;
+  --color-ink: #241c14;
+  --color-ink-soft: #3a2f24;
+  --color-muted: #6f6253;
+  --color-line: #e8e1d4;
 
-@theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-ring-offset-background: var(--background);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
+  /* warm beige → brown ramp (token names kept; values re-skinned) */
+  --color-teal: #9a8160;
+  --color-teal-deep: #6e5a40;
+  --color-teal-soft: #ece2d2;
+  --color-aqua: #ad9067;
+  --color-mint: #e6d8c2;
+  --color-violet: #6e5a40;
+  --color-violet-soft: #efe7da;
+  --color-coral: #ad9067;
+  --color-coral-soft: #efe2d2;
+  --color-sage: #a8987f;
+  --color-clay: #ad9067;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+
+  --radius: 0.75rem;
+  --radius-lg: 1.125rem;
+  --radius-xl: 1.5rem;
+
+  --shadow-soft: 0 1px 2px rgba(60, 46, 32, 0.04),
+    0 12px 30px -22px rgba(60, 46, 32, 0.22);
+  --shadow-lift: 0 6px 18px rgba(60, 46, 32, 0.06),
+    0 28px 60px -38px rgba(60, 46, 32, 0.3);
+  --shadow-portrait: 0 40px 90px -46px rgba(60, 46, 32, 0.38);
+  --shadow-glow: 0 24px 60px -34px rgba(91, 74, 54, 0.35);
+
+  --animate-marquee: marquee 38s linear infinite;
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --text-display: clamp(2.85rem, 1.5rem + 6.4vw, 6rem);
+  --text-h2: clamp(2.1rem, 1.3rem + 3.4vw, 3.5rem);
 }
 
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  /* Reserve the scrollbar gutter so locking scroll (menu open) doesn't shift. */
+  scrollbar-gutter: stable;
 }
 
+body {
+  position: relative;
+  /* Soft cream ground so the white plates read as cards floating on warmth. */
+  background-color: var(--color-cream);
+  background-image: none;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* No overflow container here — it would break the sticky card-stack. */
+}
+
+::selection {
+  background-color: var(--color-teal);
+  color: #fff;
+}
+
+/* Tailwind v4 Preflight no longer sets cursor:pointer on buttons. */
 @layer base {
-  * {
-    border-color: var(--color-border);
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  summary {
+    cursor: pointer;
   }
+}
 
-  body {
-    background-color: var(--color-background);
-    color: var(--color-foreground);
+/* —— card-stack gutter & sizing (ported from hauskit) ——
+   Every stack card floats inside a white gutter (--gap) and fills the viewport,
+   so the next card slides up and fully covers it. */
+:root {
+  --gap: 14px;
+  /* Where pinned cards stop. The header is a transparent floating overlay
+     (hauskit model), so cards pin right at the gutter, same as --gap. */
+  --top-inset: 14px;
+  /* Cap viewport height so tall headless crawler viewports (e.g. Googlebot's
+     ~9300px mobile WRS) don't stretch every plate to 9000px+. */
+  --plate-vh: min(100svh, 900px);
+}
+@media (min-width: 768px) {
+  :root {
+    --gap: 48px;
+    --top-inset: 48px;
+    --plate-vh: min(100svh, 1100px);
   }
+}
+.plate-fill {
+  min-height: calc(var(--plate-vh) - var(--top-inset) - var(--gap));
+}
+/* Soft warm shadow so a card's edge reads against the one stacking beneath it. */
+.plate-card {
+  box-shadow: var(--shadow-lift);
+}
+
+/* —— display typography —— */
+.text-display {
+  font-size: var(--text-display);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+.text-h2 {
+  font-size: var(--text-h2);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+/* Restrained solid brown accent for accent words / wordmarks (flat, no gradient). */
+.text-gradient {
+  color: var(--color-teal);
+}
+
+/* —— flat white card surfaces —— */
+.glass {
+  background: #ffffff;
+  border: 1px solid var(--color-line);
+  box-shadow: var(--shadow-soft);
+}
+.glass-dark {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.lift {
+  transition:
+    transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.lift:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lift);
+}
+
+/* —— colour blobs removed: flat white background —— */
+.blob {
+  display: none;
+}
+.blob-teal {
+  background: radial-gradient(circle, rgba(25, 194, 172, 0.9), transparent 68%);
+}
+.blob-violet {
+  background: radial-gradient(circle, rgba(123, 120, 240, 0.85), transparent 68%);
+  animation-delay: -6s;
+}
+.blob-coral {
+  background: radial-gradient(circle, rgba(255, 125, 92, 0.8), transparent 68%);
+  animation-delay: -11s;
+}
+.blob-mint {
+  background: radial-gradient(circle, rgba(0, 143, 126, 0.7), transparent 68%);
+  animation-delay: -3s;
+}
+
+/* —— imagery —— */
+.image-frame {
+  position: relative;
+  overflow: hidden;
+}
+.image-frame img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: saturate(1.02) contrast(1.02);
+  transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.image-frame:hover img {
+  transform: scale(1.05);
+}
+.image-frame::after {
+  content: none;
+}
+
+/* —— dark sections: warm espresso brown —— */
+.dark-grid {
+  position: relative;
+  color: var(--color-paper);
+  background-color: #4f3e2c;
+  background-image:
+    radial-gradient(60% 70% at 15% 10%, rgba(140, 114, 80, 0.5), transparent 70%),
+    radial-gradient(55% 65% at 88% 18%, rgba(160, 132, 92, 0.4), transparent 72%),
+    radial-gradient(60% 60% at 75% 100%, rgba(90, 70, 48, 0.45), transparent 70%);
+}
+
+/* —— marquee —— */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: var(--animate-marquee);
+}
+.marquee-mask:hover .marquee-track {
+  animation-play-state: paused;
+}
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+/* —— keyframes —— */
+@keyframes drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(6%, -8%, 0) scale(1.18);
+  }
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 60s linear infinite;
+}
+
+/* —— scroll reveal fallback —— */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Short viewports (small laptops, landscape phones): the pinned rail loses
+   vertical room, so compact the rail chrome and card content instead of
+   letting the cards clip. */
+@media (max-height: 720px) {
+  .servicii-sticky > header {
+    padding-top: 1.5rem;
+  }
+  .servicii-track {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  .servicii-card .servicii-sum {
+    -webkit-line-clamp: 2;
+  }
+  .servicii-card .servicii-ind {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .image-frame img,
+  .image-frame:hover img,
+  .lift,
+  .lift:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+  .blob,
+  .marquee-track,
+  .spin-slow {
+    animation: none !important;
+  }
+  /* Servicii: drop the scroll-driven horizontal track for a native swipe rail. */
+  .servicii-rail {
+    height: auto !important;
+  }
+  .servicii-rail .servicii-sticky {
+    position: static;
+    height: auto;
+  }
+  .servicii-rail .servicii-track {
+    transform: none !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .servicii-rail .servicii-card {
+    scroll-snap-align: start;
+  }
+}
+
+/* —— FAQ accordion (native <details>) ——
+   Answers are always in the DOM so the FAQPage JSON-LD matches the rendered
+   content; only the open/close animation is progressive enhancement. */
+.faq > summary::-webkit-details-marker {
+  display: none;
+}
+.faq > summary::marker {
+  content: "";
+}
+.faq > summary:hover .faq-icon {
+  border-color: color-mix(in oklab, var(--color-teal) 50%, transparent);
+}
+.faq .faq-icon {
+  transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.2s;
+}
+.faq[open] > summary .faq-icon {
+  transform: rotate(45deg);
+}
+
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .faq::details-content {
+      block-size: 0;
+      overflow: hidden;
+      transition:
+        block-size 0.32s cubic-bezier(0.2, 0.8, 0.2, 1),
+        content-visibility 0.32s allow-discrete;
+    }
+    .faq[open]::details-content {
+      block-size: auto;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq .faq-icon {
+    transition: none;
+  }
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-newsreader: "Newsreader";
 }

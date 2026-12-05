@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ConfidentialitateRouteImport } from './routes/confidentialitate'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DrTudorCiobanuRouteImport } from './routes/dr-tudor-ciobanu'
+import { Route as DrepturiPacientRouteImport } from './routes/drepturi-pacient'
+import { Route as InformarePacientRouteImport } from './routes/informare-pacient'
+import { Route as TermeniRouteImport } from './routes/termeni'
+import { Route as AfectiuniIndexRouteImport } from './routes/afectiuni.index'
+import { Route as AfectiuniSlugRouteImport } from './routes/afectiuni.$slug'
+import { Route as ServiciiIndexRouteImport } from './routes/servicii.index'
+import { Route as ServiciiSlugRouteImport } from './routes/servicii.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConfidentialitateRoute = ConfidentialitateRouteImport.update({
+  id: '/confidentialitate',
+  path: '/confidentialitate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DrTudorCiobanuRoute = DrTudorCiobanuRouteImport.update({
+  id: '/dr-tudor-ciobanu',
+  path: '/dr-tudor-ciobanu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DrepturiPacientRoute = DrepturiPacientRouteImport.update({
+  id: '/drepturi-pacient',
+  path: '/drepturi-pacient',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InformarePacientRoute = InformarePacientRouteImport.update({
+  id: '/informare-pacient',
+  path: '/informare-pacient',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermeniRoute = TermeniRouteImport.update({
+  id: '/termeni',
+  path: '/termeni',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AfectiuniIndexRoute = AfectiuniIndexRouteImport.update({
+  id: '/afectiuni/',
+  path: '/afectiuni/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AfectiuniSlugRoute = AfectiuniSlugRouteImport.update({
+  id: '/afectiuni/$slug',
+  path: '/afectiuni/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiciiIndexRoute = ServiciiIndexRouteImport.update({
+  id: '/servicii/',
+  path: '/servicii/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiciiSlugRoute = ServiciiSlugRouteImport.update({
+  id: '/servicii/$slug',
+  path: '/servicii/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/confidentialitate': typeof ConfidentialitateRoute
+  '/contact': typeof ContactRoute
+  '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
+  '/drepturi-pacient': typeof DrepturiPacientRoute
+  '/informare-pacient': typeof InformarePacientRoute
+  '/termeni': typeof TermeniRoute
+  '/afectiuni/$slug': typeof AfectiuniSlugRoute
+  '/servicii/$slug': typeof ServiciiSlugRoute
+  '/afectiuni/': typeof AfectiuniIndexRoute
+  '/servicii/': typeof ServiciiIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/confidentialitate': typeof ConfidentialitateRoute
+  '/contact': typeof ContactRoute
+  '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
+  '/drepturi-pacient': typeof DrepturiPacientRoute
+  '/informare-pacient': typeof InformarePacientRoute
+  '/termeni': typeof TermeniRoute
+  '/afectiuni/$slug': typeof AfectiuniSlugRoute
+  '/servicii/$slug': typeof ServiciiSlugRoute
+  '/afectiuni': typeof AfectiuniIndexRoute
+  '/servicii': typeof ServiciiIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/confidentialitate': typeof ConfidentialitateRoute
+  '/contact': typeof ContactRoute
+  '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
+  '/drepturi-pacient': typeof DrepturiPacientRoute
+  '/informare-pacient': typeof InformarePacientRoute
+  '/termeni': typeof TermeniRoute
+  '/afectiuni/$slug': typeof AfectiuniSlugRoute
+  '/servicii/$slug': typeof ServiciiSlugRoute
+  '/afectiuni/': typeof AfectiuniIndexRoute
+  '/servicii/': typeof ServiciiIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/confidentialitate'
+    | '/contact'
+    | '/dr-tudor-ciobanu'
+    | '/drepturi-pacient'
+    | '/informare-pacient'
+    | '/termeni'
+    | '/afectiuni/$slug'
+    | '/servicii/$slug'
+    | '/afectiuni/'
+    | '/servicii/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/confidentialitate'
+    | '/contact'
+    | '/dr-tudor-ciobanu'
+    | '/drepturi-pacient'
+    | '/informare-pacient'
+    | '/termeni'
+    | '/afectiuni/$slug'
+    | '/servicii/$slug'
+    | '/afectiuni'
+    | '/servicii'
+  id:
+    | '__root__'
+    | '/'
+    | '/confidentialitate'
+    | '/contact'
+    | '/dr-tudor-ciobanu'
+    | '/drepturi-pacient'
+    | '/informare-pacient'
+    | '/termeni'
+    | '/afectiuni/$slug'
+    | '/servicii/$slug'
+    | '/afectiuni/'
+    | '/servicii/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ConfidentialitateRoute: typeof ConfidentialitateRoute
+  ContactRoute: typeof ContactRoute
+  DrTudorCiobanuRoute: typeof DrTudorCiobanuRoute
+  DrepturiPacientRoute: typeof DrepturiPacientRoute
+  InformarePacientRoute: typeof InformarePacientRoute
+  TermeniRoute: typeof TermeniRoute
+  AfectiuniSlugRoute: typeof AfectiuniSlugRoute
+  ServiciiSlugRoute: typeof ServiciiSlugRoute
+  AfectiuniIndexRoute: typeof AfectiuniIndexRoute
+  ServiciiIndexRoute: typeof ServiciiIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/confidentialitate': {
+      id: '/confidentialitate'
+      path: '/confidentialitate'
+      fullPath: '/confidentialitate'
+      preLoaderRoute: typeof ConfidentialitateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dr-tudor-ciobanu': {
+      id: '/dr-tudor-ciobanu'
+      path: '/dr-tudor-ciobanu'
+      fullPath: '/dr-tudor-ciobanu'
+      preLoaderRoute: typeof DrTudorCiobanuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/drepturi-pacient': {
+      id: '/drepturi-pacient'
+      path: '/drepturi-pacient'
+      fullPath: '/drepturi-pacient'
+      preLoaderRoute: typeof DrepturiPacientRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/informare-pacient': {
+      id: '/informare-pacient'
+      path: '/informare-pacient'
+      fullPath: '/informare-pacient'
+      preLoaderRoute: typeof InformarePacientRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/termeni': {
+      id: '/termeni'
+      path: '/termeni'
+      fullPath: '/termeni'
+      preLoaderRoute: typeof TermeniRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/afectiuni/': {
+      id: '/afectiuni/'
+      path: '/afectiuni'
+      fullPath: '/afectiuni/'
+      preLoaderRoute: typeof AfectiuniIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/afectiuni/$slug': {
+      id: '/afectiuni/$slug'
+      path: '/afectiuni/$slug'
+      fullPath: '/afectiuni/$slug'
+      preLoaderRoute: typeof AfectiuniSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/servicii/': {
+      id: '/servicii/'
+      path: '/servicii'
+      fullPath: '/servicii/'
+      preLoaderRoute: typeof ServiciiIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/servicii/$slug': {
+      id: '/servicii/$slug'
+      path: '/servicii/$slug'
+      fullPath: '/servicii/$slug'
+      preLoaderRoute: typeof ServiciiSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ConfidentialitateRoute: ConfidentialitateRoute,
+  ContactRoute: ContactRoute,
+  DrTudorCiobanuRoute: DrTudorCiobanuRoute,
+  DrepturiPacientRoute: DrepturiPacientRoute,
+  InformarePacientRoute: InformarePacientRoute,
+  TermeniRoute: TermeniRoute,
+  AfectiuniSlugRoute: AfectiuniSlugRoute,
+  ServiciiSlugRoute: ServiciiSlugRoute,
+  AfectiuniIndexRoute: AfectiuniIndexRoute,
+  ServiciiIndexRoute: ServiciiIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,0 +1,161 @@
+import type { ReactNode } from "react";
+import { clinic } from "../../_lib/clinic";
+import type { ContentSection, FaqEntry } from "../../_lib/content/types";
+import { Plate } from "../layout/Plate";
+import { ArticleBody } from "../sections/ArticleBody";
+import { ContactCta } from "../sections/ContactCta";
+import { Faq } from "../sections/Faq";
+import { ArrowIcon } from "../ui/Button";
+import { Breadcrumbs, type Crumb } from "../ui/Breadcrumbs";
+import { FadeIn } from "../ui/motion/FadeIn";
+import { MagneticButton } from "../ui/motion/MagneticButton";
+import { TextReveal } from "../ui/motion/TextReveal";
+import { ReviewedBy } from "../ui/ReviewedBy";
+
+export type ContentPageProps = {
+  breadcrumb: Crumb[];
+  /** e.g. "RX.03 · Intensitate modulată" */
+  eyebrow: string;
+  h1: string;
+  intro: string;
+  lastReviewed: string;
+  sections: readonly ContentSection[];
+  /** "Pe scurt" card contents rendered next to the intro. */
+  summaryTitle?: string;
+  summaryItems?: readonly string[];
+  /** Pills under the summary card (indications, techniques…). */
+  pillsLabel?: string;
+  pills?: readonly string[];
+  faq: readonly FaqEntry[];
+  faqTitle: string;
+  faqName: string;
+  /** Link grids rendered after the FAQ. */
+  related?: ReactNode;
+};
+
+/**
+ * Long-form page shell shared by treatment (`/servicii/*`) and condition
+ * (`/afectiuni/*`) pages: intro plate → article → FAQ plate → related links →
+ * contact CTA. Server component; motion comes from the client primitives.
+ */
+export function ContentPage(props: ContentPageProps) {
+  return (
+    <>
+      <Plate tone="page" fill={false}>
+        <article className="relative mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+          <FadeIn>
+            <Breadcrumbs items={props.breadcrumb} />
+          </FadeIn>
+
+          <header className="mt-8 grid gap-8 border-y border-line py-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
+            <div>
+              <FadeIn>
+                <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-teal">
+                  {props.eyebrow}
+                </p>
+              </FadeIn>
+              <TextReveal
+                as="h1"
+                text={props.h1}
+                delay={80}
+                className="mt-4 font-serif text-[clamp(2rem,1.4rem+2.6vw,3.5rem)] leading-[1.04] text-ink"
+              />
+            </div>
+            <FadeIn delay={200}>
+              <p
+                data-speakable
+                className="max-w-2xl text-[17px] leading-8 text-muted"
+              >
+                {props.intro}
+              </p>
+              <ReviewedBy lastReviewed={props.lastReviewed} className="mt-5" />
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <MagneticButton href="/contact" variant="primary">
+                  Programează un consult
+                  <ArrowIcon />
+                </MagneticButton>
+                <MagneticButton
+                  href={`tel:${clinic.contact.phoneHref}`}
+                  variant="outline"
+                  strength={0.2}
+                >
+                  Sună · {clinic.contact.phone}
+                </MagneticButton>
+              </div>
+            </FadeIn>
+          </header>
+
+          {props.summaryItems?.length || props.pills?.length ? (
+            <div className="mt-10 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+              {props.summaryItems?.length ? (
+                <FadeIn className="glass rounded-2xl p-6 sm:p-8">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                    {props.summaryTitle ?? "Pe scurt"}
+                  </p>
+                  <ol className="mt-6 flex flex-col gap-3">
+                    {props.summaryItems.map((d, i) => (
+                      <li
+                        key={d}
+                        className="grid grid-cols-[48px_1fr] items-center gap-4 rounded-xl bg-sand px-4 py-4 text-[15px] leading-6 text-ink"
+                      >
+                        <span className="grid h-10 w-10 place-items-center rounded-full bg-teal-deep font-serif text-[18px] tabular-nums text-paper">
+                          {String(i + 1).padStart(2, "0")}
+                        </span>
+                        <span>{d}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </FadeIn>
+              ) : null}
+
+              {props.pills?.length ? (
+                <FadeIn delay={120} className="glass rounded-2xl p-6 sm:p-8">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                    {props.pillsLabel ?? "Indicații frecvente"}
+                  </p>
+                  <ul className="mt-6 flex flex-wrap gap-2">
+                    {props.pills.map((i) => (
+                      <li
+                        key={i}
+                        className="rounded-full border border-line bg-sand px-3.5 py-2 text-[13px] font-semibold text-teal-deep"
+                      >
+                        {i}
+                      </li>
+                    ))}
+                  </ul>
+                </FadeIn>
+              ) : null}
+            </div>
+          ) : null}
+
+          <div className="mt-12">
+            <ArticleBody sections={props.sections} />
+          </div>
+        </article>
+      </Plate>
+
+      <Plate tone="sand" fill={false}>
+        <Faq
+          items={props.faq}
+          name={props.faqName}
+          index=""
+          eyebrow="Întrebări frecvente"
+          title={props.faqTitle}
+          note="Răspunsurile de mai jos au caracter general. Detaliile pentru cazul tău se stabilesc la consult."
+        />
+      </Plate>
+
+      {props.related ? (
+        <Plate tone="page" fill={false}>
+          <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
+            {props.related}
+          </div>
+        </Plate>
+      ) : null}
+
+      <Plate tone="dark" fill={false}>
+        <ContactCta />
+      </Plate>
+    </>
+  );
+}
