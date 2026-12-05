@@ -26,7 +26,7 @@ function Field({
     <div className="group">
       <label
         htmlFor={name}
-        className="block text-[12px] font-bold uppercase tracking-[0.1em] text-sage transition-colors group-focus-within:text-teal"
+        className="block text-[12px] font-bold uppercase tracking-[0.1em] text-paper/80 transition-colors group-focus-within:text-paper"
       >
         {label}
       </label>
@@ -103,10 +103,10 @@ export function ContactForm() {
               />
             </svg>
           </span>
-          <h3 className="font-serif text-[26px] text-ink">
+          <h3 className="font-serif text-[26px] text-paper">
             Solicitarea a fost trimisă.
           </h3>
-          <p className="text-[15px] leading-7 text-muted">
+          <p className="text-[15px] leading-7 text-paper/80">
             Vă contactez telefonic în cel mult o zi lucrătoare.
           </p>
         </motion.div>
@@ -151,7 +151,7 @@ export function ContactForm() {
           <div className="group">
             <label
               htmlFor="mesaj"
-              className="block text-[12px] font-bold uppercase tracking-[0.1em] text-sage transition-colors group-focus-within:text-teal"
+              className="block text-[12px] font-bold uppercase tracking-[0.1em] text-paper/80 transition-colors group-focus-within:text-paper"
             >
               Motivul solicitării
             </label>
@@ -165,11 +165,11 @@ export function ContactForm() {
             />
           </div>
 
-          <label className="flex items-start gap-3 text-[13px] leading-5 text-muted">
-            <input type="checkbox" name="gdpr" required className="mt-0.5 h-4 w-4 accent-teal" />
+          <label className="flex items-start gap-3 text-[13px] leading-5 text-paper/80">
+            <input type="checkbox" name="gdpr" required className="mt-0.5 h-4 w-4 accent-ink" />
             <span>
               Sunt de acord cu prelucrarea datelor cu caracter personal conform{" "}
-              <Link href="/confidentialitate" className="text-teal underline-offset-2 hover:underline">
+              <Link href="/confidentialitate" className="text-paper underline underline-offset-2">
                 Politicii de confidențialitate
               </Link>
               .
@@ -203,7 +203,7 @@ export function ContactForm() {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-3 text-sm font-semibold text-paper transition-colors duration-200 hover:bg-teal-deep disabled:cursor-progress disabled:opacity-80"
+            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-paper px-6 py-3 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-cream disabled:cursor-progress disabled:opacity-80"
           >
             {submitting ? "Se trimite…" : "Trimite solicitarea"}
           </button>

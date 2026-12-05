@@ -74,7 +74,7 @@ export default function ContactPage() {
             ))}
           </Stagger>
 
-          <FadeIn delay={120} className="glass min-w-0 rounded-2xl p-6 sm:p-8">
+          <FadeIn delay={120} className="min-w-0 rounded-2xl bg-teal-deep p-6 sm:p-8">
             <ContactForm />
           </FadeIn>
         </div>
