@@ -40,7 +40,7 @@ export const metadata: Metadata = buildMetadata({
   ],
   path: doctorPath,
   type: "profile",
-  image: { url: photos.doctorPortrait, alt: photos.doctorPortraitAlt },
+  image: { url: "/og-dr-tudor-ciobanu.jpg", alt: photos.doctorPortraitAlt },
 });
 
 /** Credential rows rendered from verified doctor data. */

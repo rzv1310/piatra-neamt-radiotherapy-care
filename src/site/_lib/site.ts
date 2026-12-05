@@ -93,7 +93,7 @@ export function buildMetadata(input: PageMetaInput): Metadata {
   const plainTitle =
     typeof input.title === "string" ? input.title : input.title.absolute;
   const type = input.type ?? "website";
-  const image = input.image ? { ...ogImage, ...input.image } : ogImage;
+  const image = { ...ogImage, alt: plainTitle, ...input.image };
   return {
     title: input.title,
     description: input.description,

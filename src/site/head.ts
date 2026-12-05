@@ -39,6 +39,7 @@ export function toHead(m: Metadata) {
   add("name", "twitter:title", tw.title ?? title);
   add("name", "twitter:description", tw.description ?? m["description"]);
   for (const u of (tw.images ?? []) as string[]) add("name", "twitter:image", abs(u));
+  if (tw.images?.length) add("name", "twitter:image:alt", ((og.images ?? [])[0] as { alt?: string } | undefined)?.alt);
   const canonical = m["alternates"]?.canonical;
   return { meta, links: canonical ? [{ rel: "canonical", href: abs(canonical) }] : [] };
 }
