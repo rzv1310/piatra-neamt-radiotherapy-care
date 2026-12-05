@@ -1,3 +1,5 @@
+import { Pieces } from "../_components/sections/ArticleBody";
+import { linkify } from "../_lib/autolink";
 import type { Metadata } from "../next";
 import Image from "../next/image";
 import { JsonLd } from "../_components/seo/JsonLd";
@@ -101,7 +103,7 @@ export default function DoctorPage() {
                 className="mt-7 flex max-w-2xl flex-col gap-4 text-[16px] leading-8 text-muted"
               >
                 {doctor.approach.map((p) => (
-                  <p key={p}>{p}</p>
+                  <p key={p}><Pieces pieces={linkify(p, "/", new Set())} /></p>
                 ))}
               </div>
               {rows.length ? (

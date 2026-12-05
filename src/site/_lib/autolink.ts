@@ -3,6 +3,7 @@
  * becomes a link to its page. Text stays unchanged; pages never link to themselves.
  */
 export const LINK_TERMS: ReadonlyArray<{ pattern: RegExp; href: string }> = [
+  { pattern: /tratamentul afecțiunii tale/u, href: "/afectiuni" },
   { pattern: /Dr\. Tudor Ciobanu/u, href: "/dr-tudor-ciobanu" },
   { pattern: /DIBH/u, href: "/servicii/dibh" },
   { pattern: /IMRT\/VMAT|IMRT|VMAT/u, href: "/servicii/imrt-vmat" },

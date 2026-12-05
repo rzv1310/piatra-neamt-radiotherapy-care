@@ -1,3 +1,5 @@
+import { Pieces } from "./ArticleBody";
+import { linkify } from "../../_lib/autolink";
 import Image from "../../next/image";
 import Link from "../../next/link";
 import { clinic } from "../../_lib/clinic";
@@ -51,7 +53,7 @@ export function Despre() {
 
           <div className="mt-7 flex max-w-xl flex-col gap-4 text-[16px] leading-7 text-muted">
             {doctor.approach.map((p) => (
-              <p key={p}>{p}</p>
+              <p key={p}><Pieces pieces={linkify(p, "/", new Set())} /></p>
             ))}
           </div>
 

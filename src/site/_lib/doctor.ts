@@ -35,7 +35,7 @@ export const doctor = {
   approach: [
     "Consultația începe cu analiza diagnosticului și a contextului clinic. Discutăm despre așteptările tale înainte de a stabili planul de radioterapie.",
     "Pentru planificare, colaborez cu fizicienii medicali și cu medicul oncolog curant. Tratamentul este adaptat cazului tău, conform protocoalelor internaționale.",
-    "La consultație, la simulare și pe parcursul ședințelor, discutăm întrebările care apar despre tratamentul tău.",
+    "La consultație, la simulare și pe parcursul ședințelor, îmi poți pune orice întrebare despre tratamentul afecțiunii tale.",
   ],
   credentials: {
     specialistSince: 2021,

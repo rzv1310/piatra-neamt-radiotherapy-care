@@ -4,7 +4,7 @@ import { linkify, type Piece } from "../../_lib/autolink";
 import Link from "../../next/link";
 import { usePathname } from "../../next/navigation";
 
-function Pieces({ pieces }: { pieces: Piece[] }) {
+export function Pieces({ pieces }: { pieces: Piece[] }) {
   return (
     <>
       {pieces.map((x, i) =>
