@@ -67,7 +67,7 @@ export const cancerSan: Condition = {
     {
       heading: "Viața de zi cu zi pe durata tratamentului",
       body: [
-        "Ședințele se programează la aceeași oră, de luni până vineri, iar o vizită obișnuită înseamnă un sfert de oră în clinică. Cele mai multe paciente conduc singure și își continuă activitatea; util este un ritm rezonabil, hidratarea și somnul suficient. Weekendul rămâne pauză, ceea ce ajută pielea să se refacă. O dată pe săptămână te vede medicul, ca să urmărim reacțiile și să ajustăm îngrijirea, iar scrisoarea medicală ajunge la medicul oncolog curant, astfel încât controalele următoare să continue firesc.",
+        "Ședințele se programează la aceeași oră, de luni până vineri, iar o vizită obișnuită înseamnă un sfert de oră în clinică. Cele mai multe paciente conduc singure și își continuă activitatea; util este un ritm rezonabil, hidratarea și somnul suficient. Weekendul rămâne pauză, ceea ce ajută pielea să se refacă. O dată pe săptămână te vede medicul, ca să urmăresc reacțiile și să ajustez îngrijirea, iar scrisoarea medicală ajunge la medicul oncolog curant, astfel încât controalele următoare să continue firesc.",
       ],
     },
   ],
@@ -79,11 +79,11 @@ export const cancerSan: Condition = {
     },
     {
       q: "Pot lua hormonoterapie în timpul radioterapiei?",
-      a: "De regulă da, tratamentul hormonal poate continua fără pauză. Chimioterapia, în schimb, se încheie înaintea iradierii. Verificăm împreună cu medicul oncolog curant ce iei și stabilim calendarul potrivit, iar hormonoterapia continuă și după încheierea iradierii, la fel ca înainte.",
+      a: "De regulă da, tratamentul hormonal poate continua fără pauză. Chimioterapia, în schimb, se încheie înaintea iradierii. Verificăm împreună cu medicul oncolog curant ce iei și stabilesc calendarul potrivit, iar hormonoterapia continuă și după încheierea iradierii, la fel ca înainte.",
     },
     {
       q: "Ce se întâmplă dacă lipsesc de la o ședință?",
-      a: "Nu se pierde nimic: ședința se recuperează, de obicei prin prelungirea schemei cu o zi. Anunță-ne din timp dacă ai o problemă de sănătate sau de transport, ca să reprogramăm rapid și să pierzi cât mai puțin timp.",
+      a: "Nu se pierde nimic: ședința se recuperează, de obicei prin prelungirea schemei cu o zi. Anunță-mă din timp dacă ai o problemă de sănătate sau de transport, ca să reprogramez rapid și să pierzi cât mai puțin timp.",
     },
     {
       q: "Cum va arăta sânul după radioterapie?",

@@ -27,7 +27,7 @@ export const srs: ServiceCopy = {
     {
       heading: "Ce leziuni se pretează la o singură ședință",
       body: [
-        "Criteriul nu este diagnosticul, ci geometria: contează dimensiunea, marginile și vecinătățile. O leziune mică, net conturată pe RMN, aflată la distanță de nervii optici sau de trunchiul cerebral, poate primi întreaga doză într-o singură zi. Cel mai des tratăm astfel un număr limitat de metastaze cerebrale, patul rămas după operația uneia dintre ele, meningioame inoperabile în siguranță, schwannoame vestibulare și, mai rar, malformații arteriovenoase. La coloană, doza unică intră în discuție pentru metastaze vertebrale delimitate, cu măduva sub limitele admise. Dacă leziunea este voluminoasă sau prea aproape de o structură sensibilă, alegem varianta fracționată.",
+        "Criteriul nu este diagnosticul, ci geometria: contează dimensiunea, marginile și vecinătățile. O leziune mică, net conturată pe RMN, aflată la distanță de nervii optici sau de trunchiul cerebral, poate primi întreaga doză într-o singură zi. Cel mai des tratez astfel un număr limitat de metastaze cerebrale, patul rămas după operația uneia dintre ele, meningioame inoperabile în siguranță, schwannoame vestibulare și, mai rar, malformații arteriovenoase. La coloană, doza unică intră în discuție pentru metastaze vertebrale delimitate, cu măduva sub limitele admise. Dacă leziunea este voluminoasă sau prea aproape de o structură sensibilă, aleg varianta fracționată.",
       ],
     },
     {
@@ -39,14 +39,14 @@ export const srs: ServiceCopy = {
     {
       heading: "Pregătirea: masca de imobilizare și imaginile de planificare",
       body: [
-        "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-ne dinainte - putem lucra cu o mască decupată în dreptul ochilor.",
+        "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-mi dinainte - putem lucra cu o mască decupată în dreptul ochilor.",
         "Urmează CT-ul de simulare, în felii foarte subțiri, la care adăugăm un RMN recent. Fuziunea celor două seturi de imagini se verifică manual, reper cu reper, pentru că orice nepotrivire între ele s-ar traduce într-o eroare de țintire. Pe imaginile combinate, Dr. Tudor Ciobanu desenează leziunea și structurile care trebuie protejate, iar fizicianul medical calculează planul și îl controlează prin măsurători înainte de prima iradiere.",
       ],
     },
     {
       heading: "Ziua tratamentului, pas cu pas",
       body: [
-        "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu există restricții alimentare și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-ne dacă ai un stimulator cardiac sau alte dispozitive implantate.",
+        "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu există restricții alimentare și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-mi dacă ai un stimulator cardiac sau alte dispozitive implantate.",
       ],
       list: [
         "Te așezi pe masă în poziția de la simulare, iar masca se fixează în punctele ei.",
@@ -59,13 +59,13 @@ export const srs: ServiceCopy = {
     {
       heading: "La ce te poți aștepta în zilele următoare",
       body: [
-        "Cei mai mulți pacienți pleacă acasă imediat și își reiau programul obișnuit a doua zi. Pot apărea oboseală câteva zile, o durere de cap suportabilă sau greață trecătoare, mai ales când leziunea era înconjurată de edem; atunci prescriem uneori o cură scurtă de corticosteroid, în doze descrescătoare. Nu devii radioactiv și nu sunt necesare precauții acasă. Părul cade rar și doar pe o zonă mică, dacă leziunea se află lângă scalp. Sună-ne fără ezitare dacă apar dureri de cap care se agravează, vărsături, slăbiciune într-un membru sau o criză convulsivă.",
+        "Cei mai mulți pacienți pleacă acasă imediat și își reiau programul obișnuit a doua zi. Pot apărea oboseală câteva zile, o durere de cap suportabilă sau greață trecătoare, mai ales când leziunea era înconjurată de edem; atunci prescriu uneori o cură scurtă de corticosteroid, în doze descrescătoare. Nu devii radioactiv și nu sunt necesare precauții acasă. Părul cade rar și doar pe o zonă mică, dacă leziunea se află lângă scalp. Sună-mă fără ezitare dacă apar dureri de cap care se agravează, vărsături, slăbiciune într-un membru sau o criză convulsivă.",
       ],
     },
     {
       heading: "Controalele imagistice după SRS",
       body: [
-        "Efectul nu se vede pe loc. Leziunea își oprește creșterea, apoi se micșorează în luni de zile, iar o malformație vasculară se închide în ani. Programul de control se fixează încă de la început: primul RMN vine de regulă la câteva luni după ședință, apoi urmează examinări periodice. O capcană cunoscută este pseudoprogresia: modificările inflamatorii din jurul zonei tratate seamănă cu o recidivă, iar deosebirea se face comparând examinări succesive. Rezultatele le discutăm cu tine și le transmitem medicului oncolog curant, ca planul general să rămână unitar.",
+        "Efectul nu se vede pe loc. Leziunea își oprește creșterea, apoi se micșorează în luni de zile, iar o malformație vasculară se închide în ani. Programul de control se fixează încă de la început: primul RMN vine de regulă la câteva luni după ședință, apoi urmează examinări periodice. O capcană cunoscută este pseudoprogresia: modificările inflamatorii din jurul zonei tratate seamănă cu o recidivă, iar deosebirea se face comparând examinări succesive. Rezultatele le discut cu tine și le transmit medicului oncolog curant, ca planul general să rămână unitar.",
       ],
     },
   ],
@@ -76,7 +76,7 @@ export const srs: ServiceCopy = {
     },
     {
       q: "Am claustrofobie. Voi suporta masca de imobilizare?",
-      a: "Spune-ne de la consult. Masca are ochiuri largi prin care vezi și respiri, iar zona ochilor poate fi decupată. Probăm masca înainte de simulare, ca să știi senzația, iar la nevoie discutăm cu medicul curant despre un anxiolitic ușor.",
+      a: "Spune-mi de la consult. Masca are ochiuri largi prin care vezi și respiri, iar zona ochilor poate fi decupată. Probăm masca înainte de simulare, ca să știi senzația, iar la nevoie discut cu medicul curant despre un anxiolitic ușor.",
     },
     {
       q: "Se poate repeta radiochirurgia dacă apar leziuni noi?",
@@ -84,7 +84,7 @@ export const srs: ServiceCopy = {
     },
     {
       q: "Pot face SRS în Piatra Neamț sau trebuie să merg în alt oraș?",
-      a: "Tehnica se realizează aici, în Piatra Neamț, astfel încât pacienții din județul Neamț și din împrejurimi să nu fie nevoiți să călătorească. Îți evaluăm dosarul și îți oferim, dacă dorești, o a doua opinie asupra indicației primite în altă parte.",
+      a: "Tehnica se realizează aici, în Piatra Neamț, astfel încât pacienții din județul Neamț și din împrejurimi să nu fie nevoiți să călătorească. Îți evaluez dosarul și îți ofer, dacă dorești, o a doua opinie asupra indicației primite în altă parte.",
     },
   ],
   related: ["srt-sbrt", "igrt", "radioterapie-paliativa"],

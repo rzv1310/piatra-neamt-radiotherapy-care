@@ -26,7 +26,7 @@ export const tumoriCerebrale: Condition = {
     {
       heading: "Tumori cerebrale primare și metastaze: două situații diferite",
       body: [
-        "Tumorile primare pornesc din celulele creierului sau din învelișurile lui: glioame, meningioame, adenoame hipofizare, schwannoame. Metastazele vin din altă parte a corpului - cel mai des dintr-un cancer pulmonar, de sân, renal sau dintr-un melanom - și sunt mai frecvente decât tumorile primare. Diferența schimbă felul în care iradiem. Un gliom se strecoară printre celulele sănătoase, așa că marginile lui reale depășesc ceea ce se vede pe imagini și tratăm o zonă de siguranță în jur. O metastază, dimpotrivă, împinge țesutul fără să-l pătrundă și are un contur net, potrivit pentru o doză mare.",
+        "Tumorile primare pornesc din celulele creierului sau din învelișurile lui: glioame, meningioame, adenoame hipofizare, schwannoame. Metastazele vin din altă parte a corpului - cel mai des dintr-un cancer pulmonar, de sân, renal sau dintr-un melanom - și sunt mai frecvente decât tumorile primare. Diferența schimbă felul în care iradiem. Un gliom se strecoară printre celulele sănătoase, așa că marginile lui reale depășesc ceea ce se vede pe imagini și tratez o zonă de siguranță în jur. O metastază, dimpotrivă, împinge țesutul fără să-l pătrundă și are un contur net, potrivit pentru o doză mare.",
       ],
     },
     {
@@ -45,7 +45,7 @@ export const tumoriCerebrale: Condition = {
     {
       heading: "Când se iradiază întregul creier",
       body: [
-        "Iradierea întregului creier își păstrează locul atunci când leziunile sunt numeroase, răspândite sau prea mici pentru a fi tratate una câte una. Schema uzuală are zece ședințe, în două săptămâni, uneori cinci. Efectul asupra simptomelor apare de obicei repede, însă tratarea unui volum mare cere ceva în schimb: oboseală, căderea părului și, la unii pacienți, dificultăți de memorie. De aceea, când se poate, planul modulat cruță hipocampii, regiunile de care depinde memoria recentă. Alegerea între tratamentul țintit și iradierea întregului creier o discutăm deschis.",
+        "Iradierea întregului creier își păstrează locul atunci când leziunile sunt numeroase, răspândite sau prea mici pentru a fi tratate una câte una. Schema uzuală are zece ședințe, în două săptămâni, uneori cinci. Efectul asupra simptomelor apare de obicei repede, însă tratarea unui volum mare cere ceva în schimb: oboseală, căderea părului și, la unii pacienți, dificultăți de memorie. De aceea, când se poate, planul modulat cruță hipocampii, regiunile de care depinde memoria recentă. Alegerea între tratamentul țintit și iradierea întregului creier o discut deschis.",
       ],
     },
     {
@@ -59,7 +59,7 @@ export const tumoriCerebrale: Condition = {
       heading: "Efecte secundare: oboseala, edemul, tratamentul cortizonic",
       body: [
         "Oboseala este reacția cea mai constantă: se instalează pe parcursul tratamentului și mai ține câteva săptămâni după ultima ședință. Părul cade doar pe unde intră fasciculele, nu pe tot capul, iar după o ședință de radiochirurgie de multe ori nu cade deloc; creșterea la loc începe după două-patru luni. Greața este rară și cedează la medicație.",
-        "Țesutul din jurul leziunii se poate umfla temporar, iar edemul accentuează pentru câteva zile durerea de cap sau simptomele neurologice. Cortizonul îl ține sub control: uneori îl introducem, alteori ajustăm doza pe care o iei deja. Nu îl opri singur și nu îl reduce brusc - schema se scade în trepte, împreună cu noi. Dacă apar dureri de cap noi, vărsături sau o criză convulsivă, sună-ne în aceeași zi.",
+        "Țesutul din jurul leziunii se poate umfla temporar, iar edemul accentuează pentru câteva zile durerea de cap sau simptomele neurologice. Cortizonul îl ține sub control: uneori îl introducem, alteori ajustez doza pe care o iei deja. Nu îl opri singur și nu îl reduce brusc - schema se scade în trepte, împreună cu mine. Dacă apar dureri de cap noi, vărsături sau o criză convulsivă, sună-mă în aceeași zi.",
       ],
     },
     {
@@ -73,7 +73,7 @@ export const tumoriCerebrale: Condition = {
   faq: [
     {
       q: "Pot conduce mașina în timpul tratamentului?",
-      a: "Depinde de simptomele tale, nu de radioterapie în sine: după o criză convulsivă sau când vederea este afectată, medicul neurolog stabilește dacă ai voie la volan. Oricum, îți recomandăm să vii însoțit, pentru că oboseala se adună pe parcurs.",
+      a: "Depinde de simptomele tale, nu de radioterapie în sine: după o criză convulsivă sau când vederea este afectată, medicul neurolog stabilește dacă ai voie la volan. Oricum, îți recomand să vii însoțit, pentru că oboseala se adună pe parcurs.",
     },
     {
       q: "Cât durează o ședință de radiochirurgie?",
@@ -81,11 +81,11 @@ export const tumoriCerebrale: Condition = {
     },
     {
       q: "Trebuie să opresc cortizonul sau medicația antiepileptică?",
-      a: "Nu. Ambele continuă în timpul iradierii, iar doza de cortizon se ajustează doar de comun acord, în funcție de edem. Adu-ne lista completă de medicamente la primul consult, inclusiv ce iei pentru tensiune, diabet sau anticoagulare.",
+      a: "Nu. Ambele continuă în timpul iradierii, iar doza de cortizon se ajustează doar de comun acord, în funcție de edem. Adu-mi lista completă de medicamente la primul consult, inclusiv ce iei pentru tensiune, diabet sau anticoagulare.",
     },
     {
       q: "RMN-ul meu este vechi de câteva luni. Este suficient?",
-      a: "De regulă nu. Planificarea se face pe imagini recente, pentru că o leziune își poate schimba dimensiunea între timp, iar conturarea trebuie să fie exactă. Îți spunem la consult ce investigație mai este necesară și cum o programezi rapid.",
+      a: "De regulă nu. Planificarea se face pe imagini recente, pentru că o leziune își poate schimba dimensiunea între timp, iar conturarea trebuie să fie exactă. Îți spun la consult ce investigație mai este necesară și cum o programezi rapid.",
     },
   ],
   lastReviewed: "2026-08-15",

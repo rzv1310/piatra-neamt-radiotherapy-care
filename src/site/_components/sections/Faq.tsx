@@ -15,7 +15,7 @@ export function Faq({
   index = "06",
   eyebrow = "Întrebări frecvente",
   title = "Răspunsuri scurte, înainte de consultație.",
-  note = "Consultația stabilește detaliile. Mai jos sunt cele mai frecvente întrebări pe care le primim la început.",
+  note = "Consultația stabilește detaliile. Mai jos sunt cele mai frecvente întrebări pe care le primesc la început.",
   name = "faq-home",
   showPhone = true,
 }: {
@@ -38,7 +38,7 @@ export function Faq({
             href={`tel:${clinic.contact.phoneHref}`}
             className="mt-6 inline-flex items-center gap-2 text-[15px] font-semibold text-teal-deep underline-offset-4 hover:underline"
           >
-            Ai altă întrebare? Sună-ne · {clinic.contact.phone}
+            Ai altă întrebare? Sună-mă · {clinic.contact.phone}
           </a>
         ) : null}
       </FadeIn>

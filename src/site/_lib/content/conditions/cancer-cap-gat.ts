@@ -46,13 +46,13 @@ export const cancerCapGat: Condition = {
       heading: "Masca de imobilizare și verificarea zilnică a poziției",
       body: [
         "Un plan de cap și gât lucrează cu margini de siguranță de câțiva milimetri, iar capul trebuie să revină în aceeași poziție de peste treizeci de ori. De aceea îți facem o mască individuală: o plasă din material termoplastic se încălzește, se așază peste față, cap și umeri, iar în câteva minute se rigidizează, păstrând forma ta.",
-        "Înainte de fiecare ședință facem o verificare imagistică pe aparat, masa corectează diferențele față de plan, apoi începe iradierea. În șase-șapte săptămâni tumora se micșorează, iar mulți pacienți slăbesc, așa că masca se poate lărgi. O urmărim la fiecare vizită și, dacă nu mai fixează bine, refacem simularea și planul.",
+        "Înainte de fiecare ședință facem o verificare imagistică pe aparat, masa corectează diferențele față de plan, apoi începe iradierea. În șase-șapte săptămâni tumora se micșorează, iar mulți pacienți slăbesc, așa că masca se poate lărgi. O urmăresc la fiecare vizită și, dacă nu mai fixează bine, refacem simularea și planul.",
       ],
     },
     {
       heading: "Ce trebuie făcut înainte de începerea tratamentului",
       body: [
-        "Câteva lucruri se rezolvă înainte de prima ședință, nu în timpul ei. După iradiere osul mandibulei se vindecă greu, iar o extracție devine o problemă mai mare decât ar fi fost. Programează-le din timp, pentru că unele cer două săptămâni de vindecare. Le poți face la medicii din Piatra Neamț sau din localitatea ta, iar noi îți spunem exact ce ne trebuie înainte de simulare.",
+        "Câteva lucruri se rezolvă înainte de prima ședință, nu în timpul ei. După iradiere osul mandibulei se vindecă greu, iar o extracție devine o problemă mai mare decât ar fi fost. Programează-le din timp, pentru că unele cer două săptămâni de vindecare. Le poți face la medicii din Piatra Neamț sau din localitatea ta, iar îți spun exact ce îmi trebuie înainte de simulare.",
       ],
       list: [
         "Control stomatologic: extracțiile necesare cu cel puțin două săptămâni înainte, tratarea cariilor, fluorizare zilnică.",
@@ -79,15 +79,15 @@ export const cancerCapGat: Condition = {
   faq: [
     {
       q: "Se poate întrerupe tratamentul dacă reacțiile devin greu de suportat?",
-      a: "Preferăm să nu, pentru că pauzele lungi scad eficiența iradierii. De obicei se poate merge mai departe tratând intens reacțiile: analgezice, protectoare de mucoasă, hidratare, sprijin nutrițional. O pauză se ia doar când există un motiv medical clar.",
+      a: "Prefer să nu, pentru că pauzele lungi scad eficiența iradierii. De obicei se poate merge mai departe tratând intens reacțiile: analgezice, protectoare de mucoasă, hidratare, sprijin nutrițional. O pauză se ia doar când există un motiv medical clar.",
     },
     {
       q: "Sunt claustrofob. Cum voi suporta masca?",
-      a: "Masca este perforată: vezi prin ea, respiri normal și auzi tot ce se întâmplă în sală. Fixarea ține câteva minute, iar noi te urmărim pe monitor și vorbim cu tine prin interfon. Exersăm la simulare, iar dacă anxietatea rămâne, se poate prescrie o medicație ușoară.",
+      a: "Masca este perforată: vezi prin ea, respiri normal și auzi tot ce se întâmplă în sală. Fixarea ține câteva minute, iar te urmăresc pe monitor și vorbim cu tine prin interfon. Exersăm la simulare, iar dacă anxietatea rămâne, se poate prescrie o medicație ușoară.",
     },
     {
       q: "Ce se întâmplă dacă slăbesc în timpul tratamentului?",
-      a: "Te cântărim la fiecare vizită, ca să intervenim din timp cu indicații nutriționale. Scăderea în greutate schimbă și potrivirea măștii: dacă poziția nu mai este exactă, refacem simularea și recalculăm planul, astfel încât doza să cadă unde a fost gândită.",
+      a: "Te cântăresc la fiecare vizită, ca să intervin din timp cu indicații nutriționale. Scăderea în greutate schimbă și potrivirea măștii: dacă poziția nu mai este exactă, refacem simularea și recalculăm planul, astfel încât doza să cadă unde a fost gândită.",
     },
     {
       q: "Vin din afara orașului. Cum se organizează cele șase săptămâni?",

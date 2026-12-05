@@ -46,7 +46,7 @@ export const radioterapieCurativa: ServiceCopy = {
     {
       heading: "Drumul tratamentului: consult, simulare CT, planificare, ședințe",
       body: [
-        "La consult, Dr. Tudor Ciobanu citește documentele pe care le aduci - biopsie, imagini, scrisori medicale - și îți spune explicit dacă radioterapia este indicată și cu ce scop. Dacă vii pentru o a doua opinie, comparăm recomandarea primită cu cea a echipei noastre și îți explicăm unde diferă. De aici, drumul are patru opriri:",
+        "La consult, Dr. Tudor Ciobanu citește documentele pe care le aduci - biopsie, imagini, scrisori medicale - și îți spune explicit dacă radioterapia este indicată și cu ce scop. Dacă vii pentru o a doua opinie, compar recomandarea primită cu cea a echipei noastre și îți explic unde diferă. De aici, drumul are patru opriri:",
       ],
       list: [
         "Simularea CT: te așezăm în poziția exactă de tratament, pregătim accesoriile de imobilizare și marcăm reperele pe piele.",
@@ -59,31 +59,31 @@ export const radioterapieCurativa: ServiceCopy = {
       heading: "Cât durează: numărul de ședințe și ritmul săptămânal",
       body: [
         "Ședințele se fac de luni până vineri, iar o vizită completă înseamnă în medie un sfert de oră: pregătirea și verificarea poziției durează mai mult decât iradierea. Numărul total diferă mult - unele scheme pentru prostată se încheie în cinci ședințe, la sân se folosesc frecvent scheme de aproximativ trei săptămâni, iar tumorile de cap și gât cer de regulă șase-șapte săptămâni.",
-        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de doze mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivim ora ședinței cu mijloacele de transport.",
+        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de doze mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivesc ora ședinței cu mijloacele de transport.",
       ],
     },
     {
-      heading: "Ce efecte secundare pot apărea și cum le gestionăm",
+      heading: "Ce efecte secundare pot apărea și cum le gestionez",
       body: [
         "O regulă simplă liniștește cei mai mulți oameni: reacțiile apar doar acolo unde a trecut fasciculul. Nu îți cade părul după o iradiere la bazin. Ce apare, treptat, după prima-a doua săptămână, ține de organul aflat în câmp - pielea se înroșește ca după soare, mucoasele se irită, tranzitul sau urinatul se modifică, iar oboseala se adună spre final.",
-        "Cele mai multe reacții se sting în săptămânile de după ultima ședință. Efectele tardive, ca o zonă de țesut mai fermă sau gura uscată, sunt mai rare când doza e modelată strâns pe tumoră, dar le discutăm de la consult. Nu aștepta controlul programat ca să ne spui ce simți: poți semnala orice, la orice ședință.",
+        "Cele mai multe reacții se sting în săptămânile de după ultima ședință. Efectele tardive, ca o zonă de țesut mai fermă sau gura uscată, sunt mai rare când doza e modelată strâns pe tumoră, dar le discut de la consult. Nu aștepta controlul programat ca să îmi spui ce simți: poți semnala orice, la orice ședință.",
       ],
     },
     {
       heading: "Controalele după încheierea tratamentului",
       body: [
-        "La final primești un document cu zonele tratate, dozele administrate și recomandările pentru lunile următoare. Îl duci medicului oncolog curant, care preia firul mai departe: nu îl înlocuim, lucrăm cu el. Primul control la noi se face după ce reacțiile acute s-au liniștit, apoi urmărirea continuă în ritmul potrivit diagnosticului tău. Dosarul rămâne în Piatra Neamț, așa că la orice întrebare apărută mai târziu ai pe cine suna fără să pleci din județ.",
+        "La final primești un document cu zonele tratate, dozele administrate și recomandările pentru lunile următoare. Îl duci medicului oncolog curant, care preia firul mai departe: nu îl înlocuim, lucrăm cu el. Primul control la mine se face după ce reacțiile acute s-au liniștit, apoi urmărirea continuă în ritmul potrivit diagnosticului tău. Dosarul rămâne în Piatra Neamț, așa că la orice întrebare apărută mai târziu ai pe cine suna fără să pleci din județ.",
       ],
     },
   ],
   faq: [
     {
       q: "Pot face radioterapia la Piatra Neamț dacă oncologul meu e în alt oraș?",
-      a: "Da. Radioterapia este etapa locală a tratamentului, iar restul schemei rămâne la medicul care te urmărește. Îi trimitem planul și documentul de la finalul iradierii, astfel încât deciziile ulterioare să se ia pe informații complete. Nu trebuie să îți schimbi echipa oncologică pentru a te trata aproape de casă.",
+      a: "Da. Radioterapia este etapa locală a tratamentului, iar restul schemei rămâne la medicul care te urmărește. Îi trimit planul și documentul de la finalul iradierii, astfel încât deciziile ulterioare să se ia pe informații complete. Nu trebuie să îți schimbi echipa oncologică pentru a te trata aproape de casă.",
     },
     {
       q: "Ce presupune un consult de a doua opinie?",
-      a: "Aduci documentele pe care le ai deja - histopatologie, imagistică, scrisori medicale - iar noi le analizăm fără să repetăm investigații încă valabile. Îți spunem dacă indicația de radioterapie ni se pare potrivită, ce tehnică am folosi și ce alternative există. Decizia finală rămâne a ta.",
+      a: "Aduci documentele pe care le ai deja - histopatologie, imagistică, scrisori medicale - iar eu le analizez fără să repet investigații încă valabile. Îți spun dacă indicația de radioterapie mi se pare potrivită, ce tehnică am folosi și ce alternative există. Decizia finală rămâne a ta.",
     },
     {
       q: "Este nevoie de internare pe durata tratamentului?",

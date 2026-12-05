@@ -16,11 +16,11 @@ export function Ingrijorari() {
       <FadeIn>
         <Eyebrow index="01">Înainte de toate</Eyebrow>
         <SectionHeading className="mt-5 max-w-2xl">
-          Știm cu ce gânduri vii.
+          Știu cu ce gânduri vii.
         </SectionHeading>
         <p className="mt-5 max-w-xl text-[16px] leading-7 text-muted">
-          Aceleași griji revin în aproape fiecare primă discuție. Răspunsurile
-          scurte, înainte să ne cunoaștem:
+          Aceleași griji revin în aproape fiecare primă discuție. Îți răspund
+          pe scurt, înainte să ne cunoaștem:
         </p>
       </FadeIn>
 

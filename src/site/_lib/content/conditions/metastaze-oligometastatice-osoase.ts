@@ -26,7 +26,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Ce înseamnă boala oligometastatică",
       body: [
-        "Termenul descrie o boală răspândită, dar puțin răspândită: un număr mic de metastaze, de regulă până la trei-cinci, la un pacient la care tumora de origine este sub control. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În loc să tratăm doar leziunea care doare, putem trata toate leziunile vizibile cu doze mari, cu intenția de a le distruge. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
+        "Termenul descrie o boală răspândită, dar puțin răspândită: un număr mic de metastaze, de regulă până la trei-cinci, la un pacient la care tumora de origine este sub control. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În loc să tratez doar leziunea care doare, putem trata toate leziunile vizibile cu doze mari, cu intenția de a le distruge. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
       ],
     },
     {
@@ -39,7 +39,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
       heading: "Compresia medulară: situația care nu suportă amânare",
       body: [
         "O metastază din corpul unei vertebre poate crește spre canalul spinal până ajunge să apese pe măduvă. Semnele apar de obicei în această ordine: durerea de spate care se accentuează noaptea și când stai întins, apoi o senzație de furnicături în jurul trunchiului, picioarele care se înmoaie la urcatul scărilor și, târziu, dificultatea de a urina. Oricare dintre ele înseamnă RMN de coloană în aceeași zi.",
-        "Tratamentul începe cu cortizon, ca să scadă edemul, și continuă cu iradiere; dacă vertebra este instabilă sau un fragment de os a intrat în canal, neurochirurgul intervine primul. Cât se recuperează depinde de cât de repede se începe: șansele de a merge după tratament țin de cât de bine mergi în ziua în care începe. Le programăm cu prioritate, iar pentru pacienții din Roman, Târgu Neamț sau Bicaz distanța scurtă contează.",
+        "Tratamentul începe cu cortizon, ca să scadă edemul, și continuă cu iradiere; dacă vertebra este instabilă sau un fragment de os a intrat în canal, neurochirurgul intervine primul. Cât se recuperează depinde de cât de repede se începe: șansele de a merge după tratament țin de cât de bine mergi în ziua în care începe. Le programez cu prioritate, iar pentru pacienții din Roman, Târgu Neamț sau Bicaz distanța scurtă contează.",
       ],
     },
     {
@@ -51,11 +51,11 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Câte ședințe sunt necesare, în funcție de scop",
       body: [
-        "Numărul de ședințe nu ține de gravitatea bolii, ci de ce urmărim cu tratamentul. Scopul poate fi doar controlul durerii, poate fi și consolidarea osului, iar în boala oligometastatică urmărim distrugerea leziunii. Îl stabilim la consult, după locul leziunii, după simptome și după tratamentele pe care le primești deja; iată variantele obișnuite.",
+        "Numărul de ședințe nu ține de gravitatea bolii, ci de ce urmăresc cu tratamentul. Scopul poate fi doar controlul durerii, poate fi și consolidarea osului, iar în boala oligometastatică urmăresc distrugerea leziunii. Îl stabilesc la consult, după locul leziunii, după simptome și după tratamentele pe care le primești deja; iată variantele obișnuite.",
       ],
       list: [
         "O singură ședință, pentru o leziune dureroasă necomplicată: efectul asupra durerii este egal cu al schemelor lungi.",
-        "Cinci sau zece ședințe, când urmărim și refacerea osului, când există alături o masă de țesut moale ori după o operație de fixare.",
+        "Cinci sau zece ședințe, când urmăresc și refacerea osului, când există alături o masă de țesut moale ori după o operație de fixare.",
         "Una până la cinci ședințe stereotaxice, în boala oligometastatică sau la reiradierea unei zone tratate anterior.",
       ],
     },
@@ -63,13 +63,13 @@ export const metastazeOligometastaticeOsoase: Condition = {
       heading: "Ce se întâmplă după tratament: durerea, mobilitatea, controalele",
       body: [
         "Ameliorarea nu vine peste noapte. Sunt pacienți la care durerea se atenuează după câteva zile, dar cel mai des schimbarea se simte după două-patru săptămâni, iar efectul complet se judecă abia la șase. Se întâmplă și invers: imediat după iradiere durerea poate crește o zi sau două, iar un antiinflamator rezolvă situația. Nu opri antalgicele când începe tratamentul și nu le tăia brusc când durerea cedează.",
-        "Pe măsură ce durerea scade, mișcarea redevine posibilă, iar osul se recalcifică în lunile următoare; de aceea kinetoterapia și încărcarea progresivă, stabilite cu ortopedul, contează mult. Reacțiile locale țin de regiunea tratată: la coloana dorsală o senzație de nod la înghițit, la bazin greață ușoară sau scaune moi. Anunță-ne dacă durerea se întoarce ori se mută în alt os: o leziune nouă poate fi tratată la rândul ei.",
+        "Pe măsură ce durerea scade, mișcarea redevine posibilă, iar osul se recalcifică în lunile următoare; de aceea kinetoterapia și încărcarea progresivă, stabilite cu ortopedul, contează mult. Reacțiile locale țin de regiunea tratată: la coloana dorsală o senzație de nod la înghițit, la bazin greață ușoară sau scaune moi. Anunță-mă dacă durerea se întoarce ori se mută în alt os: o leziune nouă poate fi tratată la rândul ei.",
       ],
     },
     {
       heading: "Radioterapia alături de tratamentul sistemic",
       body: [
-        "Iradierea nu înlocuiește chimioterapia, hormonoterapia sau imunoterapia; se așază între ele. Unele scheme se decalează cu câteva zile în jurul ședințelor, altele continuă nemodificat, iar calendarul îl fixăm împreună cu medicul oncolog curant. Spune-ne ce iei și când ai avut ultima administrare. Medicamentele care protejează osul se dau în paralel, după un control stomatologic. Dr. Tudor Ciobanu trimite scrisoarea medicală după fiecare etapă, ca urmărirea să continue la echipa care te are în evidență.",
+        "Iradierea nu înlocuiește chimioterapia, hormonoterapia sau imunoterapia; se așază între ele. Unele scheme se decalează cu câteva zile în jurul ședințelor, altele continuă nemodificat, iar calendarul îl fixăm împreună cu medicul oncolog curant. Spune-mi ce iei și când ai avut ultima administrare. Medicamentele care protejează osul se dau în paralel, după un control stomatologic. Dr. Tudor Ciobanu trimite scrisoarea medicală după fiecare etapă, ca urmărirea să continue la echipa care te are în evidență.",
       ],
     },
   ],
@@ -81,15 +81,15 @@ export const metastazeOligometastaticeOsoase: Condition = {
     },
     {
       q: "Cum aflu dacă boala mea este oligometastatică?",
-      a: "Din imagistica recentă, de obicei CT sau PET-CT, împreună cu evoluția bolii sub tratamentul sistemic. Contează numărul și locul leziunilor, dar și dacă tumora de origine este controlată. Discutăm concluzia cu medicul oncolog curant înainte de a propune un plan.",
+      a: "Din imagistica recentă, de obicei CT sau PET-CT, împreună cu evoluția bolii sub tratamentul sistemic. Contează numărul și locul leziunilor, dar și dacă tumora de origine este controlată. Discut concluzia cu medicul oncolog curant înainte de a propune un plan.",
     },
     {
       q: "Ce fac dacă durerea se accentuează în primele zile?",
-      a: "Este o reacție cunoscută și trecătoare, care apare la scurt timp după iradiere și ține o zi sau două. Sună-ne: prescriem un antiinflamator sau o doză scurtă de cortizon. Nu este un semn că tratamentul nu funcționează.",
+      a: "Este o reacție cunoscută și trecătoare, care apare la scurt timp după iradiere și ține o zi sau două. Sună-mă: prescriu un antiinflamator sau o doză scurtă de cortizon. Nu este un semn că tratamentul nu funcționează.",
     },
     {
       q: "Nu pot sta întins mult timp din cauza durerii. Se poate face tratamentul?",
-      a: "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Ia-ți antalgicul cu o oră înainte de programare și spune-ne dacă durerea te împiedică să stai nemișcat.",
+      a: "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Ia-ți antalgicul cu o oră înainte de programare și spune-mi dacă durerea te împiedică să stai nemișcat.",
     },
   ],
   lastReviewed: "2026-08-15",

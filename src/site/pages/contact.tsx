@@ -42,9 +42,9 @@ export default function ContactPage() {
             Programează un consult de radioterapie în Piatra Neamț.
           </h1>
           <p className="mt-6 max-w-2xl text-[16px] leading-7 text-muted">
-            Pentru primul consult ne sunt utile diagnosticul, recomandarea
+            Pentru primul consult îmi sunt utile diagnosticul, recomandarea
             medicului oncolog și investigațiile recente. Dacă nu le ai pe toate,
-            trimite ce ai și îți spunem ce mai este necesar.
+            trimite ce ai și îți spun ce mai este necesar.
           </p>
         </FadeIn>
 

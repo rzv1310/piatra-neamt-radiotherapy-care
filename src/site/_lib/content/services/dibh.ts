@@ -33,13 +33,13 @@ export const dibh: ServiceCopy = {
     {
       heading: "Pentru cine este potrivită tehnica",
       body: [
-        "Indicația cea mai frecventă este cancerul de sân stâng, fie după operație conservatoare, fie după mastectomie, cu atât mai mult când în câmp intră și ganglionii mamari interni. Tehnica ajută și la unele limfoame ale mediastinului, unde protecția cordului contează pentru decenii înainte, sau la tumori toracice care se deplasează mult cu respirația. Nu o propunem însă automat. Dacă nu poți menține aerul din cauza unei afecțiuni pulmonare, dacă respiri greu întinsă pe spate sau dacă măsurătorile nu arată un beneficiu față de respirația liberă, planul obișnuit rămâne alegerea corectă, iar Dr. Tudor Ciobanu îți explică de ce.",
+        "Indicația cea mai frecventă este cancerul de sân stâng, fie după operație conservatoare, fie după mastectomie, cu atât mai mult când în câmp intră și ganglionii mamari interni. Tehnica ajută și la unele limfoame ale mediastinului, unde protecția cordului contează pentru decenii înainte, sau la tumori toracice care se deplasează mult cu respirația. Nu o propun însă automat. Dacă nu poți menține aerul din cauza unei afecțiuni pulmonare, dacă respiri greu întinsă pe spate sau dacă măsurătorile nu arată un beneficiu față de respirația liberă, planul obișnuit rămâne alegerea corectă, iar Dr. Tudor Ciobanu îți explică de ce.",
       ],
     },
     {
       heading: "Cum înveți respirația înainte de simulare",
       body: [
-        "Nu ai nevoie de o capacitate pulmonară ieșită din comun, ci de un inspir constant, la fel de fiecare dată. Îl exersăm împreună înaintea CT-ului de simulare, fără grabă și fără cronometru în primele încercări. Cu cât exersezi mai mult acum, cu atât poziția va fi mai ușor de reprodus la fiecare ședință. Așa arată antrenamentul pe care ți-l propunem:",
+        "Nu ai nevoie de o capacitate pulmonară ieșită din comun, ci de un inspir constant, la fel de fiecare dată. Îl exersăm împreună înaintea CT-ului de simulare, fără grabă și fără cronometru în primele încercări. Cu cât exersezi mai mult acum, cu atât poziția va fi mai ușor de reprodus la fiecare ședință. Așa arată antrenamentul pe care ți-l propun:",
       ],
       list: [
         "Întinde-te pe spate și ridică brațele peste cap, exact ca pe masa de tratament.",
@@ -58,24 +58,24 @@ export const dibh: ServiceCopy = {
     {
       heading: "Cum resimt pacientele tratamentul cu DIBH",
       body: [
-        "Cele mai multe paciente povestesc că prima ședință cere concentrare, iar de la a treia manevra vine de la sine. Nu simți fasciculul și nimic nu doare; singura deosebire față de o iradiere obișnuită este că participi activ câteva secunde la rând, de câteva ori. Oboseala și reacțiile pielii țin de tratamentul în sine, nu de tehnica de respirație. Dacă într-o zi ești răcită, tușești sau ești prea încordată ca să menții aerul, spune-ne: lungim pauzele dintre reprize, scurtăm fereastra sau reprogramăm ședința. Nimic nu se face pe fugă și nimeni nu te grăbește.",
+        "Cele mai multe paciente povestesc că prima ședință cere concentrare, iar de la a treia manevra vine de la sine. Nu simți fasciculul și nimic nu doare; singura deosebire față de o iradiere obișnuită este că participi activ câteva secunde la rând, de câteva ori. Oboseala și reacțiile pielii țin de tratamentul în sine, nu de tehnica de respirație. Dacă într-o zi ești răcită, tușești sau ești prea încordată ca să menții aerul, spune-mi: lungim pauzele dintre reprize, scurtăm fereastra sau reprogramez ședința. Nimic nu se face pe fugă și nimeni nu te grăbește.",
       ],
     },
     {
       heading: "De ce contează doza cardiacă pe termen lung",
       body: [
-        "Radioterapia sânului este un tratament urmat, cel mai adesea, de mulți ani de viață. Tocmai de aceea privim dincolo de săptămânile de acum: efectele asupra inimii nu se manifestă imediat, ci după un deceniu sau mai mult, iar riscul urmează doza primită de cord - cu cât rămâne mai mică, cu atât mai bine. În comparație cu o ședință în respirație liberă, doza încasată de cord scade cu până la 63%, iar arterele coronare din vecinătate primesc, la rândul lor, mai puțin. Scrisorile medicale și rezultatele controalelor ajung la medicul oncolog curant, ca urmărirea de după tratament să rămână coerentă.",
+        "Radioterapia sânului este un tratament urmat, cel mai adesea, de mulți ani de viață. Tocmai de aceea privesc dincolo de săptămânile de acum: efectele asupra inimii nu se manifestă imediat, ci după un deceniu sau mai mult, iar riscul urmează doza primită de cord - cu cât rămâne mai mică, cu atât mai bine. În comparație cu o ședință în respirație liberă, doza încasată de cord scade cu până la 63%, iar arterele coronare din vecinătate primesc, la rândul lor, mai puțin. Scrisorile medicale și rezultatele controalelor ajung la medicul oncolog curant, ca urmărirea de după tratament să rămână coerentă.",
       ],
     },
   ],
   faq: [
     {
       q: "De unde știți că DIBH îmi aduce un beneficiu real?",
-      a: "Din comparație. Se calculează planul pe imaginile în respirație obișnuită și pe cele în inspir menținut, iar dozele primite de inimă și de plămân se pun alături. Alegem DIBH doar când diferența justifică efortul suplimentar cerut la fiecare ședință.",
+      a: "Din comparație. Se calculează planul pe imaginile în respirație obișnuită și pe cele în inspir menținut, iar dozele primite de inimă și de plămân se pun alături. Aleg DIBH doar când diferența justifică efortul suplimentar cerut la fiecare ședință.",
     },
     {
       q: "Pot face DIBH dacă am astm sau fumez de mulți ani?",
-      a: "De multe ori, da. Contează mai puțin capacitatea pulmonară și mai mult constanța: dacă poți repeta același inspir, tehnica funcționează. Verificăm asta la antrenament, înainte de simulare, și adaptăm durata ferestrei la ce reușești confortabil.",
+      a: "De multe ori, da. Contează mai puțin capacitatea pulmonară și mai mult constanța: dacă poți repeta același inspir, tehnica funcționează. Verific asta la antrenament, înainte de simulare, și adaptez durata ferestrei la ce reușești confortabil.",
     },
     {
       q: "DIBH se aplică la toate ședințele sau doar la unele?",

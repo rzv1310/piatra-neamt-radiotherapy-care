@@ -33,7 +33,7 @@ export const cancerProstata: Condition = {
     {
       heading: "Operație sau radioterapie: cum se ia decizia",
       body: [
-        "Ambele au aceeași intenție de vindecare, dar se desfășoară complet diferit. Prostatectomia înseamnă anestezie, spitalizare și recuperare, cu efecte care apar imediat după intervenție. Radioterapia nu presupune incizie, dar cere prezență zilnică pe durata schemei, iar efectele ei se instalează treptat și privesc mai ales vezica și rectul. Cântărim împreună vârsta, bolile asociate, volumul prostatei și simptomele urinare pe care le ai deja. Urologul rămâne în echipă indiferent de decizie, iar dacă vrei o a doua opinie înainte de a începe, o discutăm fără grabă.",
+        "Ambele au aceeași intenție de vindecare, dar se desfășoară complet diferit. Prostatectomia înseamnă anestezie, spitalizare și recuperare, cu efecte care apar imediat după intervenție. Radioterapia nu presupune incizie, dar cere prezență zilnică pe durata schemei, iar efectele ei se instalează treptat și privesc mai ales vezica și rectul. Cântărim împreună vârsta, bolile asociate, volumul prostatei și simptomele urinare pe care le ai deja. Urologul rămâne în echipă indiferent de decizie, iar dacă vrei o a doua opinie înainte de a începe, o discut fără grabă.",
       ],
     },
     {
@@ -62,7 +62,7 @@ export const cancerProstata: Condition = {
     {
       heading: "Pregătirea de dinaintea fiecărei ședințe",
       body: [
-        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei o cantitate fixă de apă cu un interval fix înainte de tratament - același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-ne înainte de a intra în sală.",
+        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei o cantitate fixă de apă cu un interval fix înainte de tratament - același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-mi înainte de a intra în sală.",
       ],
     },
     {
@@ -80,7 +80,7 @@ export const cancerProstata: Condition = {
     },
     {
       q: "Am deja urinări frecvente. Îmi va fi mai rău?",
-      a: "Simptomele urinare existente se pot accentua temporar în a doua parte a tratamentului. Spune-ne despre ele de la primul consult: influențează atât alegerea schemei, cât și medicația pe care ți-o dăm ca să treci mai ușor peste perioada respectivă.",
+      a: "Simptomele urinare existente se pot accentua temporar în a doua parte a tratamentului. Spune-mi despre ele de la primul consult: influențează atât alegerea schemei, cât și medicația pe care ți-o dăm ca să treci mai ușor peste perioada respectivă.",
     },
     {
       q: "Pot face schemele scurte fără să merg într-un centru din alt oraș?",
@@ -88,7 +88,7 @@ export const cancerProstata: Condition = {
     },
     {
       q: "Cine mă urmărește după terminarea tratamentului?",
-      a: "Rămâi în legătură cu noi și, în același timp, cu urologul și cu medicul oncolog curant. Trimitem scrisoarea medicală cu tot ce s-a administrat, iar controalele periodice cu PSA continuă fără să reiei explicațiile de la zero.",
+      a: "Rămâi în legătură cu mine și, în același timp, cu urologul și cu medicul oncolog curant. Trimit scrisoarea medicală cu tot ce s-a administrat, iar controalele periodice cu PSA continuă fără să reiei explicațiile de la zero.",
     },
   ],
   lastReviewed: "2026-08-15",

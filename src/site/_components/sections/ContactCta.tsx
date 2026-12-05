@@ -20,7 +20,7 @@ export function ContactCta() {
       />
       <FadeIn delay={200}>
         <p className="mt-6 max-w-xl text-[16px] leading-7 text-paper/72">
-          Sună-ne sau trimite documentele prin formular. Îți spunem ce documente
+          Sună-mă sau trimite documentele prin formular. Îți spun ce documente
           mai sunt necesare pentru consult și care sunt pașii următori.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">

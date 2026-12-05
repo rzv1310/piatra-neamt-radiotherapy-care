@@ -107,7 +107,7 @@ export function ContactForm() {
             Solicitarea a fost trimisă.
           </h3>
           <p className="text-[15px] leading-7 text-muted">
-            Vă contactăm telefonic în cel mult o zi lucrătoare.
+            Vă contactez telefonic în cel mult o zi lucrătoare.
           </p>
         </motion.div>
       ) : (
@@ -181,7 +181,7 @@ export function ContactForm() {
               role="alert"
               className="rounded-md border border-teal/40 bg-sand px-4 py-3 text-[13px] leading-6 text-ink"
             >
-              Nu am putut trimite solicitarea ({errorMessage}). Vă rugăm să
+              Nu am putut trimite solicitarea ({errorMessage}). Vă rog să
               încercați din nou, să sunați la{" "}
               <a
                 href={`tel:${clinic.contact.phoneHref}`}

@@ -57,7 +57,7 @@ export default function ServiciiHub() {
         footnote={
           <p>
             Dacă nu ești sigur ce tehnică ți se potrivește, nu e nicio problemă:
-            la consult analizăm documentele medicale și îți explicăm ce opțiuni
+            la consult analizez documentele medicale și îți explic ce opțiuni
             există în cazul tău, inclusiv atunci când vii pentru o a doua opinie.
           </p>
         }

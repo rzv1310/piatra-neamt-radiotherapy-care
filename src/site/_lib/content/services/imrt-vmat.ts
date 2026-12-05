@@ -16,7 +16,7 @@ export const imrtVmat: ServiceCopy = {
   },
   h1: "IMRT / VMAT în Piatra Neamț",
   intro:
-    "Intensitatea modulată este ceea ce transformă un fascicul de radiație într-un instrument care urmărește forma tumorii. IMRT și VMAT fac acest lucru prin mijloace diferite. Pentru pacienții din județul Neamț și din zonele învecinate, faptul că tehnica se aplică în Piatra Neamț înseamnă că tratamentul zilnic nu mai cere drumuri lungi într-un alt oraș. Mai jos afli cum funcționează, când o recomandăm și cum arată o ședință obișnuită.",
+    "Intensitatea modulată este ceea ce transformă un fascicul de radiație într-un instrument care urmărește forma tumorii. IMRT și VMAT fac acest lucru prin mijloace diferite. Pentru pacienții din județul Neamț și din zonele învecinate, faptul că tehnica se aplică în Piatra Neamț înseamnă că tratamentul zilnic nu mai cere drumuri lungi într-un alt oraș. Mai jos afli cum funcționează, când o recomand și cum arată o ședință obișnuită.",
   sections: [
     {
       heading: "IMRT și VMAT, explicate simplu",
@@ -32,7 +32,7 @@ export const imrtVmat: ServiceCopy = {
       ],
     },
     {
-      heading: "IMRT sau VMAT: cum alegem între ele",
+      heading: "IMRT sau VMAT: cum aleg între ele",
       body: [
         "Alegerea nu se face din principiu, ci prin comparație. Pentru aceeași tumoră se pot calcula planuri în ambele variante, iar echipa le pune față în față pe histogramele doză-volum: care protejează mai bine organele critice, care acoperă mai omogen ținta, cât durează livrarea. VMAT se impune cel mai des, pentru că un tratament scurt înseamnă și un risc mai mic ca poziția să se schimbe pe parcurs. Rămân totuși situații, precum volumele alungite sau geometriile dificile, în care câmpurile fixe de IMRT dau un rezultat mai bun.",
       ],
@@ -40,7 +40,7 @@ export const imrtVmat: ServiceCopy = {
     {
       heading: "Localizările tratate cel mai des cu intensitate modulată",
       body: [
-        "Beneficiul crește cu cât organele sensibile stau mai aproape de tumoră și cu cât anatomia lasă mai puțin loc de manevră. Nu orice diagnostic are nevoie de intensitate modulată, dar există localizări în care ea a devenit modul obișnuit de lucru. Acestea sunt situațiile în care o recomandăm cel mai frecvent:",
+        "Beneficiul crește cu cât organele sensibile stau mai aproape de tumoră și cu cât anatomia lasă mai puțin loc de manevră. Nu orice diagnostic are nevoie de intensitate modulată, dar există localizări în care ea a devenit modul obișnuit de lucru. Acestea sunt situațiile în care o recomand cel mai frecvent:",
       ],
       list: [
         "Prostată: cu rectul și vezica ferite de doza mare, devin posibile scheme cu mai puține ședințe.",
@@ -62,10 +62,10 @@ export const imrtVmat: ServiceCopy = {
       ],
     },
     {
-      heading: "Ce efecte secundare poți aștepta și cum le urmărim",
+      heading: "Ce efecte secundare poți aștepta și cum le urmăresc",
       body: [
         "Efectele secundare depind de regiunea iradiată, nu de tehnica folosită: la pelvis pot apărea urinări mai dese sau scaune mai moi, la cap și gât uscăciunea gurii și usturimea la înghițit, la torace tuse seacă și oboseală. Se instalează treptat, de regulă după primele săptămâni, și se retrag în intervalul de după încheierea tratamentului.",
-        "Le urmărim la controalele din timpul schemei, iar între ele ne poți suna. Aici proximitatea ajută mai mult decât pare: dormi în patul tău, ajungi repede la clinică dacă apare ceva neașteptat și rămâi în legătură cu medicul oncolog curant, căruia îi trimitem scrisoarea medicală. Dacă ai deja un plan primit în altă parte și vrei o a doua opinie, îl analizăm împreună la consult.",
+        "Le urmăresc la controalele din timpul schemei, iar între ele mă poți suna. Aici proximitatea ajută mai mult decât pare: dormi în patul tău, ajungi repede la clinică dacă apare ceva neașteptat și rămâi în legătură cu medicul oncolog curant, căruia îi trimit scrisoarea medicală. Dacă ai deja un plan primit în altă parte și vrei o a doua opinie, îl analizăm împreună la consult.",
       ],
     },
   ],
@@ -76,7 +76,7 @@ export const imrtVmat: ServiceCopy = {
     },
     {
       q: "Am început tratamentul în alt centru. Îl pot continua aici?",
-      a: "Un tratament aflat în desfășurare nu se mută la mijloc fără o analiză atentă a dozei deja administrate și a planului inițial. La consult vedem exact ce s-a făcut până atunci, discutăm cu medicul care te-a îndrumat și îți spunem clar ce este posibil în situația ta.",
+      a: "Un tratament aflat în desfășurare nu se mută la mijloc fără o analiză atentă a dozei deja administrate și a planului inițial. La consult vedem exact ce s-a făcut până atunci, discut cu medicul care te-a îndrumat și îți spun clar ce este posibil în situația ta.",
     },
     {
       q: "Ce se întâmplă dacă mă mișc în timpul iradierii?",

@@ -16,12 +16,12 @@ export const igrt: ServiceCopy = {
   },
   h1: "IGRT în Piatra Neamț: radioterapie ghidată imagistic",
   intro:
-    "Un plan de radioterapie este calculat pe imagini făcute într-o singură zi, dar se aplică zile sau săptămâni la rând. IGRT este puntea dintre cele două: chiar înainte de iradiere facem o imagine în sala de tratament și confirmăm că ținta a rămas unde trebuie. Este stratul de siguranță care însoțește toate tehnicile pe care le folosim în Piatra Neamț, de la iradierea paliativă până la stereotaxie.",
+    "Un plan de radioterapie este calculat pe imagini făcute într-o singură zi, dar se aplică zile sau săptămâni la rând. IGRT este puntea dintre cele două: chiar înainte de iradiere facem o imagine în sala de tratament și confirm că ținta a rămas unde trebuie. Este stratul de siguranță care însoțește toate tehnicile pe care le folosim în Piatra Neamț, de la iradierea paliativă până la stereotaxie.",
   sections: [
     {
       heading: "Ce înseamnă „ghidată imagistic”",
       body: [
-        "Corpul tău nu este identic de la o zi la alta. Vezica se umple altfel, intestinul are gaze, umărul stă cu câțiva milimetri mai jos, iar pe parcursul unui tratament lung se schimbă și greutatea. Toate acestea mută, discret, ținta față de poziția din ziua simulării. „Ghidată imagistic” înseamnă că, înainte de a porni fasciculul, facem o imagine chiar acolo, pe masă, și o comparăm cu cea pe baza căreia a fost calculat planul.",
+        "Corpul tău nu este identic de la o zi la alta. Vezica se umple altfel, intestinul are gaze, umărul stă cu câțiva milimetri mai jos, iar pe parcursul unui tratament lung se schimbă și greutatea. Toate acestea mută, discret, ținta față de poziția din ziua simulării. „Ghidată imagistic” înseamnă că, înainte de a porni fasciculul, facem o imagine chiar acolo, pe masă, și o compar cu cea pe baza căreia a fost calculat planul.",
         "IGRT nu tratează prin ea însăși; este verificarea care se adaugă tehnicii alese. Sub același nume intră radiografiile plane, tomografia cu fascicul conic (CBCT), care este metoda folosită cel mai des astăzi, și sistemele optice care urmăresc suprafața corpului fără radiație suplimentară. Alegerea metodei ține de regiunea tratată și de cât de strâns este planul.",
       ],
     },
@@ -58,13 +58,13 @@ export const igrt: ServiceCopy = {
     {
       heading: "Cât timp adaugă la o ședință și ce simte pacientul",
       body: [
-        "Din punctul tău de vedere, IGRT înseamnă câteva minute în plus și nimic altceva. Nu doare și nu se simte. Auzi aparatul rotindu-se, apoi masa se mișcă discret sub tine; singura ta sarcină este să rămâi relaxat. Uneori te rugăm să faci o pauză scurtă, un pahar cu apă ori un drum până la toaletă, pentru că imaginea a arătat o vezică prea plină sau prea goală. Nu este timp pierdut, ci exact motivul pentru care facem verificarea.",
+        "Din punctul tău de vedere, IGRT înseamnă câteva minute în plus și nimic altceva. Nu doare și nu se simte. Auzi aparatul rotindu-se, apoi masa se mișcă discret sub tine; singura ta sarcină este să rămâi relaxat. Uneori te rog să faci o pauză scurtă, un pahar cu apă ori un drum până la toaletă, pentru că imaginea a arătat o vezică prea plină sau prea goală. Nu este timp pierdut, ci exact motivul pentru care facem verificarea.",
       ],
     },
     {
       heading: "IGRT ca parte din controlul calității tratamentului",
       body: [
-        "Imaginile nu se șterg după ședință. Rămân în dosarul tău și sunt revăzute periodic de Dr. Tudor Ciobanu împreună cu fizicianul medical. Dacă abaterile se repetă în aceeași direcție, căutăm cauza, de la un accesoriu de imobilizare până la pregătirea dinaintea ședinței. Dacă anatomia s-a schimbat semnificativ, se poate decide o nouă simulare și un plan actualizat, pentru ca dozele din jur să rămână în limitele stabilite la început.",
+        "Imaginile nu se șterg după ședință. Rămân în dosarul tău și sunt revăzute periodic de Dr. Tudor Ciobanu împreună cu fizicianul medical. Dacă abaterile se repetă în aceeași direcție, caut cauza, de la un accesoriu de imobilizare până la pregătirea dinaintea ședinței. Dacă anatomia s-a schimbat semnificativ, se poate decide o nouă simulare și un plan actualizat, pentru ca dozele din jur să rămână în limitele stabilite la început.",
         "Pentru pacienții din județul Neamț și din împrejurimi, întregul parcurs se desfășoară aproape de casă, iar concluziile ajung, la final, la medicul oncolog curant. Dacă ai deja un plan făcut în alt centru și vrei o a doua opinie, îl putem analiza împreună, inclusiv partea de verificare imagistică prevăzută în el.",
       ],
     },
@@ -76,7 +76,7 @@ export const igrt: ServiceCopy = {
     },
     {
       q: "Radiația folosită pentru imagini se adaugă la doza de tratament?",
-      a: "Da, dar în cantitate mică față de doza terapeutică, iar ea este luată în calcul de la început. Fără verificare ar trebui să tratăm cu marje mai largi, deci să iradiem mai mult țesut sănătos. Imaginea de control te protejează mai mult decât te expune.",
+      a: "Da, dar în cantitate mică față de doza terapeutică, iar ea este luată în calcul de la început. Fără verificare ar trebui să tratez cu marje mai largi, deci să iradiem mai mult țesut sănătos. Imaginea de control te protejează mai mult decât te expune.",
     },
     {
       q: "Pot face ceva ca verificarea să iasă bine?",
@@ -88,7 +88,7 @@ export const igrt: ServiceCopy = {
     },
     {
       q: "Ce se întâmplă dacă tușesc între imagine și iradiere?",
-      a: "O tuse scurtă nu compromite ședința, pentru că planul are o marjă tocmai pentru astfel de situații. Dacă tușești insistent sau te miști mult, spune-ne: oprim fasciculul, verificăm din nou poziția și continuăm abia după ce totul corespunde.",
+      a: "O tuse scurtă nu compromite ședința, pentru că planul are o marjă tocmai pentru astfel de situații. Dacă tușești insistent sau te miști mult, spune-mi: oprim fasciculul, verific din nou poziția și continuăm abia după ce totul corespunde.",
     },
   ],
   related: ["imrt-vmat", "srs", "srt-sbrt", "dibh"],

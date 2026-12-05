@@ -55,8 +55,8 @@ export default function AfectiuniHub() {
         footnote={
           <p>
             Lista nu acoperă toate situațiile în care radioterapia poate ajuta.
-            Dacă diagnosticul tău nu apare aici, sună-ne sau trimite documentele
-            prin formular: îți spunem dacă iradierea are un rol în cazul tău și
+            Dacă diagnosticul tău nu apare aici, sună-mă sau trimite documentele
+            prin formular: îți spun dacă iradierea are un rol în cazul tău și
             care ar fi pașii următori.
           </p>
         }

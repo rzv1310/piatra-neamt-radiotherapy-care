@@ -17,7 +17,7 @@ export function Locatie() {
       <FadeIn className="lg:col-span-5 lg:self-start">
         <Eyebrow index="07">Locație</Eyebrow>
         <SectionHeading className="mt-5">
-          Unde ne găsești în Piatra Neamț.
+          Unde mă găsești în Piatra Neamț.
         </SectionHeading>
         <dl className="mt-8 border-t border-line">
           {info.map(([k, v]) => (

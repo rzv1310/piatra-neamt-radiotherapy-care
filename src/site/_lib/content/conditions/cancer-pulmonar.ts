@@ -25,7 +25,7 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Când intră radioterapia în tratamentul cancerului pulmonar",
       body: [
-        "Primul lucru pe care îl stabilim este tipul bolii: formele microcelulare și cele non-microcelulare pornesc din același organ, dar urmează logici de tratament complet diferite. Vin apoi stadiul, așa cum reiese din CT și PET-CT, și proba funcțională respiratorie, care arată cât plămân sănătos avem de protejat. Din aceste date se vede rolul iradierii: tratament unic cu intenție de vindecare, tratament dat împreună cu chimioterapia, completare după o operație cu margini pozitive ori, în boala extinsă, control rapid al simptomelor. Decizia o luăm cu pneumologul, chirurgul toracic și medicul oncolog curant, iar Dr. Tudor Ciobanu îți explică ce urmează la fiecare etapă.",
+        "Primul lucru pe care îl stabilesc este tipul bolii: formele microcelulare și cele non-microcelulare pornesc din același organ, dar urmează logici de tratament complet diferite. Vin apoi stadiul, așa cum reiese din CT și PET-CT, și proba funcțională respiratorie, care arată cât plămân sănătos avem de protejat. Din aceste date se vede rolul iradierii: tratament unic cu intenție de vindecare, tratament dat împreună cu chimioterapia, completare după o operație cu margini pozitive ori, în boala extinsă, control rapid al simptomelor. Decizia o luăm cu pneumologul, chirurgul toracic și medicul oncolog curant, iar Dr. Tudor Ciobanu îți explică ce urmează la fiecare etapă.",
       ],
     },
     {
@@ -49,13 +49,13 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Problema mișcării respiratorii",
       body: [
-        "O tumoră din plămân nu stă locului: urcă și coboară odată cu diafragmul, iar amplitudinea poate depăși un centimetru. Planificată pe o singură imagine, ar fi tratată într-o singură poziție din multe. De aceea CT-ul de simulare se face cu achiziție pe tot ciclul respirator, iar din el construim un volum care cuprinde tot drumul leziunii. Poziția corpului se repetă identic la fiecare ședință, cu brațele ridicate deasupra capului și sprijinite pe un suport. Verificarea imagistică de dinaintea iradierii ne arată unde a ajuns leziunea în ziua aceea, masa de tratament corectează diferențele, iar respirația este urmărită fără radiație în plus.",
+        "O tumoră din plămân nu stă locului: urcă și coboară odată cu diafragmul, iar amplitudinea poate depăși un centimetru. Planificată pe o singură imagine, ar fi tratată într-o singură poziție din multe. De aceea CT-ul de simulare se face cu achiziție pe tot ciclul respirator, iar din el construim un volum care cuprinde tot drumul leziunii. Poziția corpului se repetă identic la fiecare ședință, cu brațele ridicate deasupra capului și sprijinite pe un suport. Verificarea imagistică de dinaintea iradierii îmi arată unde a ajuns leziunea în ziua aceea, masa de tratament corectează diferențele, iar respirația este urmărită fără radiație în plus.",
       ],
     },
     {
       heading: "Simptomele care se ameliorează prin radioterapie paliativă",
       body: [
-        "Când boala este avansată, iradierea rămâne cel mai rapid mijloc de a reda confortul. Câteva ședințe pot opri o hemoptizie, pot redeschide o bronșie îngustată, pot calma durerea din peretele toracic sau dintr-o metastază osoasă și pot descărca presiunea pe vena cavă superioară, iar efectul apare de obicei în una-trei săptămâni. Schemele au între una și zece ședințe, tocmai pentru ca timpul petrecut în tratament să rămână mic. Slăbiciunea în picioare sau tulburările de continență apărute brusc, alături de durere de spate, pot însemna o compresiune a măduvei: sună-ne în aceeași zi.",
+        "Când boala este avansată, iradierea rămâne cel mai rapid mijloc de a reda confortul. Câteva ședințe pot opri o hemoptizie, pot redeschide o bronșie îngustată, pot calma durerea din peretele toracic sau dintr-o metastază osoasă și pot descărca presiunea pe vena cavă superioară, iar efectul apare de obicei în una-trei săptămâni. Schemele au între una și zece ședințe, tocmai pentru ca timpul petrecut în tratament să rămână mic. Slăbiciunea în picioare sau tulburările de continență apărute brusc, alături de durere de spate, pot însemna o compresiune a măduvei: sună-mă în aceeași zi.",
       ],
     },
     {
@@ -74,11 +74,11 @@ export const cancerPulmonar: Condition = {
     },
     {
       q: "Ce se întâmplă dacă tușesc în timpul ședinței?",
-      a: "Te urmărim permanent pe monitor și prin interfon. Dacă tușești sau te miști, iradierea se oprește și se reia după ce te liniștești; nimic nu se pierde. Spune-ne dacă tusea este frecventă - o putem trata înainte de a începe schema.",
+      a: "Te urmăresc permanent pe monitor și prin interfon. Dacă tușești sau te miști, iradierea se oprește și se reia după ce te liniștești; nimic nu se pierde. Spune-mi dacă tusea este frecventă - o putem trata înainte de a începe schema.",
     },
     {
       q: "Radioterapia se poate combina cu imunoterapia?",
-      a: "Secvența se stabilește împreună cu medicul oncolog curant. Cel mai des imunoterapia continuă după încheierea iradierii, ca tratament de consolidare. Ne coordonăm cu echipa care ți-a prescris tratamentul sistemic, ca etapele să se succeadă fără pauze inutile.",
+      a: "Secvența se stabilește împreună cu medicul oncolog curant. Cel mai des imunoterapia continuă după încheierea iradierii, ca tratament de consolidare. Mă coordonez cu echipa care ți-a prescris tratamentul sistemic, ca etapele să se succeadă fără pauze inutile.",
     },
     {
       q: "Merită tratamentul dacă boala este deja avansată?",

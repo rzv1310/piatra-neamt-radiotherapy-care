@@ -28,7 +28,7 @@ export const srtSbrt: ServiceCopy = {
     {
       heading: "Unde se aplică: plămân, ficat, pancreas, prostată, coloană",
       body: [
-        "Condiția rămâne aceeași indiferent de organ: o țintă mică, clar vizibilă pe imagini și suficient de departe de structurile care nu suportă doza. La plămân tratăm noduli periferici în stadiu incipient și metastaze pulmonare puține la număr. La ficat, leziuni primare sau secundare, dacă partea sănătoasă a organului rămâne protejată. La pancreas, cazuri selecționate, cu praguri stricte pentru stomac și duoden. La prostată, scheme scurte, de cinci ședințe, în boala cu risc scăzut sau intermediar. La coloană, metastaze care dor sau care progresează, cu o marjă foarte îngustă în dreptul măduvei.",
+        "Condiția rămâne aceeași indiferent de organ: o țintă mică, clar vizibilă pe imagini și suficient de departe de structurile care nu suportă doza. La plămân tratez noduli periferici în stadiu incipient și metastaze pulmonare puține la număr. La ficat, leziuni primare sau secundare, dacă partea sănătoasă a organului rămâne protejată. La pancreas, cazuri selecționate, cu praguri stricte pentru stomac și duoden. La prostată, scheme scurte, de cinci ședințe, în boala cu risc scăzut sau intermediar. La coloană, metastaze care dor sau care progresează, cu o marjă foarte îngustă în dreptul măduvei.",
       ],
     },
     {
@@ -40,7 +40,7 @@ export const srtSbrt: ServiceCopy = {
     {
       heading: "Când SBRT înlocuiește operația",
       body: [
-        "Situația cea mai limpede este cancerul pulmonar în stadiu incipient, fără ganglioni prinși, la un pacient care nu poate fi operat: funcție respiratorie limitată, afecțiuni cardiace, vârstă înaintată. Ghidurile recomandă atunci stereotaxia: fără anestezie generală și fără convalescență. Înainte de decizie avem nevoie de imagistică recentă, de regulă PET-CT, și, când se poate, de confirmare histologică. Cazul îl discutăm cu pneumologul și cu chirurgul toracic; dacă ai deja o recomandare din alt centru, o reevaluăm ca a doua opinie.",
+        "Situația cea mai limpede este cancerul pulmonar în stadiu incipient, fără ganglioni prinși, la un pacient care nu poate fi operat: funcție respiratorie limitată, afecțiuni cardiace, vârstă înaintată. Ghidurile recomandă atunci stereotaxia: fără anestezie generală și fără convalescență. Înainte de decizie avem nevoie de imagistică recentă, de regulă PET-CT, și, când se poate, de confirmare histologică. Cazul îl discut cu pneumologul și cu chirurgul toracic; dacă ai deja o recomandare din alt centru, o reevaluez ca a doua opinie.",
       ],
     },
     {
@@ -53,13 +53,13 @@ export const srtSbrt: ServiceCopy = {
     {
       heading: "Cum decurge o ședință și de ce durează mai mult decât una obișnuită",
       body: [
-        "O ședință stereotaxică cere mai mult timp decât una obișnuită, însă nu pentru că iradierea ar fi mai lungă, ci pentru că verificările sunt mai multe. Timpul se duce pe așezarea în sistemul de imobilizare, pe alinierea reperelor, pe imaginea de control comparată cu planul și pe corecțiile de poziție. Iradierea propriu-zisă rămâne scurtă și nu se simte în niciun fel. Cel mai solicitant lucru pe care ți-l cerem este să stai nemișcat; dacă ai dureri, spune-ne dinainte, ca să iei un calmant la timp.",
+        "O ședință stereotaxică cere mai mult timp decât una obișnuită, însă nu pentru că iradierea ar fi mai lungă, ci pentru că verificările sunt mai multe. Timpul se duce pe așezarea în sistemul de imobilizare, pe alinierea reperelor, pe imaginea de control comparată cu planul și pe corecțiile de poziție. Iradierea propriu-zisă rămâne scurtă și nu se simte în niciun fel. Cel mai solicitant lucru pe care ți-l cerem este să stai nemișcat; dacă ai dureri, spune-mi dinainte, ca să iei un calmant la timp.",
       ],
     },
     {
       heading: "Efecte secundare, în funcție de zona tratată",
       body: [
-        "Fiindcă volumul iradiat este mic, reacțiile rămân de obicei limitate și strict locale. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; ne spui la fiecare vizită ce ai simțit, ca să ajustăm din mers.",
+        "Fiindcă volumul iradiat este mic, reacțiile rămân de obicei limitate și strict locale. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; îmi spui la fiecare vizită ce ai simțit, ca să ajustez din mers.",
       ],
       list: [
         "Plămân: tuse seacă și, mai târziu, o inflamație pulmonară locală care se tratează medicamentos.",

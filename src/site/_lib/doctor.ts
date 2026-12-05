@@ -33,7 +33,7 @@ export const doctor = {
    * public profile facts.
    */
   approach: [
-    "Consultația începe cu analiza diagnosticului și a contextului clinic. Discutăm despre așteptările tale înainte de a stabili planul de radioterapie.",
+    "Consultația începe cu analiza diagnosticului și a contextului clinic. Discut despre așteptările tale înainte de a stabili planul de radioterapie.",
     "Pentru planificare, colaborez cu fizicienii medicali și cu medicul oncolog curant. Tratamentul este adaptat cazului tău, conform protocoalelor internaționale.",
     "La consultație, la simulare și pe parcursul ședințelor, îmi poți pune orice întrebare despre tratamentul afecțiunii tale.",
   ],

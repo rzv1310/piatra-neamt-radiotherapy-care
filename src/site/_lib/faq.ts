@@ -8,15 +8,15 @@ export type FaqEntry = { q: string; a: string };
 export const faqs: FaqEntry[] = [
   {
     q: "Se simte ceva în timpul iradierii?",
-    a: "Nu. Ședința nu doare și nu se simte în niciun fel - auzi doar aparatul care se rotește. Reacțiile apar treptat, după primele săptămâni, doar în zona tratată, și le urmărim la fiecare vizită.",
+    a: "Nu. Ședința nu doare și nu se simte în niciun fel - auzi doar aparatul care se rotește. Reacțiile apar treptat, după primele săptămâni, doar în zona tratată, și le urmăresc la fiecare vizită.",
   },
   {
     q: "Cât durează un tratament complet?",
-    a: "Depinde de diagnostic și de scopul tratamentului: de la o singură ședință, în unele situații paliative, la trei-cinci ședințe în tehnicile stereotaxice și până la șase-șapte săptămâni în schemele curative clasice. Schema exactă ți-o explicăm la consult.",
+    a: "Depinde de diagnostic și de scopul tratamentului: de la o singură ședință, în unele situații paliative, la trei-cinci ședințe în tehnicile stereotaxice și până la șase-șapte săptămâni în schemele curative clasice. Schema exactă ți-o explic la consult.",
   },
   {
     q: "Ce documente aduc la primul consult?",
-    a: "Buletinul, biletul de trimitere, rezultatul biopsiei și investigațiile imagistice pe care le ai (CT, RMN, PET-CT), scrisorile medicale și lista tratamentelor pe care le iei. Dacă lipsește ceva, îți spunem la telefon ce mai e nevoie.",
+    a: "Buletinul, biletul de trimitere, rezultatul biopsiei și investigațiile imagistice pe care le ai (CT, RMN, PET-CT), scrisorile medicale și lista tratamentelor pe care le iei. Dacă lipsește ceva, îți spun la telefon ce mai e nevoie.",
   },
   {
     q: "Trebuie să mă internez?",
@@ -28,6 +28,6 @@ export const faqs: FaqEntry[] = [
   },
   {
     q: "Vin din alt oraș din județ. Cum se organizează deplasările?",
-    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivim ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor.",
+    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivesc ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor.",
   },
 ];
