@@ -17,7 +17,7 @@ export function Header() {
   const pillClass =
     tone === "light"
       ? "bg-paper text-ink hover:bg-cream"
-      : "bg-ink text-paper hover:bg-teal-deep";
+      : "bg-teal-deep text-paper hover:bg-teal";
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-teal-deep bg-cream">
