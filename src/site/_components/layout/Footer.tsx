@@ -25,8 +25,10 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
             <h2 className="font-serif text-[22px] leading-none text-ink">
-              Radioterapie{" "}
-              <span className="text-teal-deep">Piatra Neamț</span>
+              <Link href="/" className="transition-opacity hover:opacity-75">
+                Radioterapie{" "}
+                <span className="text-teal-deep">Piatra Neamț</span>
+              </Link>
             </h2>
             <p className="mt-4 max-w-xs text-[14px] leading-6 text-muted">
               Radioterapie oncologică modernă, planificată individual pentru
