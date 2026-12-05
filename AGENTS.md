@@ -36,3 +36,4 @@ use the editor.
 - The contact form posts to `/__forms.html` (Netlify Forms) on purpose; the user chose to keep it. Why: the site is meant to be hosted on Netlify.
 - Sitemap review dates come only from page-specific content metadata; run `bun scripts/update-sitemap.ts` to synchronize dates in the existing public XML. Why: generic site dates do not establish a page review date.
 - Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Why: the user wants no AI-looking typography.
+- Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.

@@ -1,3 +1,4 @@
+import Link from "../../next/link";
 import Image from "../../next/image";
 import { clinic } from "../../_lib/clinic";
 import { doctor } from "../../_lib/doctor";
@@ -39,8 +40,10 @@ export function Hero() {
           />
           <p className="mt-5 max-w-xl text-[17px] leading-7 text-paper/85 sm:text-[18px]">
             Consultația, planificarea și ședințele de radioterapie sunt etapele
-            îngrijirii tale. Discută cu {doctor.name} despre diagnosticul tău și
-            opțiunile de tratament.
+            îngrijirii tale. Discută cu{" "}
+            <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link>{" "}
+            despre diagnosticul tău și{" "}
+            <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiunile de tratament</Link>.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">

@@ -1,5 +1,24 @@
 import type { ContentSection } from "../../_lib/content/types";
 import { RESERVED_ANCHORS, slugify } from "../../_lib/format";
+import { linkify, type Piece } from "../../_lib/autolink";
+import Link from "../../next/link";
+import { usePathname } from "../../next/navigation";
+
+function Pieces({ pieces }: { pieces: Piece[] }) {
+  return (
+    <>
+      {pieces.map((x, i) =>
+        typeof x === "string" ? (
+          x
+        ) : (
+          <Link key={i} href={x.href} className="text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-ink">
+            {x.text}
+          </Link>
+        ),
+      )}
+    </>
+  );
+}
 
 /** Stable, unique, non-reserved anchors for the article sections. */
 export function sectionAnchors(sections: readonly ContentSection[]) {
@@ -22,6 +41,8 @@ export function sectionAnchors(sections: readonly ContentSection[]) {
  */
 export function ArticleBody({ sections }: { sections: readonly ContentSection[] }) {
   const anchors = sectionAnchors(sections);
+  const path = (usePathname() || "/").replace(/\/$/, "") || "/";
+  const used = new Set<string>();
   return (
     <article className="max-w-3xl">
       {sections.map((s, i) => (
@@ -35,7 +56,7 @@ export function ArticleBody({ sections }: { sections: readonly ContentSection[] 
           </h2>
           {s.body.map((p, j) => (
             <p key={j} className="mt-5 text-[16px] leading-8 text-muted">
-              {p}
+              <Pieces pieces={linkify(p, path, used)} />
             </p>
           ))}
           {s.list?.length ? (
@@ -48,7 +69,7 @@ export function ArticleBody({ sections }: { sections: readonly ContentSection[] 
                   <span className="mt-1 font-mono text-[12px] font-semibold tabular-nums text-teal">
                     {String(k + 1).padStart(2, "0")}
                   </span>
-                  <span>{li}</span>
+                  <span><Pieces pieces={linkify(li, path, used)} /></span>
                 </li>
               ))}
             </ul>
