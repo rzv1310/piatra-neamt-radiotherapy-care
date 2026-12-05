@@ -92,9 +92,8 @@ body {
    so the next card slides up and fully covers it. */
 :root {
   --gap: 14px;
-  /* Where pinned cards stop. The header is a transparent floating overlay
-     (hauskit model), so cards pin right at the gutter, same as --gap. */
-  --top-inset: 14px;
+  /* Where pinned cards stop: just below the solid header bar. */
+  --top-inset: 87px;
   /* Cap viewport height so tall headless crawler viewports (e.g. Googlebot's
      ~9300px mobile WRS) don't stretch every plate to 9000px+. */
   --plate-vh: min(100svh, 900px);
@@ -102,7 +101,7 @@ body {
 @media (min-width: 768px) {
   :root {
     --gap: 48px;
-    --top-inset: 48px;
+    --top-inset: 121px;
     --plate-vh: min(100svh, 1100px);
   }
 }

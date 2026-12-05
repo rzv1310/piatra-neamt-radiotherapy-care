@@ -132,7 +132,7 @@ function RootComponent() {
       <StackController />
       <HashScroll />
       <Header />
-      <main id="main" className="relative p-[var(--gap)] pb-0 [&>*+*]:mt-[var(--gap)]">
+      <main id="main" className="relative p-[var(--gap)] pt-[var(--top-inset)] pb-0 [&>*+*]:mt-[var(--gap)]">
         {/* Required: nested routes render here. */}
         <Outlet />
       </main>
