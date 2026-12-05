@@ -44,6 +44,15 @@ export function Footer() {
               <span>
                 {clinic.hours.days} {clinic.hours.time}
               </span>
+              <a href="https://www.facebook.com/tudor.ciobanu.3" target="_blank" rel="noopener noreferrer" className={`${fLink} ${underline}`}>
+                Facebook
+              </a>
+              <a href="https://www.instagram.com/dr.tudor.ciobanu/" target="_blank" rel="noopener noreferrer" className={`${fLink} ${underline}`}>
+                Instagram
+              </a>
+              <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="noopener" className={`${fLink} ${underline}`}>
+                Profil Amethyst
+              </a>
             </address>
           </div>
 

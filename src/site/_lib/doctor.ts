@@ -19,6 +19,8 @@ export const doctor = {
   /** Public profiles that confirm the doctor's identity (schema.org `sameAs`). */
   sameAs: [
     "https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/",
+    "https://www.facebook.com/tudor.ciobanu.3",
+    "https://www.instagram.com/dr.tudor.ciobanu/",
   ] as string[],
   title: "Medic specialist radioterapie",
   specialty: "Radioterapie oncologică",

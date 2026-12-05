@@ -6,6 +6,11 @@ This is the website of Dr. Tudor Ciobanu, a Romanian radiation oncologist practi
 
 Contact: contact@radioterapiepiatraneamt.ro · +40 745 987 084 · Luni-Vineri 08:00-18:00.
 
+Profiluri oficiale:
+- Amethyst Radiotherapy: https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/
+- Facebook: https://www.facebook.com/tudor.ciobanu.3
+- Instagram: https://www.instagram.com/dr.tudor.ciobanu/
+
 ## Pages
 
 - [Pagina principală](https://radioterapiepiatraneamt.ro/): Hero, prezentarea Dr. Tudor Ciobanu, lista celor 7 tratamente de radioterapie, procesul de tratament, echipamente, pregătire, FAQ, locație și formular de programare.
