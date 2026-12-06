@@ -1,4 +1,4 @@
-import { Facebook, Instagram } from "lucide-react";
+import { Facebook, Instagram, Linkedin } from "lucide-react";
 import Link from "../../next/link";
 import { clinic } from "../../_lib/clinic";
 import { conditions } from "../../_lib/conditions";
@@ -53,6 +53,9 @@ export function Footer() {
                 </a>
                 <a href="https://www.instagram.com/dr.tudor.ciobanu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted transition-colors hover:text-ink">
                   <Instagram size={20} strokeWidth={1.75} aria-hidden />
+                </a>
+                <a href="https://www.linkedin.com/in/tudor-ciobanu-39830010a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-muted transition-colors hover:text-ink">
+                  <Linkedin size={20} strokeWidth={1.75} aria-hidden />
                 </a>
               </span>
               <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="nofollow noopener" className={`${fLink} ${underline}`}>

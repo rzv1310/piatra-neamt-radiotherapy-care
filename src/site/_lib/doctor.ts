@@ -21,6 +21,7 @@ export const doctor = {
     "https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/",
     "https://www.facebook.com/tudor.ciobanu.3",
     "https://www.instagram.com/dr.tudor.ciobanu/",
+    "https://www.linkedin.com/in/tudor-ciobanu-39830010a/",
   ] as string[],
   title: "Medic specialist radioterapie",
   specialty: "Radioterapie oncologică",
