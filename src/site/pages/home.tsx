@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     path: "/",
     type: "website",
   }),
-  title: { absolute: site.defaultTitle },
+  title: { absolute: "Radioterapie oncologică în Piatra Neamț cu Dr. Tudor Ciobanu" },
 };
 
 /*
