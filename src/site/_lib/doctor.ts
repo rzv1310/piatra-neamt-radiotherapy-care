@@ -27,7 +27,7 @@ export const doctor = {
   specialty: "Radioterapie oncologică",
   /** Signature line, quoted verbatim on the homepage. */
   quote:
-    "Fiecare plan de tratament este conceput pentru un singur pacient: al tău.",
+    "Fiecare pacient este unic. La fel și planul tău de tratament.",
   /*
    * How the doctor works. Derived from existing site copy (individual
    * planning, team collaboration, step-by-step explanations) and verified
