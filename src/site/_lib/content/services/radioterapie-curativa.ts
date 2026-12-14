@@ -59,7 +59,7 @@ export const radioterapieCurativa: ServiceCopy = {
       heading: "Cât durează: numărul de ședințe și ritmul săptămânal",
       body: [
         "Ședințele se fac de luni până vineri, iar o vizită completă înseamnă în medie un sfert de oră: pregătirea și verificarea poziției durează mai mult decât iradierea. Numărul total diferă mult - unele scheme pentru prostată se încheie în cinci ședințe, la sân se folosesc frecvent scheme de aproximativ trei săptămâni, iar tumorile de cap și gât cer de regulă șase-șapte săptămâni.",
-        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de doze mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivesc ora ședinței cu mijloacele de transport.",
+        "O schemă lungă nu înseamnă o boală mai gravă, ci un țesut vecin mai sensibil, care are nevoie de doze mici. Ce contează cu adevărat este continuitatea, fiindcă pauzele neplanificate reduc eficiența. Pentru cei care vin din Roman, Târgu Neamț sau Bicaz, încercăm să potrivim ora ședinței cu mijloacele de transport.",
       ],
     },
     {
