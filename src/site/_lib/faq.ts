@@ -8,7 +8,7 @@ export type FaqEntry = { q: string; a: string };
 export const faqs: FaqEntry[] = [
   {
     q: "Se simte ceva în timpul iradierii?",
-    a: "Nu. Ședința nu doare și nu se simte în niciun fel - auzi doar aparatul care se rotește. Reacțiile apar treptat, după primele săptămâni, doar în zona tratată, și le urmăresc la fiecare vizită.",
+    a: "Iradierea în sine nu doare. Poți auzi aparatul în timp ce se rotește. Pe parcursul tratamentului pot apărea oboseală sau reacții în zona tratată. La fiecare vizită discutăm despre cum te simți și ce putem face pentru a ameliora simptomele.",
   },
   {
     q: "Cât durează un tratament complet?",
