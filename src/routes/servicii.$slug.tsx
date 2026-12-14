@@ -3,6 +3,7 @@ import { ServicePage } from "@/site/_components/templates/ServicePage";
 import { getService } from "@/site/_lib/services";
 import { buildMetadata, servicePath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
+import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
 
 export const Route = createFileRoute("/servicii/$slug")({
   loader: ({ params }) => {
@@ -13,7 +14,7 @@ export const Route = createFileRoute("/servicii/$slug")({
   head: ({ loaderData }) => {
     const item = loaderData ? getService(loaderData.slug) : undefined;
     if (!item) return { meta: [{ title: "Pagina nu a fost găsită" }, { name: "robots", content: "noindex" }] };
-    return toHead(
+    const head = toHead(
       buildMetadata({
         title: { absolute: item.seo.title },
         description: item.seo.description,
@@ -23,6 +24,11 @@ export const Route = createFileRoute("/servicii/$slug")({
         modifiedTime: item.lastReviewed,
       }),
     );
+    if (item.slug !== "radioterapie-curativa") return head;
+    return {
+      ...head,
+      scripts: [{ type: "application/ld+json", children: JSON.stringify(curativeSchema) }],
+    };
   },
   component: Page,
 });

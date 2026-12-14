@@ -1,0 +1,277 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#webpage",
+      "name": "Radioterapie curativă în Piatra Neamț · Dr. Ciobanu",
+      "headline": "Radioterapie curativă în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
+      "inLanguage": "ro-RO",
+      "dateModified": "2026-08-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#faq"
+      },
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure",
+      "name": "Radioterapie curativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "description": "Radioterapie cu intenție de vindecare, planificată în funcție de localizarea tumorii, stadiul bolii și tipul histologic.",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#webpage"
+      },
+      "preparation": "Medicul evaluează rezultatul histopatologic, investigațiile imagistice și scrisorile medicale. La simularea CT se stabilește poziția de tratament.",
+      "howPerformed": "Echipa delimitează pe imaginile CT zona de tratat și organele de protejat. Fizicianul medical calculează distribuția dozei, iar medicul aprobă planul. Înainte de iradiere, echipa verifică imagistic poziția pacientului.",
+      "followup": "La final, pacientul primește un document cu zonele tratate, dozele administrate și recomandările pentru urmărire. Controalele se stabilesc în funcție de diagnostic, în colaborare cu medicul oncolog curant.",
+      "adverseOutcome": [
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Oboseală"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Înroșirea pielii"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Iritația mucoaselor"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Modificări ale tranzitului intestinal"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Gură uscată"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Radioterapie curativă",
+          "item": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#faq",
+      "name": "Întrebări frecvente despre radioterapia curativă",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pot face radioterapia la Piatra Neamț dacă oncologul meu e în alt oraș?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Radioterapia este etapa locală a tratamentului, iar restul schemei rămâne la medicul care te urmărește. Îi trimit planul și documentul de la finalul iradierii, astfel încât deciziile ulterioare să se ia pe informații complete. Nu trebuie să îți schimbi echipa oncologică pentru a te trata aproape de casă."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce presupune un consult de a doua opinie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aduci documentele pe care le ai deja - histopatologie, imagistică, scrisori medicale - iar eu le analizez fără să repet investigații încă valabile. Îți spun dacă indicația de radioterapie mi se pare potrivită, ce tehnică am folosi și ce alternative există. Decizia finală rămâne a ta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Este nevoie de internare pe durata tratamentului?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Radioterapia curativă se face ambulator: vii la ora programată, ședința ține câteva minute, apoi pleci acasă. Internarea intervine doar dacă starea generală sau un tratament asociat o cer, iar atunci decizia se ia împreună cu medicul oncolog curant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De ce nu începe tratamentul chiar în ziua simulării?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pentru că între simulare și prima ședință se construiește planul tău: conturarea volumului de tratat și a organelor de protejat, calculul distribuției de doză, verificările fizicianului medical și aprobarea medicului. Sunt etapele care fac diferența între o iradiere aproximativă și una precisă."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition",
+      "name": "Cancer de prostată",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san#condition",
+      "name": "Cancer de sân",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat#condition",
+      "name": "Cancere de cap și gât",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition",
+      "name": "Cancer pulmonar",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar"
+    }
+  ]
+}

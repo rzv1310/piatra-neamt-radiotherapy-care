@@ -38,3 +38,7 @@
 # Schema Tratamente
 - [x] Adaugă exact schema trimisă în head-ul paginii /servicii.
 - [x] Verifică toate cele 22 de pagini, testele și compilarea.
+
+# Schema Radioterapie curativă
+- [x] Adaugă exact schema trimisă în head-ul paginii /servicii/radioterapie-curativa.
+- [x] Verifică toate cele 22 de pagini, testele și compilarea.

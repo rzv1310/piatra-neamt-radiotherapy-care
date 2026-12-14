@@ -5,6 +5,7 @@ import homeSchema from "@/site/_lib/home-schema.json";
 import doctorSchema from "@/site/_lib/doctor-schema.json";
 import contactSchema from "@/site/_lib/contact-schema.json";
 import servicesSchema from "@/site/_lib/services-schema.json";
+import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -95,10 +96,31 @@ describe("Structured data", () => {
     expect(graph.find((entry) => entry["@type"] === "ItemList")?.itemListElement).toHaveLength(7);
   });
 
-  it("is limited to the homepage, doctor, contact and services page routes", () => {
+  it("keeps the curative radiotherapy page schema the owner provided", () => {
+    const graph = curativeSchema["@graph"];
+    expect(graph).toHaveLength(12);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#webpage",
+      url: "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
+    });
+    expect(graph.find((entry) => entry["@type"] === "RadiationTherapy")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure",
+      name: "Radioterapie curativă",
+    });
+    expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
+  });
+
+  it("is limited to the homepage, doctor, contact, services and curative radiotherapy routes", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
-      .filter((f) => readFileSync(f, "utf8").includes("ld+json"));
-    expect(withSchema).toEqual(["src/routes/contact.tsx", "src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx", "src/routes/servicii.index.tsx"]);
+      .filter((f) => readFileSync(f, "utf8").includes("ld+json"))
+      .sort();
+    expect(withSchema).toEqual([
+      "src/routes/contact.tsx",
+      "src/routes/dr-tudor-ciobanu.tsx",
+      "src/routes/index.tsx",
+      "src/routes/servicii.$slug.tsx",
+      "src/routes/servicii.index.tsx",
+    ]);
   });
 });
