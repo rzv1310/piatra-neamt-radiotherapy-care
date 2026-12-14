@@ -14,6 +14,10 @@ import dibhSchema from "@/site/_lib/dibh-schema.json";
 import igrtSchema from "@/site/_lib/igrt-schema.json";
 import conditionsSchema from "@/site/_lib/conditions-schema.json";
 import cancerSanSchema from "@/site/_lib/cancer-san-schema.json";
+import privacySchema from "@/site/_lib/confidentialitate-schema.json";
+import rightsSchema from "@/site/_lib/drepturi-pacient-schema.json";
+import informationSchema from "@/site/_lib/informare-pacient-schema.json";
+import termsSchema from "@/site/_lib/termeni-schema.json";
 import cancerCapGatSchema from "@/site/_lib/cancer-cap-gat-schema.json";
 import cancerProstataSchema from "@/site/_lib/cancer-prostata-schema.json";
 import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
@@ -229,6 +233,22 @@ describe("Structured data", () => {
     })).toEqual(item?.faq);
   });
 
+  it.each([
+    { slug: "confidentialitate", schema: privacySchema },
+    { slug: "drepturi-pacient", schema: rightsSchema },
+    { slug: "informare-pacient", schema: informationSchema },
+    { slug: "termeni", schema: termsSchema },
+  ])("keeps the supplied $slug schema", ({ slug, schema }) => {
+    const graph = schema["@graph"];
+    expect(graph).toHaveLength(4);
+    expect(graph.find((entry) => entry["@type"] === "WebPage")).toMatchObject({
+      url: `https://radioterapiepiatraneamt.ro/${slug}`,
+    });
+    expect(graph.map((entry) => entry["@type"]).sort()).toEqual([
+      "BreadcrumbList", "MedicalClinic", "WebPage", "WebSite",
+    ]);
+  });
+
   it("is limited to routes with supplied schemas", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
@@ -237,11 +257,15 @@ describe("Structured data", () => {
     expect(withSchema).toEqual([
       "src/routes/afectiuni.$slug.tsx",
       "src/routes/afectiuni.index.tsx",
+      "src/routes/confidentialitate.tsx",
       "src/routes/contact.tsx",
       "src/routes/dr-tudor-ciobanu.tsx",
+      "src/routes/drepturi-pacient.tsx",
       "src/routes/index.tsx",
+      "src/routes/informare-pacient.tsx",
       "src/routes/servicii.$slug.tsx",
       "src/routes/servicii.index.tsx",
+      "src/routes/termeni.tsx",
     ]);
   });
 });
