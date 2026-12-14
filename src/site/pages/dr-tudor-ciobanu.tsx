@@ -166,7 +166,7 @@ export default function DoctorPage() {
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-5 py-14 sm:px-8 sm:py-16">
           <LinkSection
             eyebrow="Tratamente"
-            title="Tehnicile pe care le practică"
+            title="Tehnicile pe care le practic"
             moreHref="/servicii"
             moreLabel="Toate tratamentele"
             items={services.map((s) => ({
@@ -178,7 +178,7 @@ export default function DoctorPage() {
           />
           <LinkSection
             eyebrow="Afecțiuni"
-            title="Afecțiuni tratate"
+            title="Afecțiuni pe care le tratez"
             moreHref="/afectiuni"
             moreLabel="Toate afecțiunile"
             items={conditions.map((c) => ({
