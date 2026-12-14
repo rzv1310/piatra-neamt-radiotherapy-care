@@ -4,7 +4,7 @@
  */
 export const clinic = {
   name: "Radioterapie Piatra Neamț",
-  street: "Strada Ion Ionescu de la Brad 31H, cabinet nr. 1",
+  street: "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
   streetShort: "Strada Ion Ionescu de la Brad 31H",
   postalCode: "610209",
   locality: "Piatra Neamț",

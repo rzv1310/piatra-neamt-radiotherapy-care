@@ -21,3 +21,7 @@
 - [x] Adaugă linkul nofollow pentru IRO Iași și caseta de activitate clinică Bacău.
 - [x] Completează schema cu URL-ul formării și spitalul Bacău, păstrând Amethyst.
 - [x] Verifică linkurile și casetele pe telefon și desktop, schema și testele.
+
+# Adresa completă
+- [x] Actualizează ordinea adresei în site, schema și llms.txt, fără schimbarea linkurilor.
+- [x] Verifică paginile, schema, afișarea pe telefon și desktop și testele.

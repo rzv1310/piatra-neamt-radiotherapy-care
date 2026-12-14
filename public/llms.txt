@@ -2,7 +2,7 @@
 
 > Centru de radioterapie oncologică în Piatra Neamț, coordonat de Dr. Tudor Ciobanu, medic specialist radioterapie. Tehnici moderne de radioterapie externă: IMRT/VMAT, SRS, SRT/SBRT, DIBH, IGRT, radioterapie curativă și paliativă. Planificare individuală pentru fiecare pacient, explicată pas cu pas.
 
-This is the website of Dr. Tudor Ciobanu, a Romanian radiation oncologist practicing radiotherapy in Piatra Neamț ([Strada Ion Ionescu de la Brad 31H, cabinet nr. 1, 610209 Piatra Neamț](https://maps.app.goo.gl/AFpERQPdHds9yvhVA), județul Neamț). The site presents the radiotherapy techniques offered and patient-facing information about the treatment process. Content is in Romanian.
+This is the website of Dr. Tudor Ciobanu, a Romanian radiation oncologist practicing radiotherapy in Piatra Neamț ([cabinet nr. 1, Strada Ion Ionescu de la Brad 31H, 610209 Piatra Neamț](https://maps.app.goo.gl/AFpERQPdHds9yvhVA), județul Neamț). The site presents the radiotherapy techniques offered and patient-facing information about the treatment process. Content is in Romanian.
 
 Contact: [contact@radioterapiepiatraneamt.ro](mailto:contact@radioterapiepiatraneamt.ro) · [+40 745 987 084](tel:+40745987084) · Luni-Vineri 08:00-18:00.
 

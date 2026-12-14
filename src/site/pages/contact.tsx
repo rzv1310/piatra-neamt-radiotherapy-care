@@ -21,7 +21,7 @@ const info: Array<[string, string, string | null]> = [
   ["Telefon", clinic.contact.phone, `tel:${clinic.contact.phoneHref}`],
   ["Email", clinic.contact.email, `mailto:${clinic.contact.email}`],
   ["Program", `${clinic.hours.days} ${clinic.hours.time}`, null],
-  ["Adresă", `${clinic.street}\n${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
+  ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
 ];
 
 export default function ContactPage() {

@@ -50,7 +50,7 @@ export function MapEmbed({ src }: { src: string }) {
           </span>
         </button>
           <p className="max-w-[34ch] text-[13px] leading-5 text-muted">
-            <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">{clinic.street}, {clinic.locality}</a>. Încărcarea hărții poate seta
+            <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">{clinic.street}, {clinic.postalCode} {clinic.locality}</a>. Încărcarea hărții poate seta
             cookie-uri ale Google.
           </p>
         </div>

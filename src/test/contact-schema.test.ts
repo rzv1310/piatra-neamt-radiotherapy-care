@@ -9,7 +9,7 @@ describe("Practice contact structured data", () => {
       hasMap: "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Strada Ion Ionescu de la Brad 31H, cabinet nr. 1",
+        streetAddress: "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
         postalCode: "610209",
         addressLocality: "Piatra Neamț",
       },
