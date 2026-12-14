@@ -4,7 +4,7 @@ export const igrt: ServiceCopy = {
   seo: {
     title: "IGRT în Piatra Neamț · radioterapie ghidată imagistic",
     description:
-      "IGRT în Piatra Neamț: verificare imagistică CBCT înaintea fiecărei ședințe, corecții milimetrice ale poziției și marje de siguranță mai mici.",
+      "IGRT în Piatra Neamț - verificarea imagistică a poziției înainte de iradiere și corectarea abaterilor în funcție de planul de tratament.",
     keywords: [
       "IGRT Piatra Neamț",
       "radioterapie ghidată imagistic",
