@@ -35,7 +35,7 @@
           "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition"
         },
         {
-          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#webpage"
         }
       ]
     },
@@ -279,10 +279,11 @@
       "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata"
     },
     {
-      "@type": "MedicalCondition",
-      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
-      "name": "Metastaze osoase și boală oligometastatică",
-      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase",
+      "name": "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț",
+      "inLanguage": "ro-RO"
     }
   ]
 }

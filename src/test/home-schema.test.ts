@@ -144,9 +144,9 @@ describe("Structured data", () => {
 
   it.each([
     { slug: "imrt-vmat", schema: imrtVmatSchema, entities: 12, faqs: 4, conditions: 4 },
-    { slug: "srs", schema: srsSchema, entities: 10, faqs: 4, conditions: 2 },
-    { slug: "srt-sbrt", schema: srtSbrtSchema, entities: 11, faqs: 4, conditions: 3 },
-  ])("keeps the $slug schema aligned with the treatment models", ({ slug, schema, entities, faqs, conditions }) => {
+    { slug: "srs", schema: srsSchema, entities: 10, faqs: 4, conditions: 0 },
+    { slug: "srt-sbrt", schema: srtSbrtSchema, entities: 11, faqs: 4, conditions: 2 },
+  ])("keeps the fixed $slug treatment schema", ({ slug, schema, entities, faqs, conditions }) => {
     const graph = schema["@graph"];
     const url = `https://radioterapiepiatraneamt.ro/servicii/${slug}`;
     expect(graph).toHaveLength(entities);
@@ -160,6 +160,22 @@ describe("Structured data", () => {
     });
     expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(faqs);
     expect(graph.filter((entry) => entry["@type"] === "MedicalCondition")).toHaveLength(conditions);
+  });
+
+  it.each([
+    { slug: "radioterapie-paliativa", schema: palliativeSchema },
+    { slug: "srs", schema: srsSchema },
+    { slug: "srt-sbrt", schema: srtSbrtSchema },
+  ])("keeps the audited page references in $slug", ({ schema }) => {
+    const graph = schema["@graph"];
+    for (const slug of ["tumori-cerebrale", "metastaze-oligometastatice-osoase"]) {
+      const url = `https://radioterapiepiatraneamt.ro/afectiuni/${slug}`;
+      const references = graph.filter((entry) => entry["@id"].startsWith(url));
+      if (slug === "tumori-cerebrale" && schema === srtSbrtSchema) continue;
+      expect(references).toHaveLength(1);
+      expect(references[0]).toMatchObject({ "@type": "MedicalWebPage", "@id": `${url}#webpage`, url });
+      expect(graph[0].mentions).toContainEqual({ "@id": `${url}#webpage` });
+    }
   });
 
   it("keeps the owner-provided IGRT schema", () => {

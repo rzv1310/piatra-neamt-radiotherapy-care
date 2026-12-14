@@ -29,10 +29,10 @@
       },
       "mentions": [
         {
-          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition"
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#webpage"
         },
         {
-          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#webpage"
         }
       ]
     },
@@ -240,16 +240,18 @@
       ]
     },
     {
-      "@type": "MedicalCondition",
-      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition",
-      "name": "Tumori cerebrale și metastaze cerebrale",
-      "url": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale"
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale",
+      "name": "Radioterapie pentru tumori cerebrale în Piatra Neamț",
+      "inLanguage": "ro-RO"
     },
     {
-      "@type": "MedicalCondition",
-      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
-      "name": "Metastaze osoase și boală oligometastatică",
-      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase",
+      "name": "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț",
+      "inLanguage": "ro-RO"
     }
   ]
 }
