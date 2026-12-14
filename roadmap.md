@@ -25,3 +25,8 @@
 # Adresa completă
 - [x] Actualizează ordinea adresei în site, schema și llms.txt, fără schimbarea linkurilor.
 - [x] Verifică paginile, schema, afișarea pe telefon și desktop și testele.
+
+# Identitatea clinicii și Amethyst
+- [x] Actualizează numele și URL-ul clinicii în schema, păstrând profilul medicului și caseta Amethyst.
+- [x] Elimină linkul Amethyst din footer, llms.txt și comentariile sursei.
+- [x] Verifică schema, casetele și footerul pe telefon și desktop, testele și compilarea.

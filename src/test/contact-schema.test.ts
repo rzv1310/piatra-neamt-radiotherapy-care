@@ -4,6 +4,15 @@ import { jsonLdSite } from "@/site/_lib/site";
 describe("Practice contact structured data", () => {
   const graph = jsonLdSite()["@graph"];
 
+  it("uses the requested practice name and URL for the clinic", () => {
+    const entity = graph.find((entry) => entry["@type"] === "MedicalClinic");
+    expect(entity).toMatchObject({
+      name: "Radioterapie Piatra Neamt",
+      url: "https://radioterapiepiatraneamt.ro/",
+    });
+    expect(JSON.stringify(entity).toLowerCase()).not.toContain("amethyst");
+  });
+
   it.each(["MedicalClinic", "Physician"])("uses the requested address map for %s", (type) => {
     expect(graph.find((entity) => entity["@type"] === type)).toMatchObject({
       hasMap: "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",

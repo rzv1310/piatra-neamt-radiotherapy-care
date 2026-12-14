@@ -1,6 +1,5 @@
 /*
- * Verified from Dr. Tudor Ciobanu's public Amethyst profile
- * (https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/).
+ * Verified from Dr. Tudor Ciobanu's public profile.
  * TODO(client): add UMF graduation details, SRRO/ESTRO membership numbers,
  * and additional public profiles (Google Business Profile, LinkedIn) as available.
  */

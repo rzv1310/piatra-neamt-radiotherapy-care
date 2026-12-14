@@ -58,9 +58,6 @@ export function Footer() {
                   <Linkedin size={20} strokeWidth={1.75} aria-hidden />
                 </a>
               </span>
-              <a href="https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/" target="_blank" rel="nofollow noopener" className={`${fLink} ${underline}`}>
-                Profil Amethyst
-              </a>
             </address>
           </div>
 

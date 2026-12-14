@@ -27,8 +27,8 @@ export const clinic = {
   },
   /** Host clinic where Dr. Tudor Ciobanu practices (used for Physician.worksFor / hospitalAffiliation). */
   hostClinic: {
-    name: "Centrul Medical Amethyst Piatra Neamț",
-    url: "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/",
+    name: "Radioterapie Piatra Neamt",
+    url: "https://radioterapiepiatraneamt.ro/",
   },
   /**
    * Public profiles of this practice (schema.org `sameAs`).
