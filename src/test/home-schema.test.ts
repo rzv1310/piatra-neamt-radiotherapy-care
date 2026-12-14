@@ -23,6 +23,17 @@ describe("Structured data", () => {
     expect(graph.find((e) => e["@type"] === "FAQPage")?.mainEntity).toHaveLength(6);
   });
 
+  it.each([
+    ["medicalSpecialty", 2],
+    ["relevantSpecialty", 7],
+  ] as const)("uses a URL string for every %s", (key, count) => {
+    const entries = homeSchema["@graph"].filter((entry) => key in entry);
+    expect(entries).toHaveLength(count);
+    for (const entry of entries) {
+      expect(Reflect.get(entry, key)).toBe("https://schema.org/Oncologic");
+    }
+  });
+
   it("is the only schema in the site, added on the homepage route", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))

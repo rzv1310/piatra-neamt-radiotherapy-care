@@ -66,9 +66,7 @@
         "@id": "https://radioterapiepiatraneamt.ro/#webpage"
       },
       "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
-      "medicalSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      },
+      "medicalSpecialty": "https://schema.org/Oncologic",
       "image": {
         "@id": "https://radioterapiepiatraneamt.ro/#primaryimage"
       },
@@ -152,9 +150,7 @@
       "familyName": "Ciobanu",
       "honorificPrefix": "Dr.",
       "jobTitle": "Medic specialist radioterapie",
-      "medicalSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      },
+      "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "mainEntityOfPage": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "image": {
@@ -225,63 +221,49 @@
       "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure",
       "name": "Radioterapie curativă",
       "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "RadiationTherapy",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
       "name": "Radioterapie paliativă",
       "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "RadiationTherapy",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure",
       "name": "IMRT / VMAT",
       "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "RadiationTherapy",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
       "name": "SRS · Radiochirurgia stereotaxică",
       "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "RadiationTherapy",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
       "name": "SRT / SBRT · Radioterapia stereotaxică",
       "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "MedicalProcedure",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure",
       "name": "DIBH · Tehnica retenției inspiratorii profunde",
       "url": "https://radioterapiepiatraneamt.ro/servicii/dibh",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "RadiationTherapy",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure",
       "name": "IGRT · Radioterapie ghidată imagistic",
       "url": "https://radioterapiepiatraneamt.ro/servicii/igrt",
-      "relevantSpecialty": {
-        "@id": "https://schema.org/Oncologic"
-      }
+      "relevantSpecialty": "https://schema.org/Oncologic"
     },
     {
       "@type": "FAQPage",
