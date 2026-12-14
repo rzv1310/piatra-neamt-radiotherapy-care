@@ -2,9 +2,11 @@
 
 În secțiunea „Operatorul de date”, prima frază devine exact:
 
-Radioterapie Piatra Neamț, cu punctul de lucru la adresa „cabinet nr. 1, Strada Ion Ionescu de la Brad 31H, 610209 Piatra Neamț, județul Neamț”.
+Radioterapie Piatra Neamț, la adresa: cabinet nr. 1, Strada Ion Ionescu de la Brad 31H, 610209 Piatra Neamț, județul Neamț.
 
-Alegerea mea, pentru că întrebarea a rămas fără răspuns: textul dintre ghilimele rămâne link către Google Maps, ca adresa din restul site-ului. Restul paragrafului nu se schimbă.
+- Dispare „cu punctul de lucru în”; apare „la adresa:”, fără ghilimele.
+- Adresa rămâne link către Google Maps, ca în restul site-ului.
+- Fraza următoare („Pentru orice solicitare privind protecția datelor...”) nu se schimbă.
 
 Verific apoi în browser textul și linkul.
 
