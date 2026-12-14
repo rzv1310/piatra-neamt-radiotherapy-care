@@ -18,8 +18,8 @@ export default function Page() {
       <p>
         Acești termeni reglementează utilizarea site-ului
         radioterapiepiatraneamt.ro și modul de interacțiune dintre vizitatori,
-        pacienți sau aparținători și {clinic.name} ({clinic.street},{" "}
-        {clinic.postalCode} {clinic.locality}).
+        pacienți sau aparținători și {clinic.name} (<a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street},{" "}
+        {clinic.postalCode} {clinic.locality}</a>).
       </p>
 
       <h2>Caracter informativ</h2>

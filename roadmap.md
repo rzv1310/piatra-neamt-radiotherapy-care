@@ -8,3 +8,7 @@
 # Harta Google Maps
 - [x] Înlocuiește harta în homepage și pagina medicului, păstrând afișarea adaptată ecranului și consimțământul.
 - [x] Verifică încărcarea noii hărți pe ambele pagini, pe telefon și desktop.
+
+# Linkuri pentru datele de contact
+- [x] Adaugă linkuri pe adresă, telefon și email în toate textele, păstrând linkurile existente.
+- [x] Verifică cele 22 de pagini, afișarea pe telefon și desktop și consimțământul hărții.

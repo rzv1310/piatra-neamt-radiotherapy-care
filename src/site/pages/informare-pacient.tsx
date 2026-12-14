@@ -19,7 +19,7 @@ export default function Page() {
         Această notă informează pacienții și aparținătorii cu privire la modul
         în care sunt prelucrate datele cu caracter personal și datele medicale
         în cadrul consultațiilor și tratamentelor de radioterapie efectuate în{" "}
-        {clinic.locality} ({clinic.street}), în conformitate cu Regulamentul
+        {clinic.locality} (<a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street}</a>), în conformitate cu Regulamentul
         (UE) 2016/679 (GDPR) și Legea nr. 95/2006.
       </p>
 

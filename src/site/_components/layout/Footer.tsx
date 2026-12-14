@@ -35,7 +35,7 @@ export function Footer() {
               fiecare pacient.
             </p>
             <address className="mt-6 flex flex-col gap-2 not-italic text-[14px] text-muted">
-              <a href="https://maps.app.goo.gl/AFpERQPdHds9yvhVA" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">
+              <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">
                 {clinic.street}, {clinic.postalCode} {clinic.locality}
               </a>
               <a href={`tel:${clinic.contact.phoneHref}`} className={`${fLink} ${underline}`}>

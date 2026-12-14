@@ -5,11 +5,11 @@ import { Eyebrow, SectionHeading } from "../ui/Section";
 import { MapEmbed } from "./MapEmbed";
 
 export function Locatie() {
-  const info: Array<[string, string]> = [
-    ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`],
-    ["Program", `${clinic.hours.days} ${clinic.hours.time}`],
-    ["Telefon", clinic.contact.phone],
-    ["Email", clinic.contact.email],
+  const info: Array<[string, string, string | null]> = [
+    ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
+    ["Program", `${clinic.hours.days} ${clinic.hours.time}`, null],
+    ["Telefon", clinic.contact.phone, `tel:${clinic.contact.phoneHref}`],
+    ["Email", clinic.contact.email, `mailto:${clinic.contact.email}`],
   ];
 
   return (
@@ -20,13 +20,17 @@ export function Locatie() {
           Unde mă găsești în Piatra Neamț.
         </SectionHeading>
         <dl className="mt-8 border-t border-line">
-          {info.map(([k, v]) => (
+          {info.map(([k, v, href]) => (
             <div key={k} className="border-b border-line py-4">
               <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
                 {k}
               </dt>
-              <dd className="mt-1 font-serif text-[19px] leading-tight text-ink">
-                {v}
+              <dd className="mt-1 break-words font-serif text-[19px] leading-tight text-ink">
+                {href ? (
+                  <a href={href} target={k === "Adresă" ? "_blank" : undefined} rel={k === "Adresă" ? "noopener noreferrer" : undefined} className="transition-colors hover:text-teal-deep">
+                    {v}
+                  </a>
+                ) : v}
               </dd>
             </div>
           ))}

@@ -26,11 +26,12 @@ export function MapEmbed({ src }: { src: string }) {
           allowFullScreen
         />
       ) : (
+        <div className="absolute inset-0 flex h-full w-full flex-col items-center justify-center gap-3 px-6 text-center transition-colors hover:bg-cream/60">
         <button
           type="button"
           onClick={() => setAdHocLoad(true)}
           aria-label="Încarcă harta Google"
-          className="absolute inset-0 flex h-full w-full flex-col items-center justify-center gap-3 px-6 text-center transition-colors hover:bg-cream/60"
+          className="flex flex-col items-center gap-3 rounded-[9px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-deep"
         >
           <span className="grid h-12 w-12 place-items-center rounded-full bg-paper text-teal-deep shadow-soft">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden>
@@ -47,11 +48,12 @@ export function MapEmbed({ src }: { src: string }) {
           <span className="font-serif text-[20px] leading-tight text-ink">
             Încarcă harta Google
           </span>
-          <span className="max-w-[34ch] text-[13px] leading-5 text-muted">
-            {clinic.street}, {clinic.locality}. Încărcarea hărții poate seta
-            cookie-uri ale Google.
-          </span>
         </button>
+          <p className="max-w-[34ch] text-[13px] leading-5 text-muted">
+            <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">{clinic.street}, {clinic.locality}</a>. Încărcarea hărții poate seta
+            cookie-uri ale Google.
+          </p>
+        </div>
       )}
     </div>
   );

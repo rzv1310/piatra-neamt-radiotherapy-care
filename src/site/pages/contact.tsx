@@ -21,7 +21,7 @@ const info: Array<[string, string, string | null]> = [
   ["Telefon", clinic.contact.phone, `tel:${clinic.contact.phoneHref}`],
   ["Email", clinic.contact.email, `mailto:${clinic.contact.email}`],
   ["Program", `${clinic.hours.days} ${clinic.hours.time}`, null],
-  ["Adresă", `${clinic.street}\n${clinic.postalCode} ${clinic.locality}`, null],
+  ["Adresă", `${clinic.street}\n${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
 ];
 
 export default function ContactPage() {
@@ -61,6 +61,8 @@ export default function ContactPage() {
                 {href ? (
                   <a
                     href={href}
+                    target={k === "Adresă" ? "_blank" : undefined}
+                    rel={k === "Adresă" ? "noopener noreferrer" : undefined}
                     className="mt-2 block whitespace-pre-line break-words font-serif text-[20px] leading-snug text-ink transition-colors hover:text-teal sm:text-[22px]"
                   >
                     {v}
