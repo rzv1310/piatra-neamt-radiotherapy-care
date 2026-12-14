@@ -12,6 +12,19 @@ const walk = (dir: string): string[] =>
   });
 
 describe("Structured data", () => {
+  it.each([
+    ["homepage", homeSchema],
+    ["doctor", doctorSchema],
+  ])("keeps the requested clinic coordinates on %s", (_page, schema) => {
+    expect(schema["@graph"].find((entry) => entry["@type"] === "MedicalClinic")).toMatchObject({
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 46.9328626,
+        longitude: 26.4003319,
+      },
+    });
+  });
+
   it("keeps the homepage schema the owner provided", () => {
     const graph = homeSchema["@graph"];
     expect(graph).toHaveLength(14);

@@ -89,8 +89,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 46.9328203,
-        "longitude": 26.3999628
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
       },
       "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
       "areaServed": [
