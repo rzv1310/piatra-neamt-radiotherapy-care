@@ -38,7 +38,7 @@ export function Footer() {
               <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">
                 {clinic.street}, {clinic.postalCode} {clinic.locality}
               </a>
-              <a href={`tel:${clinic.contact.phoneHref}`} className={`${fLink} ${underline}`}>
+              <a href={`tel:${clinic.contact.phoneHref}`} className={`${fLink} ${underline} font-bold`}>
                 {clinic.contact.phone}
               </a>
               <a href={`mailto:${clinic.contact.email}`} className={`${fLink} ${underline}`}>
