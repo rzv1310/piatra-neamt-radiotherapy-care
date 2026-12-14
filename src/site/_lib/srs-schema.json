@@ -46,7 +46,7 @@
       "mainEntityOfPage": {
         "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#webpage"
       },
-      "preparation": "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-mi dinainte - putem lucra cu o mască decupată în dreptul ochilor. Urmează CT-ul de simulare, în felii foarte subțiri, la care adăugăm un RMN recent. Fuziunea celor două seturi de imagini se verifică manual, reper cu reper, pentru că orice nepotrivire între ele s-ar traduce într-o eroare de țintire. Pe imaginile combinate, Dr. Tudor Ciobanu desenează leziunea și structurile care trebuie protejate, iar fizicianul medical calculează planul și îl controlează prin măsurători înainte de prima iradiere.",
+      "preparation": "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-mi dinainte - putem lucra cu o mască decupată în dreptul ochilor. Urmează CT-ul de simulare, cu secțiuni foarte subțiri, la care adăugăm un RMN recent. Fuziunea celor două seturi de imagini se verifică manual, reper cu reper, pentru că orice nepotrivire între ele s-ar traduce într-o eroare de țintire. Pe imaginile combinate, Dr. Tudor Ciobanu desenează leziunea și structurile care trebuie protejate, iar fizicianul medical calculează planul și îl controlează prin măsurători înainte de prima iradiere.",
       "howPerformed": "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu există restricții alimentare și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-mi dacă ai un stimulator cardiac sau alte dispozitive implantate. Te așezi pe masă în poziția de la simulare, iar masca se fixează în punctele ei. Se face verificarea imagistică direct pe masă și se compară cu imaginile de planificare. Abaterile de ordinul milimetrilor se corectează din poziționare, înainte de pornirea fasciculului. Acceleratorul liniar parcurge arcurile planificate; auzi un zumzet, dar nu simți nimic. Echipa te urmărește pe monitoare și îți vorbește prin interfon de câte ori ai nevoie.",
       "followup": "Efectul nu se vede pe loc. Leziunea își oprește creșterea, apoi se micșorează în luni de zile, iar o malformație vasculară se închide în ani. Programul de control se fixează încă de la început: primul RMN vine de regulă la câteva luni după ședință, apoi urmează examinări periodice. O capcană cunoscută este pseudoprogresia: modificările inflamatorii din jurul zonei tratate seamănă cu o recidivă, iar deosebirea se face comparând examinări succesive. Rezultatele le discut cu tine și le transmit medicului oncolog curant, ca planul general să rămână unitar.",
       "adverseOutcome": [
@@ -75,7 +75,7 @@
       ],
       "@id": "https://radioterapiepiatraneamt.ro/#physician",
       "name": "Dr. Tudor Ciobanu",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "practicesAt": {
@@ -218,7 +218,7 @@
           "name": "Am claustrofobie. Voi suporta masca de imobilizare?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Spune-mi de la consult. Masca are ochiuri largi prin care vezi și respiri, iar zona ochilor poate fi decupată. Probăm masca înainte de simulare, ca să știi senzația, iar la nevoie discut cu medicul curant despre un anxiolitic ușor."
+            "text": "Spune-mi de la consult. Masca are ochiuri largi prin care vezi și respiri, iar zona ochilor poate fi decupată. Probăm masca înainte de simulare, ca să știi cum te vei simți cu ea, iar la nevoie discut cu medicul curant despre un anxiolitic ușor."
           }
         },
         {

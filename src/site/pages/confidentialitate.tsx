@@ -25,7 +25,7 @@ export default function Page() {
 
       <h2>Operatorul de date</h2>
       <p>
-        {clinic.name}, cu punct de lucru în <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street}, {clinic.postalCode}{" "}
+        {clinic.name}, cu punctul de lucru în <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street}, {clinic.postalCode}{" "}
         {clinic.locality}</a>, județul {clinic.county}. Pentru orice solicitare
         privind protecția datelor ne puteți contacta la{" "}
         <a href={`mailto:${clinic.contact.email}`}>{clinic.contact.email}</a>{" "}
@@ -36,7 +36,7 @@ export default function Page() {
       <h2>Ce date colectăm</h2>
       <ul>
         <li>
-          Date de identificare și contact transmise prin formular sau telefonic:
+          Date de identificare și de contact transmise prin formular sau telefonic:
           nume, prenume, număr de telefon, adresă de e-mail și mesajul dvs.
         </li>
         <li>
@@ -50,7 +50,7 @@ export default function Page() {
         </li>
       </ul>
 
-      <h2>Scopurile și temeiul legal al prelucrării</h2>
+      <h2>Scopurile și temeiurile juridice ale prelucrării</h2>
       <ul>
         <li>
           Răspunsul la solicitările de programare și comunicarea cu pacienții
@@ -70,16 +70,13 @@ export default function Page() {
       <h2>Cookie-uri și servicii terțe</h2>
       <p>
         Site-ul utilizează doar cookie-uri tehnice esențiale și nu folosește
-        cookie-uri de profilare sau publicitate. Harta Google Maps se încarcă
-        exclusiv după acțiunea dvs. explicită, pentru a limita transferul de
+        cookie-uri de profilare sau publicitate. Harta Google Maps se încarcă numai după ce apăsați butonul de încărcare, pentru a limita transferul de
         date către terți.
       </p>
 
       <h2>Durata stocării</h2>
       <p>
-        Solicitările transmise prin formularul de contact sunt păstrate doar pe
-        durata necesară gestionării programării și a obligațiilor legale
-        aplicabile. Documentele medicale se păstrează conform termenelor
+        Solicitările transmise prin formularul de contact sunt păstrate doar atât timp cât este necesar pentru a gestiona programarea și a respecta obligațiile legale aplicabile. Documentele medicale se păstrează conform termenelor
         prevăzute de legislația sanitară din România.
       </p>
 

@@ -7,7 +7,7 @@ export const cancerSan: Condition = {
   short:
     "Tratament după operația de sân, în ședințe scurte, fără internare și fără drumuri în alt oraș.",
   seo: {
-    title: "Radioterapie cancer de sân în Piatra Neamț · Dr. Ciobanu",
+    title: "Radioterapie pentru cancerul de sân în Piatra Neamț",
     description:
       "Radioterapie pentru cancerul de sân în Piatra Neamț: după operație conservatoare sau mastectomie, scheme de trei săptămâni, protecția inimii.",
     keywords: [
@@ -32,23 +32,23 @@ export const cancerSan: Condition = {
     {
       heading: "Ce se iradiază după operația conservatoare și după mastectomie",
       body: [
-        "Când sânul a fost păstrat, volumul tratat este sânul rămas în întregime; în cazuri atent selecționate, cu risc foarte scăzut, se poate iradia doar regiunea din jurul cavității operatorii. După mastectomie, ținta este peretele toracic împreună cu pielea și cicatricea, iar indicația apare mai ales la tumorile mari, la marginile de rezecție apropiate sau atunci când ganglionii axilari au fost invadați. Reconstrucția nu împiedică tratamentul: planul se croiește în jurul implantului sau al lamboului. Când analiza ganglionilor arată invazie, volumul poate cuprinde și stațiile regionale - axila, regiunea supraclaviculară și uneori lanțul mamar intern de lângă stern.",
+        "Când sânul a fost păstrat, volumul tratat este sânul rămas în întregime; în cazuri atent selecționate, cu risc foarte scăzut, se poate iradia doar regiunea din jurul cavității operatorii. După mastectomie, ținta este peretele toracic împreună cu pielea și cicatricea, iar indicația apare mai ales la tumorile mari, la marginile de rezecție apropiate sau atunci când ganglionii axilari au fost invadați. Reconstrucția nu împiedică tratamentul: adaptăm planul în funcție de poziția implantului sau a lamboului. Când analiza ganglionilor arată invazie, volumul poate cuprinde și stațiile regionale - axila, regiunea supraclaviculară și uneori lanțul mamar intern de lângă stern.",
       ],
     },
     {
       heading: "Suplimentul de doză pe patul tumoral și ganglionii regionali",
       body: [
-        "Locul din care a fost scoasă tumora primește frecvent o doză suplimentară, numită supliment sau „boost”. Îl reperăm după clipurile metalice lăsate de chirurg și pe imaginile CT-ului de simulare, apoi îl administrăm fie în câteva ședințe la final, fie simultan cu iradierea sânului. Este recomandat mai ales pacientelor tinere și în formele cu factori de risc histologici. Iradierea stațiilor ganglionare cere un plan mai atent: pe acolo trec plexul brahial, vârful plămânului și vasele mari. Folosim tehnici cu intensitate modulată pentru a acoperi uniform ganglionii, păstrând dozele la organele vecine sub limitele din ghiduri.",
+        "Zona din care a fost îndepărtată tumora poate primi o doză suplimentară de radiații, numită „boost”. Identificăm zona pe imaginile CT de simulare cu ajutorul clipsurilor metalice plasate de chirurg. Administrăm doza suplimentară în câteva ședințe la final sau simultan cu iradierea sânului. O recomandăm mai ales pacientelor tinere și celor cu factori de risc histologici. Iradierea stațiilor ganglionare cere un plan mai atent: pe acolo trec plexul brahial, vârful plămânului și vasele mari. Folosim tehnici cu intensitate modulată pentru a acoperi uniform ganglionii, păstrând dozele la organele vecine sub limitele din ghiduri.",
       ],
     },
     {
       heading: "Scheme scurte: de ce trei săptămâni sunt de obicei suficiente",
       body: [
-        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15-16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: zece drumuri mai puțin înseamnă zece dimineți în care nu pleci devreme din Roman, Târgu Neamț sau Bicaz.",
+        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15-16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: dacă faci cu zece drumuri mai puțin, ai zece dimineți în care nu trebuie să pleci devreme din Roman, Târgu Neamț sau Bicaz.",
       ],
     },
     {
-      heading: "Protecția inimii la sânul stâng",
+      heading: "Cum protejăm inima când iradiem sânul stâng",
       body: [
         "La sânul stâng, inima stă la câțiva milimetri în spatele peretelui toracic. Soluția ține de respirație: la un inspir adânc, plămânii se umflă ca o pernă de aer între stern și inimă, iar aceasta se retrage din zona iradiată. Tehnica se numește DIBH și presupune să ții aerul aproximativ douăzeci de secunde. Exersăm împreună înainte de simulare, iar la fiecare ședință un sistem de urmărire a suprafeței corpului confirmă că toracele este în poziția din plan; abia atunci pornește fasciculul. Nu doare, nu adaugă radiație și, după primele zile, devine un reflex.",
       ],
@@ -56,18 +56,18 @@ export const cancerSan: Condition = {
     {
       heading: "Îngrijirea pielii și efectele secundare",
       body: [
-        "Reacția cea mai frecventă este a pielii: din a doua sau a treia săptămână, zona tratată se poate înroși, usca sau deveni sensibilă, ca după o expunere prea lungă la soare, și se ameliorează în două-patru săptămâni de la ultima ședință. Oboseala este moderată și se adună treptat, iar o senzație de tensiune în sân poate persista câteva luni. Pe termen lung rămân uneori mici diferențe de culoare sau de fermitate a țesutului.",
+        "Cele mai frecvente reacții apar la nivelul pielii. Din a doua sau a treia săptămână, pielea din zona tratată se poate înroși, se poate usca sau poate deveni sensibilă. Aceste reacții se ameliorează de obicei în două până la patru săptămâni de la ultima ședință. Oboseala este moderată și se adună treptat, iar o senzație de tensiune în sân poate persista câteva luni. Pe termen lung rămân uneori mici diferențe de culoare sau de fermitate a țesutului.",
       ],
       list: [
         "Spală zona cu apă călduță și săpun neutru, fără frecare.",
         "Aplică crema emolientă recomandată după ședință, nu înainte.",
-        "Poartă bumbac lejer și ferește regiunea de soare direct.",
+        "Poartă haine lejere din bumbac și protejează zona de razele directe ale soarelui.",
       ],
     },
     {
       heading: "Viața de zi cu zi pe durata tratamentului",
       body: [
-        "Ședințele se programează la aceeași oră, de luni până vineri, iar o vizită obișnuită înseamnă un sfert de oră în clinică. Cele mai multe paciente conduc singure și își continuă activitatea; util este un ritm rezonabil, hidratarea și somnul suficient. Weekendul rămâne pauză, ceea ce ajută pielea să se refacă. O dată pe săptămână te vede medicul, ca să urmăresc reacțiile și să ajustez îngrijirea, iar scrisoarea medicală ajunge la medicul oncolog curant, astfel încât controalele următoare să continue firesc.",
+        "Ședințele se programează la aceeași oră, de luni până vineri, iar o vizită obișnuită înseamnă un sfert de oră în clinică. Cele mai multe paciente conduc singure și își continuă activitatea; te ajută să îți dozezi efortul, să te hidratezi și să dormi suficient. Weekendul rămâne pauză, ceea ce ajută pielea să se refacă. Te consult o dată pe săptămână ca să urmăresc reacțiile și să adaptez îngrijirea, iar scrisoarea medicală ajunge la medicul oncolog curant, astfel încât controalele următoare să continue firesc.",
       ],
     },
   ],
@@ -79,11 +79,11 @@ export const cancerSan: Condition = {
     },
     {
       q: "Pot lua hormonoterapie în timpul radioterapiei?",
-      a: "De regulă da, tratamentul hormonal poate continua fără pauză. Chimioterapia, în schimb, se încheie înaintea iradierii. Verificăm împreună cu medicul oncolog curant ce iei și stabilesc calendarul potrivit, iar hormonoterapia continuă și după încheierea iradierii, la fel ca înainte.",
+      a: "De regulă da, tratamentul hormonal poate continua fără pauză. Chimioterapia, în schimb, se încheie înaintea iradierii. Împreună cu medicul tău oncolog, verific ce medicamente iei și stabilesc calendarul potrivit, iar hormonoterapia continuă și după încheierea iradierii, la fel ca înainte.",
     },
     {
       q: "Ce se întâmplă dacă lipsesc de la o ședință?",
-      a: "Nu se pierde nimic: ședința se recuperează, de obicei prin prelungirea schemei cu o zi. Anunță-mă din timp dacă ai o problemă de sănătate sau de transport, ca să reprogramez rapid și să pierzi cât mai puțin timp.",
+      a: "De obicei, recuperăm ședința prin prelungirea tratamentului cu o zi. Anunță-mă din timp dacă ai o problemă de sănătate sau de transport, ca să reprogramez rapid și să pierzi cât mai puțin timp.",
     },
     {
       q: "Cum va arăta sânul după radioterapie?",

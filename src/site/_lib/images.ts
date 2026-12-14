@@ -9,7 +9,7 @@
 export const photos = {
   doctorPortrait: "/images/dr-tudor-ciobanu-1.webp",
   doctorPortraitAlt:
-    "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț",
+    "Dr. Tudor Ciobanu, medic specialist în radioterapie în Piatra Neamț",
   // Wide environmental shot - doctor right-of-centre, clinic negative space on
   // the left. Used full-bleed on the hero.
   doctorHero: "/images/dr-tudor-ciobanu-4.webp",

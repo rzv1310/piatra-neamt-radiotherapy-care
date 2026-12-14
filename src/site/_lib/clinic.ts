@@ -19,7 +19,7 @@ export const clinic = {
     embed:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2724.4666816848635!2d26.397751611580716!3d46.93286623413922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x41d657b9f450dc29%3A0x36354ceed94f5645!2sRadioterapie%20Piatra%20Neamt!5e0!3m2!1sro!2sro!4v1797248373009!5m2!1sro!2sro",
   },
-  hours: { days: "Luni - Vineri", time: "08:00 - 18:00" },
+  hours: { days: "Luni - vineri", time: "08:00 - 18:00" },
   contact: {
     email: "contact@radioterapiepiatraneamt.ro",
     phone: "+40 745 987 084",
@@ -42,7 +42,7 @@ export const clinic = {
     energy: "fotoni & electroni",
     tps: "Sistem de planificare (TPS)",
     ctSim: "CT de simulare",
-    surface: "Surface guidance (SGRT)",
+    surface: "Ghidare pe baza suprafeței corpului (SGRT)",
     couch: "Masă robotizată de poziționare",
   },
 } as const;

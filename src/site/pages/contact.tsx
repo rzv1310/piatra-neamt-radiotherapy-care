@@ -9,7 +9,7 @@ import { clinic } from "../_lib/clinic";
 import { buildMetadata } from "../_lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: { absolute: "Contact & programare · Radioterapie Piatra Neamț" },
+  title: { absolute: "Contact și programare · Radioterapie Piatra Neamț" },
   description:
     "Programează o consultație de radioterapie în Piatra Neamț: telefon, e-mail și formular de contact. Dr. Tudor Ciobanu.",
   path: "/contact",
@@ -18,8 +18,8 @@ export const metadata: Metadata = buildMetadata({
 
 const info: Array<[string, string, string | null]> = [
   ["Telefon", clinic.contact.phone, `tel:${clinic.contact.phoneHref}`],
-  ["Email", clinic.contact.email, `mailto:${clinic.contact.email}`],
-  ["Program", `${clinic.hours.days} ${clinic.hours.time}`, null],
+  ["E-mail", clinic.contact.email, `mailto:${clinic.contact.email}`],
+  ["Program", `${clinic.hours.days}, ${clinic.hours.time}`, null],
   ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
 ];
 
@@ -29,20 +29,18 @@ export default function ContactPage() {
       <div className="relative mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <FadeIn>
           <Breadcrumbs
-            items={[{ href: "/", label: "Acasă" }, { label: "Contact & programare" }]}
+            items={[{ href: "/", label: "Acasă" }, { label: "Contact și programare" }]}
           />
         </FadeIn>
         <FadeIn>
           <div className="mt-8">
-            <Eyebrow>Programare & contact</Eyebrow>
+            <Eyebrow>Programare și contact</Eyebrow>
           </div>
           <h1 className="mt-5 max-w-3xl font-serif text-h2 text-ink">
             Programează un consult de radioterapie în Piatra Neamț.
           </h1>
           <p className="mt-6 max-w-2xl text-[16px] leading-7 text-muted">
-            Pentru primul consult îmi sunt utile diagnosticul, recomandarea
-            medicului oncolog și investigațiile recente. Dacă nu le ai pe toate,
-            trimite ce ai și îți spun ce mai este necesar.
+            Pentru programare, descrie pe scurt motivul solicitării. Dacă ai deja un diagnostic sau o recomandare de la oncolog, le poți menționa în mesaj. Îți spun apoi ce documente să aduci la consultație.
           </p>
         </FadeIn>
 

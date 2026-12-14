@@ -20,7 +20,7 @@ export function ContactCta() {
       />
       <FadeIn delay={200}>
         <p className="mt-6 max-w-xl text-[16px] leading-7 text-paper/72">
-          Sună-mă sau trimite documentele prin formular. Îți spun ce documente
+          Sună-mă sau trimite o solicitare prin formular. Îți spun ce documente
           mai sunt necesare pentru consult și care sunt pașii următori.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -36,7 +36,7 @@ export function ContactCta() {
           </MagneticButton>
         </div>
         <p className="mt-6 text-[13px] leading-5 text-paper/60">
-          Program telefonic: {clinic.hours.days}, {clinic.hours.time}.
+          Program telefonic: {clinic.hours.days.toLowerCase()}, {clinic.hours.time}.
         </p>
       </FadeIn>
     </div>

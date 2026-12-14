@@ -19,6 +19,6 @@ export const homeAnchors = [
 export const legalLinks = [
   { href: "/confidentialitate", label: "Politica de confidențialitate" },
   { href: "/termeni", label: "Termeni" },
-  { href: "/informare-pacient", label: "Notă de informare pacient" },
+  { href: "/informare-pacient", label: "Notă de informare pentru pacienți" },
   { href: "/drepturi-pacient", label: "Drepturile pacientului" },
 ] as const;

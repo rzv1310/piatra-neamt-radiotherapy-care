@@ -1,6 +1,5 @@
 import type { Metadata } from "../next";
 import { HubPage } from "../_components/templates/HubPage";
-import { conditions } from "../_lib/conditions";
 import { services } from "../_lib/services";
 import { buildMetadata, servicePath } from "../_lib/site";
 
@@ -28,12 +27,7 @@ export default function ServiciiHub() {
         intro={
           <>
             <p>
-              Radioterapia nu înseamnă un singur tratament, ci mai multe tehnici
-              alese în funcție de diagnostic, de localizare și de scopul urmărit.
-              Mai jos găsești tehnicile pe care le folosim în Piatra Neamț, de la
-              tratamentul cu intenție de vindecare până la cel care ameliorează
-              simptomele, fiecare explicată pe larg: pentru cine este potrivită,
-              cum decurge o ședință și la ce efecte te poți aștepta.
+              În funcție de diagnostic, de localizarea tumorii și de scopul tratamentului, alegem tehnica de radioterapie potrivită. Mai jos afli când se recomandă fiecare opțiune, cum decurge o ședință și ce efecte pot apărea.
             </p>
             <p className="mt-5">
               Alegerea tehnicii se face împreună cu medicul oncolog curant, ca
@@ -50,7 +44,7 @@ export default function ServiciiHub() {
         crossLink={{
           href: "/afectiuni",
           label: "Vezi afecțiunile tratate",
-          title: `Preferi să pornești de la diagnostic? Avem pagini dedicate pentru ${conditions.length} grupe de afecțiuni.`,
+          title: "Vrei să afli ce tratamente se folosesc pentru diagnosticul tău? Am pregătit câte o pagină pentru șase grupe de afecțiuni.",
         }}
         footnote={
           <p>

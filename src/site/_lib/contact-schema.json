@@ -5,7 +5,7 @@
       "@type": "ContactPage",
       "@id": "https://radioterapiepiatraneamt.ro/contact#webpage",
       "url": "https://radioterapiepiatraneamt.ro/contact",
-      "name": "Contact & programare · Radioterapie Piatra Neamț",
+      "name": "Contact și programare · Radioterapie Piatra Neamț",
       "inLanguage": "ro-RO",
       "isPartOf": {
         "@id": "https://radioterapiepiatraneamt.ro/#website"
@@ -110,7 +110,7 @@
       ],
       "@id": "https://radioterapiepiatraneamt.ro/#physician",
       "name": "Dr. Tudor Ciobanu",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "practicesAt": {
@@ -151,7 +151,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Contact & programare",
+          "name": "Contact și programare",
           "item": "https://radioterapiepiatraneamt.ro/contact"
         }
       ]

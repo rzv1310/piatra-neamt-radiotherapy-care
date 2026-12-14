@@ -52,7 +52,7 @@
       "mainEntityOfPage": {
         "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#webpage"
       },
-      "preparation": "Totul pornește de la CT-ul de simulare, făcut în poziția exactă în care vei fi tratat. Pe aceste imagini, Dr. Tudor Ciobanu delimitează tumora, zonele cu risc de extindere microscopică și fiecare organ care trebuie protejat, alături de investigațiile pe care le aduci. Urmează obiectivele numerice: cât primește ținta, cât are voie fiecare structură vecină. Sistemul de planificare caută soluția cea mai apropiată de ele, fizicianul medical o verifică, iar planul intră în tratament doar după controlul de calitate.",
+      "preparation": "Totul pornește de la CT-ul de simulare, făcut în poziția exactă în care vei fi tratat. Analizez imaginile CT împreună cu rezultatele investigațiilor pe care le aduci. Pe imaginile CT delimitez tumora, zonele cu risc de extindere microscopică și organele care trebuie protejate. Urmează obiectivele numerice: cât primește ținta, cât are voie fiecare structură vecină. Sistemul de planificare caută soluția cea mai apropiată de ele, fizicianul medical o verifică, iar echipa aplică planul numai după verificarea calității.",
       "howPerformed": "Vii la ora programată, te schimbi și intri în sala de tratament. Te așezăm pe masă în poziția stabilită la simulare, cu aceleași suporturi și aceleași repere. Urmează verificarea imagistică, o rotație scurtă a aparatului pe care nu o simți în niciun fel, după care poziția mesei se ajustează dacă este nevoie. Iradierea în sine ține, de regulă, două până la cinci minute. Rămâi singur în sală, însă echipa te urmărește pe monitor și te ascultă permanent; dacă ridici mâna, fasciculul se oprește imediat.",
       "followup": "Le urmăresc la controalele din timpul schemei, iar între ele mă poți suna. Aici proximitatea ajută mai mult decât pare: dormi în patul tău, ajungi repede la clinică dacă apare ceva neașteptat și rămâi în legătură cu medicul oncolog curant, căruia îi trimit scrisoarea medicală. Dacă ai deja un plan primit în altă parte și vrei o a doua opinie, îl analizăm împreună la consult.",
       "adverseOutcome": [
@@ -89,7 +89,7 @@
       ],
       "@id": "https://radioterapiepiatraneamt.ro/#physician",
       "name": "Dr. Tudor Ciobanu",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "practicesAt": {
@@ -232,7 +232,7 @@
           "name": "Am început tratamentul în alt centru. Îl pot continua aici?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un tratament aflat în desfășurare nu se mută la mijloc fără o analiză atentă a dozei deja administrate și a planului inițial. La consult vedem exact ce s-a făcut până atunci, discut cu medicul care te-a îndrumat și îți spun clar ce este posibil în situația ta."
+            "text": "Înainte de a continua aici un tratament început în alt centru, analizăm planul inițial și doza deja administrată. La consult vedem exact ce s-a făcut până atunci, discut cu medicul care te-a îndrumat și îți spun clar ce este posibil în situația ta."
           }
         },
         {
@@ -248,7 +248,7 @@
           "name": "IMRT sau VMAT înlocuiesc operația ori chimioterapia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nu. Sunt o formă de radioterapie externă, iar locul ei în tratament se stabilește împreună cu chirurgul și cu medicul oncolog: uneori înaintea operației, alteori după, singură sau alături de tratament sistemic. Decizia ține de diagnostic și de stadiu, nu de tehnica de iradiere."
+            "text": "Nu. IMRT și VMAT sunt două tehnici de radioterapie externă. Împreună cu chirurgul și cu medicul oncolog stabilim când se recomandă radioterapia și dacă o asociem cu un tratament sistemic. Decizia ține de diagnostic și de stadiu, nu de tehnica de iradiere."
           }
         }
       ]

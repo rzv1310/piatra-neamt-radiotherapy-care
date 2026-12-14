@@ -28,14 +28,10 @@ export default function AfectiuniHub() {
         intro={
           <>
             <p>
-              Cei mai mulți pacienți ajung la radioterapie cu un diagnostic în
-              mână, nu cu numele unei tehnici. Paginile de mai jos pornesc de
-              acolo: când se recomandă iradierea, ce zonă se tratează, câte
-              ședințe presupune de obicei și ce efecte secundare pot apărea.
+              Dacă știi diagnosticul, poți începe cu pagina despre afecțiunea ta. Acolo afli când se recomandă radioterapia, ce zonă se tratează, câte ședințe pot fi necesare și ce efecte secundare pot apărea.
             </p>
             <p className="mt-5">
-              Tratamentul se face în Piatra Neamț, aproape de casă, în legătură
-              directă cu medicul tău oncolog.
+              Faci tratamentul în Piatra Neamț, iar eu țin legătura cu medicul tău oncolog.
             </p>
           </>
         }
@@ -53,8 +49,7 @@ export default function AfectiuniHub() {
         footnote={
           <p>
             Lista nu acoperă toate situațiile în care radioterapia poate ajuta.
-            Dacă diagnosticul tău nu apare aici, sună-mă sau trimite documentele
-            prin formular: îți spun dacă iradierea are un rol în cazul tău și
+            Dacă diagnosticul tău nu apare aici, sună-mă sau scrie-mi prin formular: îți spun dacă iradierea are un rol în cazul tău și
             care ar fi pașii următori.
           </p>
         }

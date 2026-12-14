@@ -27,10 +27,10 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: { absolute: "Dr. Tudor Ciobanu · Radioterapie Piatra Neamț" },
   description:
-    "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț: formare, experiență, tehnici practicate și afecțiuni tratate. Programează un consult.",
+    "Dr. Tudor Ciobanu, medic specialist în radioterapie în Piatra Neamț: formare, experiență, tehnici practicate și afecțiuni tratate. Programează un consult.",
   keywords: [
     "Dr. Tudor Ciobanu",
-    "medic specialist radioterapie Piatra Neamț",
+    "medic specialist în radioterapie Piatra Neamț",
     "medic radioterapie Piatra Neamț",
     "radioterapeut Neamț",
     "consult radioterapie Piatra Neamț",
@@ -48,7 +48,7 @@ function credentialRows() {
   if (c.specialistSince)
     rows.push({
       label: "Specialitate",
-      value: `Medic specialist radioterapie (din ${c.specialistSince})`,
+      value: `Medic specialist în radioterapie (din ${c.specialistSince})`,
     });
   if (c.training)
     rows.push({ label: "Formare profesională", value: c.training, href: c.trainingUrl });
@@ -93,7 +93,7 @@ export default function DoctorPage() {
             </FadeIn>
             <TextReveal
               as="h1"
-              text={`${doctor.name}, medic specialist radioterapie în Piatra Neamț`}
+              text={`${doctor.name}, medic specialist în radioterapie în Piatra Neamț`}
               delay={80}
               className="mt-4 font-serif text-[clamp(1.9rem,1.3rem+2.4vw,3.1rem)] leading-[1.06] text-ink"
             />
@@ -169,7 +169,7 @@ export default function DoctorPage() {
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-5 py-14 sm:px-8 sm:py-16">
           <LinkSection
             eyebrow="Tratamente"
-            title="Tehnicile pe care le practic"
+            title="Tratamente și tehnici pe care le folosesc"
             moreHref="/servicii"
             moreLabel="Toate tratamentele"
             items={services.map((s) => ({

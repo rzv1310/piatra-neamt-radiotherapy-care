@@ -5,6 +5,11 @@ import { conditionPath, servicePath } from "../../_lib/site";
 import { LinkSection } from "../sections/LinkSection";
 import { ContentPage } from "./ContentPage";
 
+const faqSubjects: Record<string, string> = {
+  "radioterapie-curativa": "radioterapia curativă",
+  "radioterapie-paliativa": "radioterapia paliativă",
+};
+
 export function ServicePage({ slug }: { slug: string }) {
   const service = getService(slug);
   if (!service) notFound();
@@ -29,7 +34,7 @@ export function ServicePage({ slug }: { slug: string }) {
       pillsLabel="Indicații frecvente"
       pills={service.indications}
       faq={service.faq}
-      faqTitle={`Întrebări frecvente despre ${service.title}`}
+      faqTitle={`Întrebări frecvente despre ${faqSubjects[service.slug] ?? service.title}`}
       faqName={`faq-${service.slug}`}
       related={
         <div className="flex flex-col gap-14">

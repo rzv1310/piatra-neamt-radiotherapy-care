@@ -5,11 +5,11 @@ export const metastazeOligometastaticeOsoase: Condition = {
   code: "DX.06",
   name: "Metastaze osoase și boală oligometastatică",
   short:
-    "Durerea osoasă calmată în câteva ședințe și SBRT pentru un număr mic de leziuni, aproape de casă.",
+    "Radioterapie pentru ameliorarea durerii osoase și SBRT pentru un număr mic de leziuni.",
   seo: {
-    title: "Radioterapie metastaze osoase în Piatra Neamț",
+    title: "Radioterapie pentru metastaze osoase în Piatra Neamț",
     description:
-      "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț: calmarea durerii, compresia medulară, SBRT pe leziuni puține.",
+      "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț: calmarea durerii, compresia medulară, SBRT pentru un număr mic de leziuni.",
     keywords: [
       "radioterapie metastaze osoase Piatra Neamț",
       "boală oligometastatică SBRT județul Neamț",
@@ -26,26 +26,26 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Ce înseamnă boala oligometastatică",
       body: [
-        "Termenul descrie o boală răspândită, dar puțin răspândită: un număr mic de metastaze, de regulă până la trei-cinci, la un pacient la care tumora de origine este sub control. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În loc să tratez doar leziunea care doare, putem trata toate leziunile vizibile cu doze mari, cu intenția de a le distruge. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
+        "Vorbim despre boală oligometastatică atunci când cancerul s-a extins și a format un număr mic de metastaze. Este o situație intermediară între boala localizată și cea generalizată, iar tratamentul se gândește altfel. În anumite cazuri, putem trata cu doze mari toate leziunile vizibile, inclusiv pe cele care nu provoacă durere. Selecția o facem cu medicul oncolog curant, pe baza imagisticii recente.",
       ],
     },
     {
       heading: "Metastazele osoase și durerea care nu cedează la medicație",
       body: [
-        "Osul este una dintre gazdele frecvente ale metastazelor, mai ales în cancerul de sân, de prostată, pulmonar sau renal. Durerea apare pentru că leziunea întinde periostul, bogat în terminații nervoase, și pentru că în jur se instalează o inflamație pe care antalgicele o acoperă parțial. Iradierea acționează exact acolo: reduce numărul celulelor tumorale și oprește reacția locală, iar osul își reface mineralizarea. Iradiem și leziuni încă nedureroase, care au subțiat un os purtător de greutate: o fractură este mult mai greu de rezolvat decât de prevenit.",
+        "Metastazele apar frecvent în oase, mai ales în cancerul de sân, de prostată, pulmonar sau renal. Durerea apare pentru că leziunea întinde periostul, bogat în terminații nervoase, și pentru că în jur se instalează o inflamație pe care antalgicele o acoperă parțial. Iradierea acționează exact acolo: reduce numărul celulelor tumorale și oprește reacția locală, iar osul își reface mineralizarea. Iradiem și leziuni încă nedureroase, care au subțiat un os care susține greutatea corpului: o fractură este mult mai greu de rezolvat decât de prevenit.",
       ],
     },
     {
       heading: "Compresia medulară: situația care nu suportă amânare",
       body: [
-        "O metastază din corpul unei vertebre poate crește spre canalul spinal până ajunge să apese pe măduvă. Semnele apar de obicei în această ordine: durerea de spate care se accentuează noaptea și când stai întins, apoi o senzație de furnicături în jurul trunchiului, picioarele care se înmoaie la urcatul scărilor și, târziu, dificultatea de a urina. Oricare dintre ele înseamnă RMN de coloană în aceeași zi.",
-        "Tratamentul începe cu cortizon, ca să scadă edemul, și continuă cu iradiere; dacă vertebra este instabilă sau un fragment de os a intrat în canal, neurochirurgul intervine primul. Cât se recuperează depinde de cât de repede se începe: șansele de a merge după tratament țin de cât de bine mergi în ziua în care începe. Le programez cu prioritate, iar pentru pacienții din Roman, Târgu Neamț sau Bicaz distanța scurtă contează.",
+        "O metastază din corpul unei vertebre poate crește spre canalul spinal până ajunge să apese pe măduvă. Semnele apar de obicei în această ordine: durerea de spate care se accentuează noaptea și când stai întins, apoi o senzație de furnicături în jurul trunchiului, picioarele care se înmoaie la urcatul scărilor și, târziu, dificultatea de a urina. Solicită imediat ajutor medical dacă apar semne de compresie medulară. Dacă simți slăbiciune nouă în picioare, ai dificultăți la mers sau tulburări de urinare, sună la 112. Nu aștepta o programare la RMN.",
+        "Tratamentul începe cu cortizon, ca să scadă edemul, și continuă cu iradiere; dacă vertebra este instabilă sau un fragment de os a intrat în canal, neurochirurgul intervine primul. Recuperarea depinde de cât de repede începe tratamentul și de cât de bine te poți deplasa în acel moment. Aceste cazuri au prioritate, iar pentru pacienții din Roman, Târgu Neamț sau Bicaz distanța scurtă contează.",
       ],
     },
     {
       heading: "SBRT pentru un număr mic de metastaze",
       body: [
-        "Radioterapia stereotaxică livrează, în una până la cinci ședințe, o doză mult mai mare pe ședință decât cea paliativă obișnuită, cu o cădere abruptă imediat în afara țintei. O folosim în boala oligometastatică, la leziunile care răspund slab la iradierea clasică - renale, melanom, sarcom - sau când regiunea a mai primit o dată iradiere. Cere planificare laborioasă, imobilizare fermă și verificare imagistică. O evităm însă când vertebra și-a pierdut stabilitatea ori când măduva este deja comprimată.",
+        "Radioterapia stereotaxică livrează, în una până la cinci ședințe, o doză mult mai mare pe ședință decât cea paliativă obișnuită, cu o cădere abruptă imediat în afara țintei. O folosim în boala oligometastatică, pentru unele leziuni care răspund slab la iradierea clasică (de exemplu, metastaze de cancer renal, melanom sau sarcom) sau când zona a mai fost iradiată. Cere planificare laborioasă, imobilizare fermă și verificare imagistică. O evităm însă când vertebra și-a pierdut stabilitatea ori când măduva este deja comprimată.",
       ],
     },
     {
@@ -62,14 +62,14 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Ce se întâmplă după tratament: durerea, mobilitatea, controalele",
       body: [
-        "Ameliorarea nu vine peste noapte. Sunt pacienți la care durerea se atenuează după câteva zile, dar cel mai des schimbarea se simte după două-patru săptămâni, iar efectul complet se judecă abia la șase. Se întâmplă și invers: imediat după iradiere durerea poate crește o zi sau două, iar un antiinflamator rezolvă situația. Nu opri antalgicele când începe tratamentul și nu le tăia brusc când durerea cedează.",
+        "Ameliorarea nu vine peste noapte. Sunt pacienți la care durerea se atenuează după câteva zile, dar cel mai des schimbarea se simte după două-patru săptămâni, iar efectul complet se evaluează abia după șase săptămâni. Se întâmplă și invers: imediat după iradiere durerea poate crește o zi sau două, iar un antiinflamator rezolvă situația. Nu opri antalgicele când începe tratamentul și nu întrerupe brusc administrarea lor când durerea cedează.",
         "Pe măsură ce durerea scade, mișcarea redevine posibilă, iar osul se recalcifică în lunile următoare; de aceea kinetoterapia și încărcarea progresivă, stabilite cu ortopedul, contează mult. Reacțiile locale țin de regiunea tratată: la coloana dorsală o senzație de nod la înghițit, la bazin greață ușoară sau scaune moi. Anunță-mă dacă durerea se întoarce ori se mută în alt os: o leziune nouă poate fi tratată la rândul ei.",
       ],
     },
     {
       heading: "Radioterapia alături de tratamentul sistemic",
       body: [
-        "Iradierea nu înlocuiește chimioterapia, hormonoterapia sau imunoterapia; se așază între ele. Unele scheme se decalează cu câteva zile în jurul ședințelor, altele continuă nemodificat, iar calendarul îl fixăm împreună cu medicul oncolog curant. Spune-mi ce iei și când ai avut ultima administrare. Medicamentele care protejează osul se dau în paralel, după un control stomatologic. Dr. Tudor Ciobanu trimite scrisoarea medicală după fiecare etapă, ca urmărirea să continue la echipa care te are în evidență.",
+        "Coordonăm ședințele de radioterapie cu programul de chimioterapie, hormonoterapie sau imunoterapie. Unele scheme se decalează cu câteva zile în jurul ședințelor, altele continuă nemodificat, iar calendarul îl fixăm împreună cu medicul oncolog curant. Spune-mi ce iei și când ai avut ultima administrare. Medicamentele care protejează osul se dau în paralel, după un control stomatologic. Dr. Tudor Ciobanu trimite scrisoarea medicală după fiecare etapă, ca urmărirea să continue la echipa care te are în evidență.",
       ],
     },
   ],
@@ -77,7 +77,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
   faq: [
     {
       q: "Radioterapia paliativă înseamnă că nu mai e nimic de făcut?",
-      a: "Nu. Înseamnă că ținta tratamentului este simptomul, nu vindecarea: durerea, sângerarea, presiunea pe un nerv. Se administrează în puține ședințe, în paralel cu tratamentul sistemic, iar efectul asupra calității zilei se vede repede. Rămâi, în tot acest timp, în urmărirea medicului oncolog curant.",
+      a: "Nu. Înseamnă că ținta tratamentului este simptomul, nu vindecarea: durerea, sângerarea, presiunea pe un nerv. Se administrează în puține ședințe, în paralel cu tratamentul sistemic, iar poți observa o ameliorare a simptomelor în activitățile de zi cu zi. Rămâi, în tot acest timp, în urmărirea medicului oncolog curant.",
     },
     {
       q: "Cum aflu dacă boala mea este oligometastatică?",
@@ -85,11 +85,11 @@ export const metastazeOligometastaticeOsoase: Condition = {
     },
     {
       q: "Ce fac dacă durerea se accentuează în primele zile?",
-      a: "Este o reacție cunoscută și trecătoare, care apare la scurt timp după iradiere și ține o zi sau două. Sună-mă: prescriu un antiinflamator sau o doză scurtă de cortizon. Nu este un semn că tratamentul nu funcționează.",
+      a: "Este o reacție cunoscută și trecătoare, care apare la scurt timp după iradiere și ține o zi sau două. Sună-mă ca să evaluăm durerea și să stabilim dacă este nevoie de tratament. Nu este un semn că tratamentul nu funcționează.",
     },
     {
       q: "Nu pot sta întins mult timp din cauza durerii. Se poate face tratamentul?",
-      a: "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Ia-ți antalgicul cu o oră înainte de programare și spune-mi dacă durerea te împiedică să stai nemișcat.",
+      a: "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Spune-mi din timp dacă durerea te împiedică să stai nemișcat. Discutăm împreună când să iei calmantul prescris.",
     },
   ],
   lastReviewed: "2026-08-15",

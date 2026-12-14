@@ -7,7 +7,7 @@ export const cancerProstata: Condition = {
   short:
     "Tratament curativ fără operație și fără internare, făcut aproape de casă, în județul Neamț.",
   seo: {
-    title: "Radioterapie cancer de prostată în Piatra Neamț",
+    title: "Radioterapie pentru cancerul de prostată în Piatra Neamț",
     description:
       "Radioterapie pentru cancerul de prostată în Piatra Neamț: tratament curativ ambulatoriu, scheme scurte și SBRT, protecția rectului și a vezicii.",
     keywords: [
@@ -27,19 +27,19 @@ export const cancerProstata: Condition = {
       heading: "Radioterapia, o opțiune curativă în cancerul de prostată",
       body: [
         "Diagnosticul pleacă de la o valoare crescută a PSA, de la tușeul rectal și de la RMN-ul multiparametric, iar biopsia confirmă agresivitatea tumorii. Când boala este limitată la prostată sau la vecinătatea ei imediată, iradierea externă are intenție curativă: doza se dă fracționat, astfel încât celulele tumorale să nu apuce să se refacă între ședințe, iar țesuturile sănătoase să își repare zilnic micile leziuni.",
-        "Este o soluție și pentru bărbații la care anestezia sau operația ar fi riscante din cauza inimii, a plămânilor sau a vârstei. Când riscul este foarte mic, urmărirea atentă fără tratament imediat rămâne o alternativă rezonabilă, iar Dr. Tudor Ciobanu îți explică la consult ce câștigi și ce pierzi în fiecare variantă.",
+        "Este o soluție și pentru bărbații la care anestezia sau operația ar fi riscante din cauza unor afecțiuni cardiace sau pulmonare ori a vârstei. Când riscul este foarte mic, urmărirea atentă fără tratament imediat rămâne o alternativă rezonabilă, iar la consultație îți explic avantajele și riscurile fiecărei opțiuni.",
       ],
     },
     {
       heading: "Operație sau radioterapie: cum se ia decizia",
       body: [
-        "Ambele au aceeași intenție de vindecare, dar se desfășoară complet diferit. Prostatectomia înseamnă anestezie, spitalizare și recuperare, cu efecte care apar imediat după intervenție. Radioterapia nu presupune incizie, dar cere prezență zilnică pe durata schemei, iar efectele ei se instalează treptat și privesc mai ales vezica și rectul. Cântărim împreună vârsta, bolile asociate, volumul prostatei și simptomele urinare pe care le ai deja. Urologul rămâne în echipă indiferent de decizie, iar dacă vrei o a doua opinie înainte de a începe, o discut fără grabă.",
+        "Ambele au aceeași intenție de vindecare, dar se desfășoară complet diferit. Prostatectomia înseamnă anestezie, spitalizare și recuperare, cu efecte care apar imediat după intervenție. Radioterapia nu presupune incizie, dar cere prezență zilnică pe durata schemei, iar efectele ei se instalează treptat și privesc mai ales vezica și rectul. Cântărim împreună vârsta, bolile asociate, volumul prostatei și simptomele urinare pe care le ai deja. Urologul rămâne în echipă indiferent de decizie, iar dacă vrei o a doua opinie, putem discuta pe îndelete înainte să începi tratamentul.",
       ],
     },
     {
       heading: "Grupele de risc și rolul tratamentului hormonal",
       body: [
-        "Valoarea PSA, grupa de grad (scorul Gleason) și extensia tumorii la RMN împart boala localizată în risc scăzut, intermediar și înalt. Grupa decide ce iradiem - prostata singură, împreună cu veziculele seminale sau, în formele agresive, și ganglionii pelvini - și dacă adăugăm tratament hormonal. Deprivarea androgenică scade testosteronul care hrănește tumora și crește eficiența iradierii: în riscul intermediar durează câteva luni, în cel înalt poate continua doi-trei ani și începe, de regulă, înaintea primei ședințe. Poate da bufeuri, oboseală și scăderea libidoului, motiv pentru care o urmărim împreună cu medicul care ți-a prescris-o.",
+        "Pentru a stabili grupa de risc, luăm în calcul valoarea PSA, gradul histologic al tumorii și extinderea bolii. Riscul poate fi scăzut, intermediar sau înalt. Grupa decide ce iradiem - prostata singură, împreună cu veziculele seminale sau, în formele agresive, și ganglionii pelvini - și dacă adăugăm tratament hormonal. Deprivarea androgenică scade testosteronul care hrănește tumora și crește eficiența iradierii: la pacienții cu risc intermediar poate dura câteva luni, iar la cei cu risc înalt poate continua doi sau trei ani și începe, de regulă, înaintea primei ședințe. Poate da bufeuri, oboseală și scăderea libidoului, motiv pentru care o urmărim împreună cu medicul care ți-a prescris-o.",
       ],
     },
     {
@@ -50,25 +50,25 @@ export const cancerProstata: Condition = {
       list: [
         "Schema clasică: 37-39 de ședințe zilnice, aproximativ opt săptămâni, folosită azi mai ales când se iradiază și ganglionii pelvini.",
         "Hipofracționarea moderată: în jur de 20 de ședințe în patru săptămâni, varianta obișnuită pentru majoritatea pacienților.",
-        "SBRT: 5 ședințe administrate la o zi-două distanță, pentru cazuri selecționate, cu prostată de volum moderat și simptome urinare minime.",
+        "SBRT: 5 ședințe la intervale de una sau două zile, pentru cazuri selecționate, cu prostată de volum moderat și simptome urinare minime.",
       ],
     },
     {
       heading: "Protecția rectului și a vezicii urinare",
       body: [
-        "Peretele rectului atinge fața din spate a prostatei, vezica se sprijină deasupra ei, iar uretra o traversează prin mijloc. Fasciculele modulate care se rotesc în jurul tău modelează doza după conturul prostatei și o lasă să scadă brusc dincolo de marginea ei, ca umbra care se termină net la streașina unei case. Așa ajunge doza mare la tumoră, cu mult mai puțin pentru organele vecine. Pentru că prostata se mută cu câțiva milimetri de la o ședință la următoarea, după cât de plină e vezica, fiecare tratament începe cu o verificare imagistică pe aparat: imaginea se compară cu planul, masa corectează poziția, iar iradierea propriu-zisă ține doar câteva minute.",
+        "Peretele rectului atinge fața din spate a prostatei, vezica se sprijină deasupra ei, iar uretra o traversează prin mijloc. Fasciculele modulate care se rotesc în jurul tău modelează doza după conturul prostatei și o lasă să scadă brusc dincolo de marginea ei, ca umbra care se termină net la streașina unei case. Așa ajunge doza mare la tumoră, cu mult mai puțin pentru organele vecine. Pentru că prostata se mută cu câțiva milimetri de la o ședință la următoarea, în funcție de cât de plină este vezica, fiecare tratament începe cu o verificare imagistică pe aparat: imaginea se compară cu planul, masa corectează poziția, iar iradierea propriu-zisă ține doar câteva minute.",
       ],
     },
     {
       heading: "Pregătirea de dinaintea fiecărei ședințe",
       body: [
-        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei o cantitate fixă de apă cu un interval fix înainte de tratament - același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-mi înainte de a intra în sală.",
+        "Rutina de dinaintea ședinței contează la fel de mult ca aparatul. Vezica plină ridică intestinul din zona iradiată și ține prostata într-o poziție previzibilă, iar rectul gol o împiedică să alunece înainte. De aceea golești vezica, apoi bei cantitatea de apă recomandată la intervalul stabilit înainte de ședință - același ritual, în fiecare zi. Un scaun regulat ajută la fel de mult: mese la ore constante, mai puține alimente care produc gaze, la nevoie un laxativ ușor. Dacă într-o zi ceva nu merge, spune-mi înainte de a intra în sală.",
       ],
     },
     {
       heading: "Efecte secundare și radioterapia după operație",
       body: [
-        "Cele mai frecvente reacții apar spre mijlocul tratamentului: urinări mai dese, inclusiv noaptea, senzație de urgență sau usturime, uneori scaune mai moi. Sunt de obicei ușoare, se tratează medicamentos și se retrag în câteva săptămâni de la ultima ședință. Erecțiile pot slăbi treptat, în lunile și anii următori, mai ales dacă se asociază tratamentul hormonal. Iradierea are rol și după prostatectomie: dacă PSA nu dispare complet ori începe să urce, se face radioterapie de salvare pe loja prostatică, uneori împreună cu ganglionii pelvini. Regulile de pregătire rămân aceleași.",
+        "Cele mai frecvente reacții apar spre mijlocul tratamentului: urinări mai dese, inclusiv noaptea, senzație de urgență sau usturime, uneori scaune mai moi. Sunt de obicei ușoare, se tratează medicamentos și se retrag în câteva săptămâni de la ultima ședință. Erecțiile pot slăbi treptat, în lunile și anii următori, mai ales dacă se asociază tratamentul hormonal. Iradierea are rol și după prostatectomie: dacă valoarea PSA rămâne detectabilă sau începe să crească, se face radioterapie de salvare pe loja prostatică, uneori împreună cu ganglionii pelvini. Regulile de pregătire rămân aceleași.",
       ],
     },
   ],
@@ -76,7 +76,7 @@ export const cancerProstata: Condition = {
   faq: [
     {
       q: "Este nevoie de internare pentru radioterapia de prostată?",
-      a: "Nu. Tratamentul este ambulatoriu, fără anestezie și fără incizie. O vizită obișnuită durează un sfert de oră, din care iradierea câteva minute, iar după ședință poți conduce singur și îți poți relua programul obișnuit din ziua respectivă.",
+      a: "Nu. Tratamentul este ambulatoriu, fără anestezie și fără incizie. O vizită durează de obicei un sfert de oră. Iradierea propriu-zisă durează doar câteva minute. După ședință îți poți relua, de regulă, activitățile obișnuite.",
     },
     {
       q: "Am deja urinări frecvente. Îmi va fi mai rău?",

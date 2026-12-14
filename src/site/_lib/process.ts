@@ -8,14 +8,14 @@ export type ProcessStep = {
 export const processSteps: ProcessStep[] = [
   {
     n: "01",
-    title: "Programare & consult",
+    title: "Programare și consultație",
     body: "Întâlnire inițială, evaluarea documentelor medicale și a investigațiilor existente.",
     tag: "ziua 0",
   },
   {
     n: "02",
-    title: "Simulare CT & conturare",
-    body: "Imagistică dedicată; medicul radioterapeut conturează volumele țintă și organele la risc.",
+    title: "Simulare CT și conturare",
+    body: "Pe imaginile CT, medicul radioterapeut delimitează zona de tratat și organele care trebuie protejate.",
     tag: "săpt. 1",
   },
   {

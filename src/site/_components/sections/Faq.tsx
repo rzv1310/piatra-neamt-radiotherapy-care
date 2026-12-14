@@ -15,7 +15,7 @@ export function Faq({
   index = "06",
   eyebrow = "Întrebări frecvente",
   title = "Răspunsuri scurte, înainte de consultație.",
-  note = "Consultația stabilește detaliile. Mai jos sunt cele mai frecvente întrebări pe care le primesc la început.",
+  note = "Iată ce mă întreabă cel mai des pacienții înainte de prima consultație.",
   name = "faq-home",
   showPhone = true,
 }: {

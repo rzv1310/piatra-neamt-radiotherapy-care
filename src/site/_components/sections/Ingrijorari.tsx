@@ -19,7 +19,7 @@ export function Ingrijorari() {
           Știu cu ce gânduri vii.
         </SectionHeading>
         <p className="mt-5 max-w-xl text-[16px] leading-7 text-muted">
-          Aceleași griji revin în aproape fiecare primă discuție. Îți răspund
+          La prima consultație, mulți pacienți îmi pun aceleași întrebări. Îți răspund
           pe scurt, înainte să ne cunoaștem:
         </p>
       </FadeIn>

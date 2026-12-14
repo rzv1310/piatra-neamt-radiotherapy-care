@@ -33,7 +33,7 @@
       "givenName": "Tudor",
       "familyName": "Ciobanu",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "mainEntityOfPage": {
@@ -251,7 +251,7 @@
       "@type": "ImageObject",
       "@id": "https://radioterapiepiatraneamt.ro/#portrait",
       "url": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp",
-      "caption": "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț",
+      "caption": "Dr. Tudor Ciobanu, medic specialist în radioterapie în Piatra Neamț",
       "width": 1067,
       "height": 1600
     },

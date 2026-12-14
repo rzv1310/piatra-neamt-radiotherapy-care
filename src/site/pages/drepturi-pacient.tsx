@@ -25,12 +25,10 @@ export default function Page() {
       <h2>Principalele drepturi</h2>
       <ul>
         <li>
-          Dreptul la informații clare și pe înțeles despre diagnostic, opțiunile
-          de tratament, riscuri, beneficii așteptate și efecte secundare.
+          Dreptul de a primi, într-un limbaj clar și pe înțelesul dumneavoastră, informații despre diagnostic, opțiunile de tratament, riscuri, beneficiile așteptate și efectele secundare.
         </li>
         <li>
-          Dreptul la consimțământ informat: de a accepta, refuza sau întrerupe
-          o procedură medicală după o informare completă.
+          Dreptul de a accepta, de a refuza sau de a întrerupe o procedură medicală după ce ați primit toate informațiile necesare.
         </li>
         <li>
           Dreptul la o a doua opinie medicală înainte de a lua o decizie de
@@ -41,8 +39,7 @@ export default function Page() {
           profesional.
         </li>
         <li>
-          Dreptul de acces la propriul dosar medical și de a primi copii ale
-          documentelor medicale, în condițiile legii.
+          Dreptul de a consulta propriul dosar medical și de a primi copii ale documentelor medicale, în condițiile legii.
         </li>
         <li>
           Dreptul la respect, demnitate, intimitate și îngrijire fără
@@ -58,8 +55,7 @@ export default function Page() {
         ori telefonic la{" "}
         <a href={`tel:${clinic.contact.phoneHref}`}>{clinic.contact.phone}</a>.
         De asemenea, pacienții se pot adresa Direcției de Sănătate Publică (DSP)
-        Neamț, Colegiului Medicilor din România sau ANSPDCP (pentru aspecte de
-        protecție a datelor).
+        Neamț, Colegiului Medicilor din România sau ANSPDCP (pentru chestiuni privind protecția datelor).
       </p>
     </LegalArticle>
   );

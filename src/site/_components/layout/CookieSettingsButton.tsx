@@ -7,7 +7,7 @@ export function CookieSettingsButton() {
       onClick={() => window.dispatchEvent(new Event("consent:reopen"))}
       className="transition-colors hover:text-ink"
     >
-      Cookies
+      Setări pentru cookie-uri
     </button>
   );
 }

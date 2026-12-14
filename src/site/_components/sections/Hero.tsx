@@ -105,7 +105,7 @@ export function Hero() {
           </div>
 
           <p className="mt-6 text-[13px] leading-5 text-paper/70">
-            <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link> · {doctor.title} · {clinic.hours.days}{" "}
+            <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link> · {doctor.title} · {clinic.hours.days},{" "}
             {clinic.hours.time}
           </p>
         </div>

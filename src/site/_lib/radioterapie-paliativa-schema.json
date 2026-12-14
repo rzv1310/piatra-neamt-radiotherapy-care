@@ -86,7 +86,7 @@
       ],
       "@id": "https://radioterapiepiatraneamt.ro/#physician",
       "name": "Dr. Tudor Ciobanu",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "practicesAt": {

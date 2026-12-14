@@ -20,14 +20,14 @@ export const faqs: FaqEntry[] = [
   },
   {
     q: "Trebuie să mă internez?",
-    a: "În mod obișnuit nu. Radioterapia se face ambulatoriu: vii, se face ședința și pleci acasă în aceeași zi. Internarea intervine doar dacă starea generală sau un alt tratament o cer.",
+    a: "În mod obișnuit, nu. Radioterapia se face ambulatoriu: vii, se face ședința și pleci acasă în aceeași zi. Internarea intervine doar dacă starea generală sau un alt tratament o cer.",
   },
   {
     q: "Pot veni pentru o a doua opinie?",
-    a: "Da. Poți veni cu documentele medicale și cu recomandarea primită în altă parte, iar Dr. Tudor Ciobanu îți explică ce opțiuni există, ce presupune fiecare și de ce se propune o variantă sau alta.",
+    a: "Da. Adu documentele medicale și recomandarea primită. Îți explic ce opțiuni ai, ce presupune fiecare și de ce ți-aș recomanda o anumită variantă.",
   },
   {
     q: "Vin din alt oraș din județ. Cum se organizează deplasările?",
-    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivim ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor.",
+    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să ținem cont de orarul mijloacelor de transport când stabilim ora ședinței, ca drumul să fie cât mai ușor.",
   },
 ];

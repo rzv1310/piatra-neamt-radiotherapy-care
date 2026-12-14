@@ -16,19 +16,19 @@ export const radioterapiePaliativa: ServiceCopy = {
   },
   h1: "Radioterapie paliativă în Piatra Neamț",
   intro:
-    "Când boala s-a extins dincolo de ce poate fi vindecat, iradierea primește altă misiune: să îți redea somnul, mersul, respirația. Tratamentul este scurt - uneori o singură ședință - și urmărește un rezultat pe care îl poți verifica singur: nopți dormite fără trezire, pași făcuți fără sprijin, analgezice reduse. Pentru oamenii din județul Neamț, faptul că totul se întâmplă la Piatra Neamț contează dublu, tocmai când energia pentru drumuri lungi lipsește.",
+    "Radioterapia paliativă urmărește să îți amelioreze simptomele, ca să poți dormi, merge sau respira mai ușor. Tratamentul este scurt - uneori o singură ședință - și urmărește un rezultat pe care îl poți verifica singur: un somn mai odihnitor, o mobilitate mai bună sau o nevoie mai mică de calmante. Pentru oamenii din județul Neamț, faptul că totul se întâmplă la Piatra Neamț contează dublu, tocmai când energia pentru drumuri lungi lipsește.",
   sections: [
     {
       heading: "Radioterapia paliativă: scopul este calitatea vieții",
       body: [
-        "Un tratament paliativ nu urmărește dispariția bolii, ci înlăturarea simptomului care îți afectează calitatea vieții. Reușita lui se măsoară altfel decât la o schemă curativă: nu printr-o imagine de control, ci prin cât de bine funcționezi. De aceea dozele sunt mai mici, volumele iradiate mai restrânse, iar tratamentul se încheie repede. Cuvântul „paliativ” sperie inutil: el descrie ținta iradierii, nu stadiul opțiunilor rămase. Iradierea se poate relua, iar tratamentul oncologic pe care îl urmezi merge mai departe.",
+        "Un tratament paliativ nu urmărește dispariția bolii, ci înlăturarea simptomului care îți afectează calitatea vieții. Reușita lui se măsoară altfel decât la o schemă curativă: nu printr-o imagine de control, ci prin cât de ușor îți poți desfășura activitățile zilnice. De aceea dozele sunt mai mici, volumele iradiate mai restrânse, iar tratamentul se încheie repede. E firesc să ai întrebări când auzi cuvântul „paliativ”. Acesta descrie scopul iradierii. La consultație putem discuta și despre celelalte opțiuni de tratament. Iradierea se poate relua, iar tratamentul oncologic pe care îl urmezi merge mai departe.",
       ],
     },
     {
       heading: "Durerea din metastazele osoase și cum o calmăm",
       body: [
-        "Osul invadat doare fiindcă tumora îl slăbește și întinde periostul, membrana bogată în terminații nervoase care îl acoperă. Iradierea reduce masa tumorală locală și lasă osul să se recalcifieze: durerea scade, iar rezistența segmentului afectat se poate îmbunătăți. Coloana, bazinul, coastele și femurul sunt localizările pe care le tratez cel mai des.",
-        "Ameliorarea nu vine în aceeași zi. Cei mai mulți pacienți observă schimbarea la două-patru săptămâni, iar în primele zile durerea poate crește temporar - un fenomen așteptat, pe care îl anticipez cu corticosteroid administrat câteva zile. Până se instalează efectul nu opri analgezicele: le reducem treptat, împreună cu medicul care ți le-a prescris.",
+        "Osul afectat de metastaze poate să doară fiindcă tumora îl slăbește și întinde periostul, membrana bogată în terminații nervoase care îl acoperă. Iradierea reduce masa tumorală locală și lasă osul să se recalcifieze: durerea scade, iar rezistența segmentului afectat se poate îmbunătăți. Coloana, bazinul, coastele și femurul sunt localizările pe care le tratez cel mai des.",
+        "Ameliorarea nu vine în aceeași zi. Cei mai mulți pacienți observă schimbarea la două-patru săptămâni, iar în primele zile durerea poate crește temporar - o reacție posibilă, pentru care discutăm dinainte dacă ai nevoie de tratament. Până se instalează efectul nu opri analgezicele: le reducem treptat, împreună cu medicul care ți le-a prescris.",
       ],
     },
     {
@@ -52,13 +52,13 @@ export const radioterapiePaliativa: ServiceCopy = {
     {
       heading: "Situațiile urgente care nu suportă amânare",
       body: [
-        "Două situații se tratează în regim de urgență. Prima este compresia măduvei spinării: o durere de spate care se accentuează noaptea sau când stai întins, urmată de furnicături, picioare care nu mai ascultă și greutate la urinat. Șansa de a rămâne pe picioare depinde direct de rapiditatea cu care începe tratamentul. A doua este comprimarea venei mari prin care se întoarce sângele din cap și din brațe: fața și gâtul se umflă, venele ies în relief, respirația devine grea în poziție culcată. În oricare dintre cazuri, prezintă-te în aceeași zi la camera de gardă și anunță-mă.",
+        "Două situații se tratează în regim de urgență. Prima este compresia măduvei spinării: o durere de spate care se accentuează noaptea sau când stai întins, urmată de furnicături, picioare care nu mai ascultă și greutate la urinat. Șansa de a rămâne pe picioare depinde direct de rapiditatea cu care începe tratamentul. A doua este comprimarea venei mari prin care se întoarce sângele din cap și din brațe: fața și gâtul se umflă, venele ies în relief, respirația devine grea în poziție culcată. În ambele cazuri, solicită imediat ajutor medical. Dacă respiri greu sau apare brusc slăbiciune în picioare, sună la 112. Nu aștepta un răspuns de la cabinet.",
       ],
     },
     {
       heading: "Ce simți în timpul și după tratament",
       body: [
-        "Iradierea nu se simte deloc: nici căldură, nici înțepătură, auzi doar aparatul mișcându-se în jurul tău. Partea care poate fi incomodă este statul nemișcat câteva minute, mai ales dacă te doare - ia o doză de analgezic înainte de programare și arată-mi cum stai cel mai comod, pentru că poziția și sprijinul se pot adapta.",
+        "Iradierea nu se simte deloc: nici căldură, nici înțepătură, auzi doar aparatul mișcându-se în jurul tău. Partea care poate fi incomodă este statul nemișcat câteva minute, mai ales dacă te doare - spune-mi din timp dacă ai dureri, ca să discutăm cum le putem calma și în ce poziție stai cel mai comod, pentru că poziția și sprijinul se pot adapta.",
         "Efectele adverse rămân de regulă discrete, fiindcă doza se împarte pe un volum mic: greață ușoară când tratez abdomenul, gât iritat la coloana toracică, pielea puțin înroșită, iar la nivel cerebral somnolență și pierderea părului în zona tratată. Toate se urmăresc la fiecare vizită și se tratează pe parcurs, cu medicație simplă.",
       ],
     },

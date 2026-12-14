@@ -23,7 +23,7 @@ export const concerns: Concern[] = [
     q: "Cât durează?",
     a: "Ședințe scurte, programate.",
     detail:
-      "Numărul lor se stabilește la consult, în funcție de diagnostic: de la câteva ședințe la câteva săptămâni.",
+      "La consultație îți spun câte ședințe sunt necesare și cât durează tratamentul.",
   },
   {
     q: "Îmi schimbă viața de zi cu zi?",

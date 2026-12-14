@@ -107,7 +107,7 @@ export function ContactForm() {
             Solicitarea a fost trimisă.
           </h3>
           <p className="text-[15px] leading-7 text-paper/80">
-            Vă contactez telefonic în cel mult o zi lucrătoare.
+            Te sun în cel mult o zi lucrătoare.
           </p>
         </motion.div>
       ) : (
@@ -140,7 +140,7 @@ export function ContactForm() {
             placeholder="+40 ___ ___ ___"
           />
           <Field
-            label="Email"
+            label="E-mail"
             name="email"
             type="email"
             autoComplete="email"
@@ -160,7 +160,7 @@ export function ContactForm() {
               name="mesaj"
               rows={5}
               required
-              placeholder="Pe scurt: diagnostic, recomandare medic, întrebare…"
+              placeholder="Scrie pe scurt ce ți-a recomandat medicul sau ce ai vrea să afli."
               className="mt-2 w-full rounded-md border border-line bg-cream px-4 py-3 text-[15px] leading-6 text-ink outline-none transition-all duration-200 focus:border-teal focus:bg-paper focus:ring-4 focus:ring-teal/10"
             />
           </div>
@@ -181,15 +181,14 @@ export function ContactForm() {
               role="alert"
               className="rounded-md border border-teal/40 bg-sand px-4 py-3 text-[13px] leading-6 text-ink"
             >
-              Nu am putut trimite solicitarea ({errorMessage}). Vă rog să
-              încercați din nou, să sunați la{" "}
+              Nu am putut trimite solicitarea ({errorMessage}). Te rog să încerci din nou, să suni la{" "}
               <a
                 href={`tel:${clinic.contact.phoneHref}`}
                 className="font-semibold text-teal-deep underline underline-offset-2"
               >
                 {clinic.contact.phone}
               </a>{" "}
-              sau să scrieți la{" "}
+              sau să scrii la{" "}
               <a
                 href={`mailto:${clinic.contact.email}`}
                 className="font-semibold text-teal-deep underline underline-offset-2"

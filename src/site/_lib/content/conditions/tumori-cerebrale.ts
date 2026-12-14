@@ -5,9 +5,9 @@ export const tumoriCerebrale: Condition = {
   code: "DX.05",
   name: "Tumori cerebrale și metastaze cerebrale",
   short:
-    "Doze precise pe leziune, în una sau în câteva ședințe, fără drum lung într-un centru din alt oraș.",
+    "Iradiere precisă a leziunii, în una sau mai multe ședințe, aproape de casă.",
   seo: {
-    title: "Radioterapie tumori cerebrale în Piatra Neamț",
+    title: "Radioterapie pentru tumori cerebrale în Piatra Neamț",
     description:
       "Radioterapie pentru tumori cerebrale și metastaze cerebrale în Piatra Neamț: radiochirurgie într-o ședință, scheme fracționate, iradierea creierului.",
     keywords: [
@@ -21,7 +21,7 @@ export const tumoriCerebrale: Condition = {
   },
   h1: "Radioterapie pentru tumori cerebrale în Piatra Neamț",
   intro:
-    "O leziune descoperită la creier ridică imediat două întrebări: ce este și cât de repede trebuie tratată. Răspunsul diferă mult după cum tumora a pornit din creier sau a ajuns acolo dintr-un cancer din altă parte. Radioterapia are un loc în ambele situații, uneori într-o singură ședință. Pentru pacienții din județul Neamț, aceste tratamente se fac aici, fără drumuri lungi într-o perioadă în care, adesea, nu poți conduce singur.",
+    "O leziune descoperită la creier ridică imediat două întrebări: ce este și cât de repede trebuie tratată. Răspunsul depinde de originea tumorii. Aceasta se poate forma în creier sau poate fi o metastază a unui cancer apărut în alt organ. Radioterapia are un loc în ambele situații, uneori într-o singură ședință. Pentru pacienții din județul Neamț, aceste tratamente se fac aici, fără drumuri lungi într-o perioadă în care, adesea, nu poți conduce singur.",
   sections: [
     {
       heading: "Tumori cerebrale primare și metastaze: două situații diferite",
@@ -32,8 +32,8 @@ export const tumoriCerebrale: Condition = {
     {
       heading: "Radioterapia după operația neurochirurgicală",
       body: [
-        "Când tumora a fost operată, iradierea se ocupă de ceea ce a rămas. La glioame tratăm patul tumoral împreună cu o margine din jur; în formele de grad înalt, radioterapia se administrează concomitent cu temozolomidă, un citostatic oral luat zilnic. Schema obișnuită are 30 de ședințe, în șase săptămâni, iar la pacienții vârstnici sau fragili se preferă variante scurtate, de 15 ședințe sau mai puține.",
-        "Începem, de regulă, la trei-cinci săptămâni de la operație, după ce plaga s-a vindecat. La un meningiom rămas parțial sau cu grad histologic agresiv, iradierea urmează aceeași logică, în scheme de 25-30 de ședințe. Iar după scoaterea unei metastaze, patul operator se tratează stereotaxic, în câteva ședințe, pentru că altfel boala revine frecvent chiar în locul din care a fost îndepărtată.",
+        "După operație, radioterapia poate trata zona în care ar fi putut rămâne celule tumorale. La glioame tratăm patul tumoral împreună cu o margine din jur; în formele de grad înalt, radioterapia se administrează concomitent cu temozolomidă, un citostatic oral luat zilnic. Schema obișnuită are 30 de ședințe, în șase săptămâni, iar la pacienții vârstnici sau fragili se preferă variante scurtate, de 15 ședințe sau mai puține.",
+        "Începem, de regulă, la trei-cinci săptămâni de la operație, după ce plaga s-a vindecat. În cazul unui meningiom îndepărtat parțial sau cu grad histologic înalt, iradierea urmează aceeași logică, în scheme de 25-30 de ședințe. Iar după scoaterea unei metastaze, patul operator se tratează stereotaxic, în câteva ședințe, pentru că altfel boala revine frecvent chiar în locul din care a fost îndepărtată.",
       ],
     },
     {
@@ -45,27 +45,27 @@ export const tumoriCerebrale: Condition = {
     {
       heading: "Când se iradiază întregul creier",
       body: [
-        "Iradierea întregului creier își păstrează locul atunci când leziunile sunt numeroase, răspândite sau prea mici pentru a fi tratate una câte una. Schema uzuală are zece ședințe, în două săptămâni, uneori cinci. Efectul asupra simptomelor apare de obicei repede, însă tratarea unui volum mare cere ceva în schimb: oboseală, căderea părului și, la unii pacienți, dificultăți de memorie. De aceea, când se poate, planul modulat cruță hipocampii, regiunile de care depinde memoria recentă. Alegerea între tratamentul țintit și iradierea întregului creier o discut deschis.",
+        "Iradierea întregului creier își păstrează locul atunci când leziunile sunt numeroase, răspândite sau prea mici pentru a fi tratate una câte una. Schema obișnuită cuprinde zece ședințe în două săptămâni. În unele cazuri, schema cuprinde cinci ședințe. Efectul asupra simptomelor apare de obicei repede, însă iradierea unei zone întinse poate avea efecte secundare: oboseală, căderea părului și, la unii pacienți, dificultăți de memorie. De aceea, când se poate, planul modulat cruță hipocampii, regiunile de care depinde memoria recentă. Alegerea între tratamentul țintit și iradierea întregului creier o discut deschis.",
       ],
     },
     {
       heading: "Cum se planifică: imagini fuzionate și masca de imobilizare",
       body: [
         "Planificarea pornește de la un CT de simulare făcut cu masca pe față. Peste imaginile CT suprapunem un RMN recent cu substanță de contrast: CT-ul dă densitățile de care are nevoie calculul dozei, iar RMN-ul arată unde se termină leziunea și pe unde trec nervii. Fuziunea celor două este pasul de care depinde precizia întregului tratament.",
-        "Masca termoplastică, mulată pe fața și pe capul tău, readuce poziția identic la fiecare ședință; este perforată, așa că vezi și respiri normal prin ea. Înainte de iradiere, o verificare imagistică pe aparat confirmă că totul coincide cu planul, iar masa corectează abaterile de ordinul milimetrilor. Iradierea în sine ține câteva minute și nu produce nicio senzație.",
+        "Masca termoplastică, modelată după forma feței și a capului, te ajută să păstrezi aceeași poziție la fiecare ședință; este perforată, așa că vezi și respiri normal prin ea. Înainte de iradiere, o verificare imagistică pe aparat confirmă că totul coincide cu planul, iar masa corectează abaterile de ordinul milimetrilor. Iradierea în sine ține câteva minute și nu produce nicio senzație.",
       ],
     },
     {
       heading: "Efecte secundare: oboseala, edemul, tratamentul cortizonic",
       body: [
         "Oboseala este reacția cea mai constantă: se instalează pe parcursul tratamentului și mai ține câteva săptămâni după ultima ședință. Părul cade doar pe unde intră fasciculele, nu pe tot capul, iar după o ședință de radiochirurgie de multe ori nu cade deloc; creșterea la loc începe după două-patru luni. Greața este rară și cedează la medicație.",
-        "Țesutul din jurul leziunii se poate umfla temporar, iar edemul accentuează pentru câteva zile durerea de cap sau simptomele neurologice. Cortizonul îl ține sub control: uneori îl introducem, alteori ajustez doza pe care o iei deja. Nu îl opri singur și nu îl reduce brusc - schema se scade în trepte, împreună cu mine. Dacă apar dureri de cap noi, vărsături sau o criză convulsivă, sună-mă în aceeași zi.",
+        "Țesutul din jurul leziunii se poate umfla temporar, iar edemul accentuează pentru câteva zile durerea de cap sau simptomele neurologice. Cortizonul îl ține sub control: uneori începem tratamentul, alteori ajustăm doza pe care o iei deja. Nu îl opri singur și nu îl reduce brusc - stabilim împreună cum reducem treptat doza. Dacă apar dureri de cap noi sau vărsături, solicită urgent o evaluare medicală. La prima criză convulsivă sau dacă o criză durează peste cinci minute, persoana care te însoțește trebuie să sune imediat la 112.",
       ],
     },
     {
       heading: "Colaborarea cu neurochirurgul și cu oncologul",
       body: [
-        "Nicio etapă nu se decide singură. Neurochirurgul stabilește dacă și cât se poate opera, medicul oncolog curant conduce tratamentul sistemic, neurologul se ocupă de crize și de recuperare, iar noi planificăm și administrăm iradierea. Dr. Tudor Ciobanu ține legătura cu ei și trimite scrisoarea medicală după fiecare etapă. RMN-ul de control se repetă la două-trei luni; când imaginea arată o zonă de inflamație care imită o recidivă, o reevaluăm împreună înainte de a schimba tratamentul.",
+        "Echipa medicală stabilește împreună cu tine fiecare etapă a tratamentului. Neurochirurgul stabilește dacă și cât se poate opera, medicul oncolog curant conduce tratamentul sistemic, neurologul se ocupă de crize și de recuperare, iar noi planificăm și administrăm iradierea. Țin legătura cu ei și trimit scrisoarea medicală după fiecare etapă. RMN-ul de control se repetă la două-trei luni; când imaginea arată o zonă de inflamație care imită o recidivă, o reevaluăm împreună înainte de a schimba tratamentul.",
       ],
     },
   ],
@@ -77,7 +77,7 @@ export const tumoriCerebrale: Condition = {
     },
     {
       q: "Cât durează o ședință de radiochirurgie?",
-      a: "Stai pe masă între treizeci și șaizeci de minute, mai mult decât la o iradiere obișnuită, pentru că verificarea poziției și livrarea dozei cer timp. În schimb, totul se rezolvă într-o zi: după ședință mergi acasă și îți reiei programul obișnuit.",
+      a: "Stai pe masă între treizeci și șaizeci de minute, mai mult decât la o iradiere obișnuită, pentru că verificarea poziției și administrarea dozei cer timp. În schimb, totul se rezolvă într-o zi: după ședință mergi acasă și îți reiei programul obișnuit.",
     },
     {
       q: "Trebuie să opresc cortizonul sau medicația antiepileptică?",

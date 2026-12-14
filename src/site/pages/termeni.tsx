@@ -41,13 +41,11 @@ export default function Page() {
           <a href={`mailto:${clinic.contact.email}`}>{clinic.contact.email}</a>.
         </li>
         <li>
-          Transmiterea unei solicitări online nu echivalează cu confirmarea
-          automată a programării; data și ora consultului sunt confirmate direct
-          de echipa medicală.
+          După ce trimiteți solicitarea online, așteptați confirmarea datei și a orei consultației din partea echipei medicale.
         </li>
         <li>
           Pentru o evaluare completă, vă recomandăm să aveți la consult
-          documentele medicale anterioare (rezultat biopsie, investigații
+          documentele medicale anterioare (rezultatul biopsiei, investigații
           imagistice, scrisori medicale).
         </li>
       </ul>
@@ -69,8 +67,7 @@ export default function Page() {
 
       <h2>Legislație aplicabilă</h2>
       <p>
-        Utilizarea acestui site și orice eventuală neînțelegere sunt guvernate
-        de legislația din România, cu soluționare prioritară pe cale amiabilă.
+        Utilizarea site-ului este supusă legislației române. În cazul unei neînțelegeri, vom încerca mai întâi să o soluționăm pe cale amiabilă.
       </p>
     </LegalArticle>
   );

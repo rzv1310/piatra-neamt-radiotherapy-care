@@ -49,9 +49,9 @@
       "mainEntityOfPage": {
         "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#webpage"
       },
-      "preparation": "Marja lăsată în jurul țintei se măsoară în milimetri, deci fiecare verigă a lanțului trebuie să fie la fel de sigură. Simularea începe cu poziția: te așezăm pe accesoriile de imobilizare alese pentru regiunea tratată - pernă vidată, suport pentru brațe sau abdomen - și le reglăm până când stai comod, fiindcă o poziție comodă este și una repetabilă. Urmează CT-ul de simulare, cu felii subțiri; la țintele care urcă și coboară cu respirația adăugăm o achiziție a întregului ciclu respirator. Pe aceste imagini, Dr. Tudor Ciobanu conturează ținta și fiecare organ din vecinătate, iar fizicianul medical construiește planul și îl verifică prin măsurători pe acceleratorul liniar. Nimic legat de poziție nu se ia pe încredere: înaintea fiecărei fracții se face o verificare imagistică pe masă, iar fasciculul pornește doar după ce abaterile coboară sub pragul din protocol.",
-      "howPerformed": "O ședință stereotaxică cere mai mult timp decât una obișnuită, însă nu pentru că iradierea ar fi mai lungă, ci pentru că verificările sunt mai multe. Timpul se duce pe așezarea în sistemul de imobilizare, pe alinierea reperelor, pe imaginea de control comparată cu planul și pe corecțiile de poziție. Iradierea propriu-zisă rămâne scurtă și nu se simte în niciun fel. Cel mai solicitant lucru pe care ți-l cerem este să stai nemișcat; dacă ai dureri, spune-mi dinainte, ca să iei un calmant la timp.",
-      "followup": "Fiindcă volumul iradiat este mic, reacțiile rămân de obicei limitate și strict locale. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; îmi spui la fiecare vizită ce ai simțit, ca să ajustez din mers.",
+      "preparation": "Marja lăsată în jurul țintei se măsoară în milimetri, deci fiecare verigă a lanțului trebuie să fie la fel de sigură. Simularea începe cu poziția: te așezăm pe accesoriile de imobilizare alese pentru regiunea tratată - pernă vidată, suport pentru brațe sau abdomen - și le reglăm până când stai comod, fiindcă o poziție comodă este și una repetabilă. Urmează CT-ul de simulare, cu secțiuni subțiri; la țintele care urcă și coboară cu respirația adăugăm o achiziție a întregului ciclu respirator. Pe aceste imagini, Dr. Tudor Ciobanu conturează ținta și fiecare organ din vecinătate, iar fizicianul medical construiește planul și îl verifică prin măsurători pe acceleratorul liniar. Nimic legat de poziție nu se ia pe încredere: înaintea fiecărei fracții se face o verificare imagistică pe masă, iar fasciculul pornește doar după ce abaterile coboară sub pragul din protocol.",
+      "howPerformed": "O ședință stereotaxică cere mai mult timp decât una obișnuită, însă nu pentru că iradierea ar fi mai lungă, ci pentru că verificările sunt mai multe. Avem nevoie de timp pentru a te poziționa, a alinia reperele, a compara imaginea de control cu planul și a corecta eventualele abateri. Iradierea propriu-zisă rămâne scurtă și nu se simte în niciun fel. Cel mai solicitant lucru pe care ți-l cerem este să stai nemișcat; dacă ai dureri, spune-mi dinainte, ca să iei un calmant la timp.",
+      "followup": "Multe reacții apar în zona iradiată. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; îmi spui la fiecare vizită ce ai simțit, ca să pot adapta îngrijirea în funcție de simptome.",
       "adverseOutcome": [
         {
           "@type": "MedicalSignOrSymptom",
@@ -102,7 +102,7 @@
       ],
       "@id": "https://radioterapiepiatraneamt.ro/#physician",
       "name": "Dr. Tudor Ciobanu",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "practicesAt": {

@@ -22,7 +22,7 @@ export const doctor = {
     "https://www.instagram.com/dr.tudor.ciobanu/",
     "https://www.linkedin.com/in/tudor-ciobanu-39830010a/",
   ] as string[],
-  title: "Medic specialist radioterapie",
+  title: "Medic specialist în radioterapie",
   specialty: "Radioterapie oncologică",
   /** Signature line, quoted verbatim on the homepage. */
   quote:

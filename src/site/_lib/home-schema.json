@@ -149,7 +149,7 @@
       "givenName": "Tudor",
       "familyName": "Ciobanu",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Medic specialist radioterapie",
+      "jobTitle": "Medic specialist în radioterapie",
       "medicalSpecialty": "https://schema.org/Oncologic",
       "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
       "mainEntityOfPage": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
@@ -214,7 +214,7 @@
       "@type": "ImageObject",
       "@id": "https://radioterapiepiatraneamt.ro/#portrait",
       "url": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp",
-      "caption": "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț"
+      "caption": "Dr. Tudor Ciobanu, medic specialist în radioterapie în Piatra Neamț"
     },
     {
       "@type": "RadiationTherapy",
@@ -304,7 +304,7 @@
           "name": "Trebuie să mă internez?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "În mod obișnuit nu. Radioterapia se face ambulatoriu: vii, se face ședința și pleci acasă în aceeași zi. Internarea intervine doar dacă starea generală sau un alt tratament o cer."
+            "text": "În mod obișnuit, nu. Radioterapia se face ambulatoriu: vii, se face ședința și pleci acasă în aceeași zi. Internarea intervine doar dacă starea generală sau un alt tratament o cer."
           }
         },
         {
@@ -312,7 +312,7 @@
           "name": "Pot veni pentru o a doua opinie?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Da. Poți veni cu documentele medicale și cu recomandarea primită în altă parte, iar Dr. Tudor Ciobanu îți explică ce opțiuni există, ce presupune fiecare și de ce se propune o variantă sau alta."
+            "text": "Da. Adu documentele medicale și recomandarea primită. Îți explic ce opțiuni ai, ce presupune fiecare și de ce ți-aș recomanda o anumită variantă."
           }
         },
         {
@@ -320,7 +320,7 @@
           "name": "Vin din alt oraș din județ. Cum se organizează deplasările?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivim ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor."
+            "text": "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să ținem cont de orarul mijloacelor de transport când stabilim ora ședinței, ca drumul să fie cât mai ușor."
           }
         }
       ]

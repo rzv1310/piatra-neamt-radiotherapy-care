@@ -45,7 +45,7 @@ export function Footer() {
                 {clinic.contact.email}
               </a>
               <span>
-                {clinic.hours.days} {clinic.hours.time}
+                {clinic.hours.days}, {clinic.hours.time}
               </span>
               <span className="flex items-center gap-4">
                 <a href="https://www.facebook.com/tudor.ciobanu.3" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted transition-colors hover:text-ink">

@@ -28,9 +28,7 @@ export function Proces() {
           De la primul consult la monitorizare.
         </SectionHeading>
         <p className="mt-5 max-w-2xl text-[16px] leading-7 text-paper/72">
-          Parcursul este organizat ca o succesiune de verificări, nu ca o listă
-          de promisiuni. Fiecare etapă are un scop clar, documentație proprie și
-          criterii pentru a trece la următoarea.
+          De la primul consult până la controalele de după tratament, îți explicăm ce urmează și ce verificăm la fiecare etapă.
         </p>
       </FadeIn>
 
@@ -67,7 +65,7 @@ export function Proces() {
               Tehnologia, pe scurt
             </h3>
             <p className="mt-3 max-w-md text-[14px] leading-6 text-paper/65">
-              Tratamentul se face pe un{" "}
+              Tratamentul se face cu un{" "}
               <a
                 href="https://www.elekta.com/products/radiation-therapy/versa-hd/"
                 target="_blank"

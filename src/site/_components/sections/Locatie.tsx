@@ -7,9 +7,9 @@ import { MapEmbed } from "./MapEmbed";
 export function Locatie() {
   const info: Array<[string, string, string | null]> = [
     ["Adresă", `${clinic.street}, ${clinic.postalCode} ${clinic.locality}`, clinic.maps.address],
-    ["Program", `${clinic.hours.days} ${clinic.hours.time}`, null],
+    ["Program", `${clinic.hours.days}, ${clinic.hours.time}`, null],
     ["Telefon", clinic.contact.phone, `tel:${clinic.contact.phoneHref}`],
-    ["Email", clinic.contact.email, `mailto:${clinic.contact.email}`],
+    ["E-mail", clinic.contact.email, `mailto:${clinic.contact.email}`],
   ];
 
   return (

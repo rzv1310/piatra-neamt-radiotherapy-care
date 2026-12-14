@@ -4,7 +4,7 @@ import { clinic } from "../_lib/clinic";
 import { LEGAL_INDEXABLE, buildMetadata } from "../_lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: { absolute: "Notă de informare pacient · Radioterapie Piatra Neamț" },
+  title: { absolute: "Notă de informare pentru pacienți · Radioterapie Piatra Neamț" },
   description:
     "Informare privind prelucrarea datelor cu caracter personal ale pacienților în contextul actului medical de radioterapie, conform GDPR.",
   path: "/informare-pacient",
@@ -14,7 +14,7 @@ export const metadata: Metadata = buildMetadata({
 
 export default function Page() {
   return (
-    <LegalArticle title="Notă de informare pacient" path="/informare-pacient">
+    <LegalArticle title="Notă de informare pentru pacienți" path="/informare-pacient">
       <p>
         Această notă informează pacienții și aparținătorii cu privire la modul
         în care sunt prelucrate datele cu caracter personal și datele medicale
@@ -25,7 +25,7 @@ export default function Page() {
 
       <h2>Categorii de date prelucrate</h2>
       <ul>
-        <li>Date de identificare și contact ale pacientului și ale aparținătorilor.</li>
+        <li>Date de identificare și de contact ale pacientului și ale aparținătorilor.</li>
         <li>
           Date medicale: anamneză, rezultat histopatologic, investigații
           imagistice (CT, RMN, PET-CT), plan de tratament dozimetric, imagini de
@@ -39,17 +39,15 @@ export default function Page() {
 
       <h2>Scopul și temeiul juridic</h2>
       <p>
-        Datele sunt prelucrate exclusiv pentru evaluarea oncologică, stabilirea
-        indicației și planului de radioterapie, desfășurarea ședințelor,
-        monitorizarea post-tratament și îndeplinirea obligațiilor legale din
+        Datele sunt prelucrate exclusiv pentru evaluarea oncologică, stabilirea indicației și a planului de radioterapie, desfășurarea ședințelor,
+        monitorizarea după tratament și îndeplinirea obligațiilor legale din
         domeniul sănătății, în temeiul art. 6 alin. (1) lit. b și c și al art. 9
         alin. (2) lit. h din GDPR.
       </p>
 
       <h2>Confidențialitate și destinatari</h2>
       <p>
-        Datele medicale sunt protejate prin secret profesional și sunt accesate
-        numai de personalul implicat în îngrijirea dvs. (medic radioterapeut,
+        Datele medicale sunt protejate de secretul profesional. La ele are acces numai personalul implicat în îngrijirea dvs. (medic radioterapeut,
         fizicieni medicali, tehnicieni, personal autorizat). Comunicarea către
         medicul oncolog curant sau către autorități (CNAS, DSP, CNCAN, ANMCS) se
         face exclusiv în condițiile legii sau cu acordul dvs.
@@ -59,8 +57,7 @@ export default function Page() {
       <p>
         Toate deciziile terapeutice sunt luate de medic împreună cu echipa
         multidisciplinară, fără decizii medicale automate sau profilare. Înainte
-        de începerea tratamentului, primiți explicații complete și semnați
-        consimțământul informat prevăzut de lege.
+        de începerea tratamentului, primiți explicații complete și semnați formularul de consimțământ informat prevăzut de lege.
       </p>
 
       <h2>Drepturi și contact</h2>
