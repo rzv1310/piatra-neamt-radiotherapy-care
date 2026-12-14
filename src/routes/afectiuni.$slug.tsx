@@ -4,6 +4,20 @@ import { getCondition } from "@/site/_lib/conditions";
 import { buildMetadata, conditionPath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
 import cancerSanSchema from "@/site/_lib/cancer-san-schema.json";
+import cancerCapGatSchema from "@/site/_lib/cancer-cap-gat-schema.json";
+import cancerProstataSchema from "@/site/_lib/cancer-prostata-schema.json";
+import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
+import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schema.json";
+import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
+
+const conditionSchemas: Record<string, object> = {
+  "cancer-san": cancerSanSchema,
+  "cancer-cap-gat": cancerCapGatSchema,
+  "cancer-prostata": cancerProstataSchema,
+  "cancer-pulmonar": cancerPulmonarSchema,
+  "metastaze-oligometastatice-osoase": metastazeSchema,
+  "tumori-cerebrale": tumoriCerebraleSchema,
+};
 
 export const Route = createFileRoute("/afectiuni/$slug")({
   loader: ({ params }) => {
@@ -24,8 +38,9 @@ export const Route = createFileRoute("/afectiuni/$slug")({
         modifiedTime: item.lastReviewed,
       }),
     );
-    return item.slug === "cancer-san"
-      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(cancerSanSchema) }] }
+    const schema = conditionSchemas[item.slug];
+    return schema
+      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(schema) }] }
       : metadata;
   },
   component: Page,

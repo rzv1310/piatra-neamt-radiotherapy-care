@@ -1,0 +1,282 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale",
+      "name": "Radioterapie pentru tumori cerebrale în Piatra Neamț",
+      "description": "Radioterapie pentru tumori cerebrale și metastaze cerebrale în Piatra Neamț: radiochirurgie într-o ședință, scheme fracționate, iradierea creierului.",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#breadcrumb"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "dateModified": "2026-08-15",
+      "specialty": "https://schema.org/Oncologic",
+      "mainEntity": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition-metastaze-cerebrale"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition-metastaze-cerebrale"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        }
+      ],
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#faq"
+      }
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition",
+      "name": "Tumori cerebrale primare",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition-metastaze-cerebrale",
+      "name": "Metastaze cerebrale",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "possibleTreatment": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
+      "name": "SRS · Radiochirurgia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
+      "name": "SRT / SBRT · Radioterapia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure",
+      "name": "IMRT / VMAT",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      "name": "Radioterapie paliativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#faq",
+      "name": "Întrebări frecvente: radioterapie pentru tumori cerebrale și metastaze cerebrale",
+      "inLanguage": "ro-RO",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pot conduce mașina în timpul tratamentului?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depinde de simptomele tale, nu de radioterapie în sine: după o criză convulsivă sau când vederea este afectată, medicul neurolog stabilește dacă ai voie la volan. Oricum, îți recomand să vii însoțit, pentru că oboseala se adună pe parcurs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cât durează o ședință de radiochirurgie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stai pe masă între treizeci și șaizeci de minute, mai mult decât la o iradiere obișnuită, pentru că verificarea poziției și administrarea dozei cer timp. În schimb, totul se rezolvă într-o zi: după ședință mergi acasă și îți reiei programul obișnuit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Trebuie să opresc cortizonul sau medicația antiepileptică?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Ambele continuă în timpul iradierii, iar doza de cortizon se ajustează doar de comun acord, în funcție de edem. Adu-mi lista completă de medicamente la primul consult, inclusiv ce iei pentru tensiune, diabet sau anticoagulare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RMN-ul meu este vechi de câteva luni. Este suficient?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De regulă nu. Planificarea se face pe imagini recente, pentru că o leziune își poate schimba dimensiunea între timp, iar conturarea trebuie să fie exactă. Îți spun la consult ce investigație mai este necesară și cum o programezi rapid."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Afecțiuni",
+          "item": "https://radioterapiepiatraneamt.ro/afectiuni"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tumori cerebrale și metastaze cerebrale",
+          "item": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist în radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "programări",
+          "telephone": "+40745987084",
+          "email": "contact@radioterapiepiatraneamt.ro",
+          "availableLanguage": "ro",
+          "url": "https://radioterapiepiatraneamt.ro/contact",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "08:00:00",
+            "closes": "18:00:00"
+          }
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Programări prin WhatsApp",
+          "url": "https://wa.me/40745987084",
+          "availableLanguage": "ro"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    }
+  ]
+}

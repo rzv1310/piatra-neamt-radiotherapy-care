@@ -14,6 +14,12 @@ import dibhSchema from "@/site/_lib/dibh-schema.json";
 import igrtSchema from "@/site/_lib/igrt-schema.json";
 import conditionsSchema from "@/site/_lib/conditions-schema.json";
 import cancerSanSchema from "@/site/_lib/cancer-san-schema.json";
+import cancerCapGatSchema from "@/site/_lib/cancer-cap-gat-schema.json";
+import cancerProstataSchema from "@/site/_lib/cancer-prostata-schema.json";
+import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
+import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schema.json";
+import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
+import { getCondition } from "@/site/_lib/conditions";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -197,6 +203,30 @@ describe("Structured data", () => {
       dateModified: "2026-08-15",
     });
     expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
+  });
+
+  it.each([
+    { slug: "cancer-cap-gat", schema: cancerCapGatSchema, entities: 10 },
+    { slug: "cancer-prostata", schema: cancerProstataSchema, entities: 11 },
+    { slug: "cancer-pulmonar", schema: cancerPulmonarSchema, entities: 11 },
+    { slug: "metastaze-oligometastatice-osoase", schema: metastazeSchema, entities: 12 },
+    { slug: "tumori-cerebrale", schema: tumoriCerebraleSchema, entities: 12 },
+  ])("keeps the supplied $slug schema aligned with its page", ({ slug, schema, entities }) => {
+    const graph = schema["@graph"];
+    const item = getCondition(slug);
+    expect(item).toBeDefined();
+    expect(graph).toHaveLength(entities);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
+      url: `https://radioterapiepiatraneamt.ro/afectiuni/${slug}`,
+      dateModified: item?.lastReviewed,
+    });
+    const faq = graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity;
+    expect(faq).toHaveLength(4);
+    if (!Array.isArray(faq)) throw new Error(`Missing FAQ for ${slug}`);
+    expect(faq.map((question) => {
+      if (!("acceptedAnswer" in question)) throw new Error(`Invalid FAQ for ${slug}`);
+      return { q: question.name, a: question.acceptedAnswer.text };
+    })).toEqual(item?.faq);
   });
 
   it("is limited to routes with supplied schemas", () => {

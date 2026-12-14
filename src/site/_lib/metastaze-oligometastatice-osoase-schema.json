@@ -1,0 +1,284 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase",
+      "name": "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț",
+      "description": "Radioterapie pentru metastaze osoase și boală oligometastatică în Piatra Neamț: calmarea durerii, compresia medulară, SBRT pentru un număr mic de leziuni.",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#breadcrumb"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "dateModified": "2026-08-15",
+      "specialty": "https://schema.org/Oncologic",
+      "mainEntity": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition-boala-oligometastatica"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition-boala-oligometastatica"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+        }
+      ],
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#faq"
+      }
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
+      "name": "Metastaze osoase",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "possibleTreatment": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition-boala-oligometastatica",
+      "name": "Boală oligometastatică",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "possibleTreatment": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
+      "name": "SRT / SBRT · Radioterapia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      "name": "Radioterapie paliativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
+      "name": "SRS · Radiochirurgia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure",
+      "name": "IGRT · Radioterapie ghidată imagistic",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/igrt",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#faq",
+      "name": "Întrebări frecvente: radioterapie pentru metastaze osoase și boală oligometastatică",
+      "inLanguage": "ro-RO",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Radioterapia paliativă înseamnă că nu mai e nimic de făcut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Înseamnă că ținta tratamentului este simptomul, nu vindecarea: durerea, sângerarea, presiunea pe un nerv. Se administrează în puține ședințe, în paralel cu tratamentul sistemic, iar poți observa o ameliorare a simptomelor în activitățile de zi cu zi. Rămâi, în tot acest timp, în urmărirea medicului oncolog curant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cum aflu dacă boala mea este oligometastatică?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Din imagistica recentă, de obicei CT sau PET-CT, împreună cu evoluția bolii sub tratamentul sistemic. Contează numărul și locul leziunilor, dar și dacă tumora de origine este controlată. Discut concluzia cu medicul oncolog curant înainte de a propune un plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce fac dacă durerea se accentuează în primele zile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Este o reacție cunoscută și trecătoare, care apare la scurt timp după iradiere și ține o zi sau două. Sună-mă ca să evaluăm durerea și să stabilim dacă este nevoie de tratament. Nu este un semn că tratamentul nu funcționează."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nu pot sta întins mult timp din cauza durerii. Se poate face tratamentul?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Spune-mi din timp dacă durerea te împiedică să stai nemișcat. Discutăm împreună când să iei calmantul prescris."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Afecțiuni",
+          "item": "https://radioterapiepiatraneamt.ro/afectiuni"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Metastaze osoase și boală oligometastatică",
+          "item": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist în radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "programări",
+          "telephone": "+40745987084",
+          "email": "contact@radioterapiepiatraneamt.ro",
+          "availableLanguage": "ro",
+          "url": "https://radioterapiepiatraneamt.ro/contact",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "08:00:00",
+            "closes": "18:00:00"
+          }
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Programări prin WhatsApp",
+          "url": "https://wa.me/40745987084",
+          "availableLanguage": "ro"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    }
+  ]
+}
