@@ -7,6 +7,11 @@ import contactSchema from "@/site/_lib/contact-schema.json";
 import servicesSchema from "@/site/_lib/services-schema.json";
 import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
 import palliativeSchema from "@/site/_lib/radioterapie-paliativa-schema.json";
+import imrtVmatSchema from "@/site/_lib/imrt-vmat-schema.json";
+import srsSchema from "@/site/_lib/srs-schema.json";
+import srtSbrtSchema from "@/site/_lib/srt-sbrt-schema.json";
+import dibhSchema from "@/site/_lib/dibh-schema.json";
+import igrtSchema from "@/site/_lib/igrt-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -123,6 +128,28 @@ describe("Structured data", () => {
       name: "Radioterapie paliativă",
     });
     expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
+  });
+
+  it.each([
+    { slug: "imrt-vmat", schema: imrtVmatSchema, entities: 12, faqs: 4, conditions: 4 },
+    { slug: "srs", schema: srsSchema, entities: 10, faqs: 4, conditions: 2 },
+    { slug: "srt-sbrt", schema: srtSbrtSchema, entities: 11, faqs: 4, conditions: 3 },
+    { slug: "dibh", schema: dibhSchema, entities: 9, faqs: 4, conditions: 1 },
+    { slug: "igrt", schema: igrtSchema, entities: 11, faqs: 5, conditions: 3 },
+  ])("keeps the $slug schema aligned with the treatment models", ({ slug, schema, entities, faqs, conditions }) => {
+    const graph = schema["@graph"];
+    const url = `https://radioterapiepiatraneamt.ro/servicii/${slug}`;
+    expect(graph).toHaveLength(entities);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
+      "@id": `${url}#webpage`,
+      url,
+    });
+    expect(graph.find((entry) => entry["@type"] === "RadiationTherapy")).toMatchObject({
+      "@id": `${url}#procedure`,
+      url,
+    });
+    expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(faqs);
+    expect(graph.filter((entry) => entry["@type"] === "MedicalCondition")).toHaveLength(conditions);
   });
 
   it("is limited to the homepage, doctor, contact and treatment routes with supplied schemas", () => {

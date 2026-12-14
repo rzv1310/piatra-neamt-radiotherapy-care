@@ -5,6 +5,21 @@ import { buildMetadata, servicePath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
 import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
 import palliativeSchema from "@/site/_lib/radioterapie-paliativa-schema.json";
+import imrtVmatSchema from "@/site/_lib/imrt-vmat-schema.json";
+import srsSchema from "@/site/_lib/srs-schema.json";
+import srtSbrtSchema from "@/site/_lib/srt-sbrt-schema.json";
+import dibhSchema from "@/site/_lib/dibh-schema.json";
+import igrtSchema from "@/site/_lib/igrt-schema.json";
+
+const serviceSchemas = {
+  "radioterapie-curativa": curativeSchema,
+  "radioterapie-paliativa": palliativeSchema,
+  "imrt-vmat": imrtVmatSchema,
+  srs: srsSchema,
+  "srt-sbrt": srtSbrtSchema,
+  dibh: dibhSchema,
+  igrt: igrtSchema,
+};
 
 export const Route = createFileRoute("/servicii/$slug")({
   loader: ({ params }) => {
@@ -25,12 +40,7 @@ export const Route = createFileRoute("/servicii/$slug")({
         modifiedTime: item.lastReviewed,
       }),
     );
-    const schema =
-      item.slug === "radioterapie-curativa"
-        ? curativeSchema
-        : item.slug === "radioterapie-paliativa"
-          ? palliativeSchema
-          : undefined;
+    const schema = serviceSchemas[item.slug as keyof typeof serviceSchemas];
     if (!schema) return head;
     return {
       ...head,

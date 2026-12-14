@@ -46,3 +46,7 @@
 # Schema Radioterapie paliativă
 - [x] Adaugă exact schema trimisă în head-ul paginii /servicii/radioterapie-paliativa.
 - [x] Verifică toate cele 22 de pagini, testele și compilarea.
+
+# Schemele celorlalte cinci tratamente
+- [x] Creează schemele pentru IMRT/VMAT, SRS, SRT/SBRT, DIBH și IGRT după modelele aprobate.
+- [x] Verifică FAQ-urile, toate cele 22 de pagini, testele și compilarea.

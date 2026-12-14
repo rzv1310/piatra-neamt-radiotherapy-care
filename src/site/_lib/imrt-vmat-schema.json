@@ -1,0 +1,281 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#webpage",
+      "name": "IMRT și VMAT în Piatra Neamț · Dr. Ciobanu",
+      "headline": "IMRT / VMAT în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
+      "inLanguage": "ro-RO",
+      "dateModified": "2026-08-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#faq"
+      },
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san#condition"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure",
+      "name": "IMRT / VMAT",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "description": "Radioterapie cu intensitate modulată (IMRT/VMAT) în Piatra Neamț: doză concentrată pe tumoră, organele vecine protejate, tratament aproape de casă.",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#webpage"
+      },
+      "preparation": "Totul pornește de la CT-ul de simulare, făcut în poziția exactă în care vei fi tratat. Pe aceste imagini, Dr. Tudor Ciobanu delimitează tumora, zonele cu risc de extindere microscopică și fiecare organ care trebuie protejat, alături de investigațiile pe care le aduci. Urmează obiectivele numerice: cât primește ținta, cât are voie fiecare structură vecină. Sistemul de planificare caută soluția cea mai apropiată de ele, fizicianul medical o verifică, iar planul intră în tratament doar după controlul de calitate.",
+      "howPerformed": "Vii la ora programată, te schimbi și intri în sala de tratament. Te așezăm pe masă în poziția stabilită la simulare, cu aceleași suporturi și aceleași repere. Urmează verificarea imagistică, o rotație scurtă a aparatului pe care nu o simți în niciun fel, după care poziția mesei se ajustează dacă este nevoie. Iradierea în sine ține, de regulă, două până la cinci minute. Rămâi singur în sală, însă echipa te urmărește pe monitor și te ascultă permanent; dacă ridici mâna, fasciculul se oprește imediat.",
+      "followup": "Le urmăresc la controalele din timpul schemei, iar între ele mă poți suna. Aici proximitatea ajută mai mult decât pare: dormi în patul tău, ajungi repede la clinică dacă apare ceva neașteptat și rămâi în legătură cu medicul oncolog curant, căruia îi trimit scrisoarea medicală. Dacă ai deja un plan primit în altă parte și vrei o a doua opinie, îl analizăm împreună la consult.",
+      "adverseOutcome": [
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Urinări mai dese"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Scaune mai moi"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Uscăciunea gurii"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Usturimea la înghițit"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Tuse seacă"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Oboseală"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IMRT / VMAT",
+          "item": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#faq",
+      "name": "Întrebări frecvente despre IMRT și VMAT",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Trebuie să vin zilnic dacă locuiesc în afara orașului?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ședințele sunt de luni până vineri și durează puțin, așa că mulți pacienți din județ vin dimineața și se întorc acasă în aceeași zi. Programarea se face, pe cât posibil, la aceeași oră, ca să îți poți organiza drumul și restul zilei în jurul ei."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am început tratamentul în alt centru. Îl pot continua aici?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un tratament aflat în desfășurare nu se mută la mijloc fără o analiză atentă a dozei deja administrate și a planului inițial. La consult vedem exact ce s-a făcut până atunci, discut cu medicul care te-a îndrumat și îți spun clar ce este posibil în situația ta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce se întâmplă dacă mă mișc în timpul iradierii?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mișcările mici sunt firești și sunt acoperite de marja de siguranță a planului. Dacă simți că trebuie să te miști, tușești sau ai o senzație neplăcută, ridică mâna: echipa oprește fasciculul, intră în sală, te repoziționează și tratamentul continuă de unde a rămas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "IMRT sau VMAT înlocuiesc operația ori chimioterapia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Sunt o formă de radioterapie externă, iar locul ei în tratament se stabilește împreună cu chirurgul și cu medicul oncolog: uneori înaintea operației, alteori după, singură sau alături de tratament sistemic. Decizia ține de diagnostic și de stadiu, nu de tehnica de iradiere."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition",
+      "name": "Cancer de prostată",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat#condition",
+      "name": "Cancere de cap și gât",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-cap-gat"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition",
+      "name": "Cancer pulmonar",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san#condition",
+      "name": "Cancer de sân",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san"
+    }
+  ]
+}

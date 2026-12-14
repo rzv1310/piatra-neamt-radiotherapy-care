@@ -1,0 +1,288 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#webpage",
+      "name": "SRT și SBRT în Piatra Neamț · Dr. Ciobanu",
+      "headline": "SRT / SBRT în Piatra Neamț: radioterapie stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "inLanguage": "ro-RO",
+      "dateModified": "2026-08-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#faq"
+      },
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
+      "name": "SRT / SBRT · Radioterapia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "description": "SRT/SBRT în Piatra Neamț: doze mari în 3-5 ședințe, cu precizie milimetrică, pentru leziuni pulmonare, hepatice, prostatice sau vertebrale.",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#webpage"
+      },
+      "preparation": "Marja lăsată în jurul țintei se măsoară în milimetri, deci fiecare verigă a lanțului trebuie să fie la fel de sigură. Simularea începe cu poziția: te așezăm pe accesoriile de imobilizare alese pentru regiunea tratată - pernă vidată, suport pentru brațe sau abdomen - și le reglăm până când stai comod, fiindcă o poziție comodă este și una repetabilă. Urmează CT-ul de simulare, cu felii subțiri; la țintele care urcă și coboară cu respirația adăugăm o achiziție a întregului ciclu respirator. Pe aceste imagini, Dr. Tudor Ciobanu conturează ținta și fiecare organ din vecinătate, iar fizicianul medical construiește planul și îl verifică prin măsurători pe acceleratorul liniar. Nimic legat de poziție nu se ia pe încredere: înaintea fiecărei fracții se face o verificare imagistică pe masă, iar fasciculul pornește doar după ce abaterile coboară sub pragul din protocol.",
+      "howPerformed": "O ședință stereotaxică cere mai mult timp decât una obișnuită, însă nu pentru că iradierea ar fi mai lungă, ci pentru că verificările sunt mai multe. Timpul se duce pe așezarea în sistemul de imobilizare, pe alinierea reperelor, pe imaginea de control comparată cu planul și pe corecțiile de poziție. Iradierea propriu-zisă rămâne scurtă și nu se simte în niciun fel. Cel mai solicitant lucru pe care ți-l cerem este să stai nemișcat; dacă ai dureri, spune-mi dinainte, ca să iei un calmant la timp.",
+      "followup": "Fiindcă volumul iradiat este mic, reacțiile rămân de obicei limitate și strict locale. Oboseala moderată poate apărea la orice localizare; restul depinde de organele aflate lângă țintă. Cele mai multe se estompează de la sine în săptămânile următoare; îmi spui la fiecare vizită ce ai simțit, ca să ajustez din mers.",
+      "adverseOutcome": [
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Oboseală"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Tuse seacă"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Inflamație pulmonară locală"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Durere la nivelul coastelor"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Greață"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Poftă de mâncare scăzută"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Disconfort abdominal"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Urinări mai dese"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Iritație intestinală trecătoare"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Durere accentuată în primele zile"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SRT / SBRT · Radioterapia stereotaxică",
+          "item": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#faq",
+      "name": "Întrebări frecvente despre radioterapia stereotaxică fracționată",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ce pregătire îmi cereți înaintea ședințelor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depinde de regiune. Pentru abdomen și pelvis primești indicații legate de masă, de hidratare și de vezica urinară plină sau goală; pentru torace, doar poziția și hainele comode. Instrucțiunile primite la simulare rămân valabile la fiecare fracție."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rămân radioactiv după o ședință de SBRT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Radiația este produsă de aparat și încetează în clipa în care fasciculul se oprește. Nu emiți nimic mai departe, poți sta lângă copii și lângă femei însărcinate, iar acasă nu ai nevoie de nicio măsură specială."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce se întâmplă dacă tușesc sau mă mișc în timpul iradierii?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Echipa te vede pe monitoare tot timpul și poate opri fasciculul instantaneu. Dacă simți că trebuie să tușești sau să te miști, ridici mâna; se reia poziționarea și, la nevoie, se repetă verificarea imagistică înainte de continuare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot continua chimioterapia sau imunoterapia în timpul tratamentului?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De multe ori, da, dar depinde de schema în curs: unele tratamente sistemice se decalează cu câteva zile în jurul fracțiilor stereotaxice, altele nu necesită nicio modificare. Stabilim calendarul împreună cu medicul oncolog curant, ca cele două tratamente să se completeze."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition",
+      "name": "Cancer pulmonar",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata#condition",
+      "name": "Cancer de prostată",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-prostata"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
+      "name": "Metastaze osoase și boală oligometastatică",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+    }
+  ]
+}

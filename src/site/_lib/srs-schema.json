@@ -1,0 +1,255 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#webpage",
+      "name": "Radiochirurgie stereotaxică SRS în Piatra Neamț · Dr. Ciobanu",
+      "headline": "Radiochirurgie stereotaxică (SRS) în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "inLanguage": "ro-RO",
+      "dateModified": "2026-08-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#faq"
+      },
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
+      "name": "SRS · Radiochirurgia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "description": "SRS în Piatra Neamț: o singură ședință, fără incizie, cu doză mare și precizie milimetrică pe leziuni cerebrale sau vertebrale mici.",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#webpage"
+      },
+      "preparation": "Prima programare după decizie este simularea. Ți se face o mască personalizată dintr-un material plastic care se înmoaie în apă caldă, se mulează pe față și se întărește în câteva minute; are ochiuri largi, vezi și respiri prin ea. Masca se prinde de masă exact în același loc de fiecare dată și înlocuiește cadrele metalice fixate în craniu, folosite în trecut. Dacă suferi de claustrofobie, spune-mi dinainte - putem lucra cu o mască decupată în dreptul ochilor. Urmează CT-ul de simulare, în felii foarte subțiri, la care adăugăm un RMN recent. Fuziunea celor două seturi de imagini se verifică manual, reper cu reper, pentru că orice nepotrivire între ele s-ar traduce într-o eroare de țintire. Pe imaginile combinate, Dr. Tudor Ciobanu desenează leziunea și structurile care trebuie protejate, iar fizicianul medical calculează planul și îl controlează prin măsurători înainte de prima iradiere.",
+      "howPerformed": "Ședința se programează după ce planul este calculat și trecut prin controlul de calitate. Nu ai nevoie de internare, nu există restricții alimentare și poți veni însoțit. Îmbracă-te comod și lasă acasă bijuteriile. Vino cu lista medicamentelor pe care le iei și spune-mi dacă ai un stimulator cardiac sau alte dispozitive implantate. Te așezi pe masă în poziția de la simulare, iar masca se fixează în punctele ei. Se face verificarea imagistică direct pe masă și se compară cu imaginile de planificare. Abaterile de ordinul milimetrilor se corectează din poziționare, înainte de pornirea fasciculului. Acceleratorul liniar parcurge arcurile planificate; auzi un zumzet, dar nu simți nimic. Echipa te urmărește pe monitoare și îți vorbește prin interfon de câte ori ai nevoie.",
+      "followup": "Efectul nu se vede pe loc. Leziunea își oprește creșterea, apoi se micșorează în luni de zile, iar o malformație vasculară se închide în ani. Programul de control se fixează încă de la început: primul RMN vine de regulă la câteva luni după ședință, apoi urmează examinări periodice. O capcană cunoscută este pseudoprogresia: modificările inflamatorii din jurul zonei tratate seamănă cu o recidivă, iar deosebirea se face comparând examinări succesive. Rezultatele le discut cu tine și le transmit medicului oncolog curant, ca planul general să rămână unitar.",
+      "adverseOutcome": [
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Oboseală"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Durere de cap"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Greață"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Căderea părului pe o zonă mică"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SRS · Radiochirurgia stereotaxică",
+          "item": "https://radioterapiepiatraneamt.ro/servicii/srs"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#faq",
+      "name": "Întrebări frecvente despre radiochirurgia stereotaxică",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Trebuie să mă internez pentru radiochirurgie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. Vii dimineața, stai câteva ore în clinică și te întorci acasă în aceeași zi. Nu se face anestezie și nu ai nevoie de însoțitor pentru supraveghere ulterioară, deși cei mai mulți pacienți preferă să vină cu cineva apropiat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am claustrofobie. Voi suporta masca de imobilizare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spune-mi de la consult. Masca are ochiuri largi prin care vezi și respiri, iar zona ochilor poate fi decupată. Probăm masca înainte de simulare, ca să știi senzația, iar la nevoie discut cu medicul curant despre un anxiolitic ușor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Se poate repeta radiochirurgia dacă apar leziuni noi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adesea da. Fiindcă restul creierului a fost cruțat de doză, o leziune apărută ulterior poate fi tratată la rândul ei. Fiecare reluare se cântărește separat, în funcție de zonele iradiate anterior și de evoluția bolii din restul corpului."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot face SRS în Piatra Neamț sau trebuie să merg în alt oraș?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tehnica se realizează aici, în Piatra Neamț, astfel încât pacienții din județul Neamț și din împrejurimi să nu fie nevoiți să călătorească. Îți evaluez dosarul și îți ofer, dacă dorești, o a doua opinie asupra indicației primite în altă parte."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition",
+      "name": "Tumori cerebrale și metastaze cerebrale",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
+      "name": "Metastaze osoase și boală oligometastatică",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+    }
+  ]
+}
