@@ -36,7 +36,7 @@ export function Locatie() {
           ))}
         </dl>
         <a
-          href={clinic.maps.short}
+          href={clinic.maps.address}
           target="_blank"
           rel="noreferrer"
           className="group mt-6 inline-flex min-h-12 items-center gap-2 rounded-[9px] bg-teal-deep px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-ink"
