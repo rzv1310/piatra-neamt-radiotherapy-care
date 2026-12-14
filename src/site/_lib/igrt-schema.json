@@ -45,13 +45,13 @@
       "name": "IGRT · Radioterapie ghidată imagistic",
       "url": "https://radioterapiepiatraneamt.ro/servicii/igrt",
       "relevantSpecialty": "https://schema.org/Oncologic",
-      "description": "IGRT în Piatra Neamț: verificare imagistică CBCT înaintea fiecărei ședințe, corecții milimetrice ale poziției și marje de siguranță mai mici.",
+      "description": "IGRT în Piatra Neamț - verificarea imagistică a poziției înainte de iradiere și corectarea abaterilor în funcție de planul de tratament.",
       "mainEntityOfPage": {
         "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#webpage"
       },
       "preparation": "Da, și contează: respectă indicațiile primite la simulare privind vezica, alimentația sau hidratarea, vino îmbrăcat comod și așază-te relaxat pe masă. Cu cât poziția ta seamănă mai mult cu cea din ziua planificării, cu atât corecțiile sunt mai mici.",
       "howPerformed": "CBCT-ul se obține chiar cu acceleratorul liniar: brațul face o rotație lentă în jurul tău, sub un minut, iar din proiecțiile înregistrate se reconstruiește un volum tridimensional al regiunii tratate. Programul suprapune acest volum peste CT-ul de simulare, cam așa cum ai potrivi două fotografii ale aceleiași încăperi, și calculează diferența. Uneori potrivirea se face pe reperele osoase, alteori direct pe organul-țintă sau pe markerii implantați înainte de tratament. Diferența măsurată se traduce într-o deplasare a mesei: câțiva milimetri lateral, în sus sau spre cap. Uneori, bărbia este puțin mai ridicată sau bazinul este ușor rotit. Putem corecta și aceste diferențe de poziție. Tehnicianul confirmă potrivirea înainte de ajustare, iar când abaterea depășește pragul din protocol, decizia revine medicului. Milimetrii contează pentru că, într-un plan modulat, doza scade abrupt exact la granița dintre tumoră și organul protejat.",
-      "followup": "Imaginile nu se șterg după ședință. Rămân în dosarul tău și sunt revăzute periodic de Dr. Tudor Ciobanu împreună cu fizicianul medical. Dacă abaterile se repetă în aceeași direcție, caut cauza, de la un accesoriu de imobilizare până la pregătirea dinaintea ședinței. Dacă anatomia s-a schimbat semnificativ, putem decide să repetăm simularea și să actualizăm planul, pentru ca dozele din jur să rămână în limitele stabilite la început. Pentru pacienții din județul Neamț și din împrejurimi, întregul parcurs se desfășoară aproape de casă, iar concluziile ajung, la final, la medicul oncolog curant. Dacă ai deja un plan făcut în alt centru și vrei o a doua opinie, îl putem analiza împreună, inclusiv partea de verificare imagistică prevăzută în el."
+      "followup": "Medicul radioterapeut și fizicianul medical revăd periodic imaginile de control. Dacă apar abateri repetate sau modificări anatomice semnificative, echipa reevaluează planul de tratament."
     },
     {
       "@type": [

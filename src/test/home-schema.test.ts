@@ -134,7 +134,6 @@ describe("Structured data", () => {
     { slug: "imrt-vmat", schema: imrtVmatSchema, entities: 12, faqs: 4, conditions: 4 },
     { slug: "srs", schema: srsSchema, entities: 10, faqs: 4, conditions: 2 },
     { slug: "srt-sbrt", schema: srtSbrtSchema, entities: 11, faqs: 4, conditions: 3 },
-    { slug: "igrt", schema: igrtSchema, entities: 11, faqs: 5, conditions: 3 },
   ])("keeps the $slug schema aligned with the treatment models", ({ slug, schema, entities, faqs, conditions }) => {
     const graph = schema["@graph"];
     const url = `https://radioterapiepiatraneamt.ro/servicii/${slug}`;
@@ -149,6 +148,16 @@ describe("Structured data", () => {
     });
     expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(faqs);
     expect(graph.filter((entry) => entry["@type"] === "MedicalCondition")).toHaveLength(conditions);
+  });
+
+  it("keeps the owner-provided IGRT schema", () => {
+    const graph = igrtSchema["@graph"];
+    const url = "https://radioterapiepiatraneamt.ro/servicii/igrt";
+    expect(graph).toHaveLength(11);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({ "@id": `${url}#webpage` });
+    expect(graph.find((entry) => entry["@type"] === "RadiationTherapy")).toMatchObject({ "@id": `${url}#procedure` });
+    expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(5);
+    expect(graph.filter((entry) => entry["@type"] === "MedicalCondition")).toHaveLength(3);
   });
 
   it("keeps the owner-provided DIBH schema", () => {
