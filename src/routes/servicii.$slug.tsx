@@ -4,6 +4,7 @@ import { getService } from "@/site/_lib/services";
 import { buildMetadata, servicePath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
 import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
+import palliativeSchema from "@/site/_lib/radioterapie-paliativa-schema.json";
 
 export const Route = createFileRoute("/servicii/$slug")({
   loader: ({ params }) => {
@@ -24,10 +25,16 @@ export const Route = createFileRoute("/servicii/$slug")({
         modifiedTime: item.lastReviewed,
       }),
     );
-    if (item.slug !== "radioterapie-curativa") return head;
+    const schema =
+      item.slug === "radioterapie-curativa"
+        ? curativeSchema
+        : item.slug === "radioterapie-paliativa"
+          ? palliativeSchema
+          : undefined;
+    if (!schema) return head;
     return {
       ...head,
-      scripts: [{ type: "application/ld+json", children: JSON.stringify(curativeSchema) }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify(schema) }],
     };
   },
   component: Page,

@@ -6,6 +6,7 @@ import doctorSchema from "@/site/_lib/doctor-schema.json";
 import contactSchema from "@/site/_lib/contact-schema.json";
 import servicesSchema from "@/site/_lib/services-schema.json";
 import curativeSchema from "@/site/_lib/radioterapie-curativa-schema.json";
+import palliativeSchema from "@/site/_lib/radioterapie-paliativa-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -110,7 +111,21 @@ describe("Structured data", () => {
     expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
   });
 
-  it("is limited to the homepage, doctor, contact, services and curative radiotherapy routes", () => {
+  it("keeps the palliative radiotherapy page schema the owner provided", () => {
+    const graph = palliativeSchema["@graph"];
+    expect(graph).toHaveLength(11);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#webpage",
+      url: "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+    });
+    expect(graph.find((entry) => entry["@type"] === "RadiationTherapy")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      name: "Radioterapie paliativă",
+    });
+    expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
+  });
+
+  it("is limited to the homepage, doctor, contact and treatment routes with supplied schemas", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
       .filter((f) => readFileSync(f, "utf8").includes("ld+json"))

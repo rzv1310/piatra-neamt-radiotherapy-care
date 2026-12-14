@@ -1,0 +1,272 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#webpage",
+      "name": "Radioterapie paliativă în Piatra Neamț · Dr. Ciobanu",
+      "headline": "Radioterapie paliativă în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "inLanguage": "ro-RO",
+      "dateModified": "2026-08-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#faq"
+      },
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      "name": "Radioterapie paliativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "description": "Radioterapia paliativă urmărește ameliorarea simptomelor provocate de tumori, cum ar fi durerea din metastazele osoase, sângerările sau dificultățile de respirație cauzate de compresie.",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#webpage"
+      },
+      "preparation": "La consultație, medicul evaluează simptomele, tratamentele în curs și nevoile de sprijin pentru poziționare. Calendarul ședințelor se stabilește împreună cu medicul oncolog curant.",
+      "howPerformed": "După verificarea imagistică a poziției, echipa administrează iradierea în zona stabilită. Tratamentul poate include o singură ședință sau mai multe, în funcție de situația clinică.",
+      "followup": "Pacientul și medicul urmăresc evoluția simptomelor, a mobilității, a somnului și a necesarului de analgezice. La finalul tratamentului discută semnele care necesită o reevaluare mai devreme.",
+      "adverseOutcome": [
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Intensificarea temporară a durerii"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Greață"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Iritația gâtului"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Înroșirea pielii"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Somnolență"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Căderea părului în zona iradiată"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Radioterapie paliativă",
+          "item": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#faq",
+      "name": "Întrebări frecvente despre radioterapia paliativă",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Trebuie să merg într-un centru îndepărtat pentru o schemă paliativă?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nu. O schemă paliativă folosește aceleași principii și aceeași verificare imagistică a poziției, indiferent de oraș. Pentru tine, diferența o face distanța: o ședință la Piatra Neamț înseamnă o dimineață, nu o zi întreagă de drum. Planul și documentele le trimit medicului tău oncolog, oriunde se află acesta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot primi radioterapie paliativă dacă sunt slăbit și mă deplasez greu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De cele mai multe ori, da - tocmai pentru astfel de situații există schemele foarte scurte. Contează să poți sta întins câteva minute. Restul îl adaptăm noi, de la poziție și sprijin până la ora programării. Dacă vii în scaun rulant sau cu targa, spune-mi dinainte, ca să pregătim ședința."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cum îmi dau seama că tratamentul a funcționat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "După repere pe care le observi tu, nu după o imagine: doza de analgezic pe care o iei, distanța pe care o poți merge, orele de somn, sângerarea care nu se mai repetă. Îți recomand să notezi aceste lucruri înainte de prima ședință, ca să ai cu ce compara peste câteva săptămâni."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot face iradierea în timp ce urmez chimioterapie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da, însă nu orice combinație se administrează în aceleași zile. Unele citostatice și terapii țintite cer o pauză scurtă înainte și după iradiere, în vreme ce hormonoterapia continuă de regulă neschimbată. Adu la consult lista completă a medicamentelor și fixăm calendarul cu oncologul care ți le prescrie."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar#condition",
+      "name": "Cancer pulmonar",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-pulmonar"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale#condition",
+      "name": "Tumori cerebrale și metastaze cerebrale",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/tumori-cerebrale"
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase#condition",
+      "name": "Metastaze osoase și boală oligometastatică",
+      "url": "https://radioterapiepiatraneamt.ro/afectiuni/metastaze-oligometastatice-osoase"
+    }
+  ]
+}
