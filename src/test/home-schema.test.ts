@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import homeSchema from "@/site/_lib/home-schema.json";
 import doctorSchema from "@/site/_lib/doctor-schema.json";
+import contactSchema from "@/site/_lib/contact-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -53,10 +54,24 @@ describe("Structured data", () => {
     }
   });
 
-  it("is limited to the homepage and doctor page routes", () => {
+  it("keeps the contact page schema the owner provided", () => {
+    const graph = contactSchema["@graph"];
+    expect(graph).toHaveLength(5);
+    expect(graph.find((entry) => entry["@type"] === "ContactPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/contact#webpage",
+      url: "https://radioterapiepiatraneamt.ro/contact",
+    });
+    expect(graph.find((entry) => entry["@type"] === "MedicalClinic")).toMatchObject({
+      telephone: "+40745987084",
+      email: "contact@radioterapiepiatraneamt.ro",
+      hasMap: "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+    });
+  });
+
+  it("is limited to the homepage, doctor and contact page routes", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
       .filter((f) => readFileSync(f, "utf8").includes("ld+json"));
-    expect(withSchema).toEqual(["src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx"]);
+    expect(withSchema).toEqual(["src/routes/contact.tsx", "src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx"]);
   });
 });
