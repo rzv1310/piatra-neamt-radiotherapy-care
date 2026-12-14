@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import homeSchema from "@/site/_lib/home-schema.json";
+import doctorSchema from "@/site/_lib/doctor-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -23,6 +24,24 @@ describe("Structured data", () => {
     expect(graph.find((e) => e["@type"] === "FAQPage")?.mainEntity).toHaveLength(6);
   });
 
+  it("keeps the doctor page schema the owner provided", () => {
+    const graph = doctorSchema["@graph"];
+    expect(graph).toHaveLength(13);
+    expect(graph.find((e) => e["@type"] === "ProfilePage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu#webpage",
+      url: "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+    });
+    const physician = graph.find(
+      (e) => Array.isArray(e["@type"]) && e["@type"].includes("IndividualPhysician"),
+    );
+    expect(physician).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      name: "Dr. Tudor Ciobanu",
+      telephone: "+40745987084",
+      medicalSpecialty: "https://schema.org/Oncologic",
+    });
+  });
+
   it.each([
     ["medicalSpecialty", 2],
     ["relevantSpecialty", 7],
@@ -34,10 +53,10 @@ describe("Structured data", () => {
     }
   });
 
-  it("is the only schema in the site, added on the homepage route", () => {
+  it("is limited to the homepage and doctor page routes", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
       .filter((f) => readFileSync(f, "utf8").includes("ld+json"));
-    expect(withSchema).toEqual(["src/routes/index.tsx"]);
+    expect(withSchema).toEqual(["src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx"]);
   });
 });
