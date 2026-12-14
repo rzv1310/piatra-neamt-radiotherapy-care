@@ -1,8 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { JsonLd } from "@/site/_components/seo/JsonLd";
 import { ServicePage } from "@/site/_components/templates/ServicePage";
 import { getService } from "@/site/_lib/services";
-import { buildMetadata, servicePath, jsonLdService } from "@/site/_lib/site";
+import { buildMetadata, servicePath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
 
 export const Route = createFileRoute("/servicii/$slug")({
@@ -32,7 +31,6 @@ function Page() {
   const { slug } = Route.useLoaderData();
   return (
     <>
-      <JsonLd data={jsonLdService(slug)} />
       <ServicePage slug={slug} />
     </>
   );

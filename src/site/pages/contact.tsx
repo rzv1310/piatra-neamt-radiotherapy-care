@@ -4,10 +4,9 @@ import { ContactForm } from "../_components/sections/ContactForm";
 import { FadeIn } from "../_components/ui/motion/FadeIn";
 import { Stagger, StaggerItem } from "../_components/ui/motion/Stagger";
 import { Eyebrow } from "../_components/ui/Section";
-import { JsonLd } from "../_components/seo/JsonLd";
 import { Breadcrumbs } from "../_components/ui/Breadcrumbs";
 import { clinic } from "../_lib/clinic";
-import { buildMetadata, jsonLdContact } from "../_lib/site";
+import { buildMetadata } from "../_lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: { absolute: "Contact & programare · Radioterapie Piatra Neamț" },
@@ -27,7 +26,6 @@ const info: Array<[string, string, string | null]> = [
 export default function ContactPage() {
   return (
     <Plate tone="page">
-      <JsonLd data={jsonLdContact()} />
       <div className="relative mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <FadeIn>
           <Breadcrumbs

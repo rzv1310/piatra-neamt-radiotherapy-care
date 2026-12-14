@@ -1,9 +1,8 @@
 import type { Metadata } from "../next";
-import { JsonLd } from "../_components/seo/JsonLd";
 import { HubPage } from "../_components/templates/HubPage";
 import { conditions } from "../_lib/conditions";
 import { services } from "../_lib/services";
-import { buildMetadata, conditionPath, jsonLdHub } from "../_lib/site";
+import { buildMetadata, conditionPath } from "../_lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: { absolute: "Afecțiuni tratate cu radioterapie · Piatra Neamț" },
@@ -22,7 +21,6 @@ export const metadata: Metadata = buildMetadata({
 export default function AfectiuniHub() {
   return (
     <>
-      <JsonLd data={jsonLdHub("afectiuni")} />
       <HubPage
         breadcrumb={[{ href: "/", label: "Acasă" }, { label: "Afecțiuni" }]}
         eyebrow={`${conditions.length} grupe de afecțiuni`}

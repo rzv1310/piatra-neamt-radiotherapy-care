@@ -1,0 +1,347 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie oncologică în Piatra Neamț cu Dr. Tudor Ciobanu",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "about": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/#physician"
+        }
+      ],
+      "primaryImageOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/#primaryimage"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/#faq"
+      },
+      "mentions": [
+        {
+          "@type": "MedicalDevice",
+          "name": "Accelerator liniar Elekta Versa HD",
+          "url": "https://www.elekta.com/products/radiation-therapy/versa-hd/"
+        },
+        {
+          "@type": "MedicalDevice",
+          "name": "CT de simulare"
+        },
+        {
+          "@type": "MedicalDevice",
+          "name": "Masă robotizată de poziționare"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/#webpage"
+      },
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      },
+      "image": {
+        "@id": "https://radioterapiepiatraneamt.ro/#primaryimage"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328203,
+        "longitude": 26.3999628
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "givenName": "Tudor",
+      "familyName": "Ciobanu",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Medic specialist radioterapie",
+      "medicalSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      },
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "mainEntityOfPage": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "image": {
+        "@id": "https://radioterapiepiatraneamt.ro/#portrait"
+      },
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "knowsLanguage": [
+        "ro",
+        "en"
+      ],
+      "knowsAbout": [
+        "Radioterapie oncologică",
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+        }
+      ],
+      "sameAs": [
+        "https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/",
+        "https://www.facebook.com/tudor.ciobanu.3",
+        "https://www.instagram.com/dr.tudor.ciobanu/",
+        "https://www.linkedin.com/in/tudor-ciobanu-39830010a/"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://radioterapiepiatraneamt.ro/#primaryimage",
+      "url": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "caption": "Dr. Tudor Ciobanu în cabinetul de radioterapie din Piatra Neamț"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://radioterapiepiatraneamt.ro/#portrait",
+      "url": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp",
+      "caption": "Dr. Tudor Ciobanu, medic specialist radioterapie în Piatra Neamț"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure",
+      "name": "Radioterapie curativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      "name": "Radioterapie paliativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure",
+      "name": "IMRT / VMAT",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
+      "name": "SRS · Radiochirurgia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
+      "name": "SRT / SBRT · Radioterapia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure",
+      "name": "DIBH · Tehnica retenției inspiratorii profunde",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/dibh",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure",
+      "name": "IGRT · Radioterapie ghidată imagistic",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/igrt",
+      "relevantSpecialty": {
+        "@id": "https://schema.org/Oncologic"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/#faq",
+      "url": "https://radioterapiepiatraneamt.ro/#intrebari",
+      "name": "Întrebări frecvente despre radioterapie",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Se simte ceva în timpul iradierii?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Iradierea în sine nu doare. Poți auzi aparatul în timp ce se rotește. Pe parcursul tratamentului pot apărea oboseală sau reacții în zona tratată. La fiecare vizită discutăm despre cum te simți și ce putem face pentru a ameliora simptomele."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cât durează un tratament complet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depinde de diagnostic și de scopul tratamentului: de la o singură ședință, în unele situații paliative, la 3 - 5 ședințe în tehnicile stereotaxice și până la 6 - 7 săptămâni în schemele curative clasice. Schema exactă ți-o explic la consult."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce documente aduc la primul consult?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buletinul, biletul de trimitere, rezultatul biopsiei și investigațiile imagistice pe care le ai (CT, RMN, PET-CT), scrisorile medicale și lista tratamentelor pe care le iei. Dacă lipsește ceva, îți spun la telefon ce mai e nevoie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Trebuie să mă internez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "În mod obișnuit nu. Radioterapia se face ambulatoriu: vii, se face ședința și pleci acasă în aceeași zi. Internarea intervine doar dacă starea generală sau un alt tratament o cer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot veni pentru o a doua opinie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Poți veni cu documentele medicale și cu recomandarea primită în altă parte, iar Dr. Tudor Ciobanu îți explică ce opțiuni există, ce presupune fiecare și de ce se propune o variantă sau alta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vin din alt oraș din județ. Cum se organizează deplasările?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivim ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor."
+          }
+        }
+      ]
+    }
+  ]
+}

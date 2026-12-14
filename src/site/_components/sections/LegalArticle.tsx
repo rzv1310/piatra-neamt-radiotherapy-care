@@ -1,6 +1,4 @@
-import { jsonLdLegal } from "../../_lib/site";
 import { Plate } from "../layout/Plate";
-import { JsonLd } from "../seo/JsonLd";
 import { Breadcrumbs } from "../ui/Breadcrumbs";
 import { FadeIn } from "../ui/motion/FadeIn";
 
@@ -17,7 +15,6 @@ export function LegalArticle({
 }) {
   return (
     <Plate tone="page">
-      <JsonLd data={jsonLdLegal(path, title)} />
       <article className="relative mx-auto w-full max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
         <FadeIn>
           <Breadcrumbs

@@ -1,8 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { JsonLd } from "@/site/_components/seo/JsonLd";
 import { ConditionPage } from "@/site/_components/templates/ConditionPage";
 import { getCondition } from "@/site/_lib/conditions";
-import { buildMetadata, conditionPath, jsonLdCondition } from "@/site/_lib/site";
+import { buildMetadata, conditionPath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
 
 export const Route = createFileRoute("/afectiuni/$slug")({
@@ -32,7 +31,6 @@ function Page() {
   const { slug } = Route.useLoaderData();
   return (
     <>
-      <JsonLd data={jsonLdCondition(slug)} />
       <ConditionPage slug={slug} />
     </>
   );

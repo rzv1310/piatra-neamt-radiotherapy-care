@@ -10,8 +10,7 @@ import { Pregatire } from "../_components/sections/Pregatire";
 import { Proces } from "../_components/sections/Proces";
 import { Servicii } from "../_components/sections/Servicii";
 import { services } from "../_lib/services";
-import { JsonLd } from "../_components/seo/JsonLd";
-import { buildMetadata, jsonLdHomeFaq, site } from "../_lib/site";
+import { buildMetadata, site } from "../_lib/site";
 
 export const metadata: Metadata = {
   ...buildMetadata({
@@ -32,7 +31,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <JsonLd data={jsonLdHomeFaq()} />
       <Plate tone="photo">
         <Hero />
       </Plate>

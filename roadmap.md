@@ -30,3 +30,7 @@
 - [x] Actualizează numele și URL-ul clinicii în schema, păstrând profilul medicului și caseta Amethyst.
 - [x] Elimină linkul Amethyst din footer, llms.txt și comentariile sursei.
 - [x] Verifică schema, casetele și footerul pe telefon și desktop, testele și compilarea.
+
+# Schema nouă
+- [x] Șterge schema veche de pe toate paginile și adaugă în head-ul homepage-ului schema trimisă.
+- [x] Verifică toate paginile din sitemap și testele.

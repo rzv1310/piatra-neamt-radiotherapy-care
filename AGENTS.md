@@ -38,7 +38,6 @@ use the editor.
 - Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Why: the user wants no AI-looking typography.
 - Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.
 - Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.
-- Address text links use `clinic.maps.address`; telephone and email text use the contact fields with tel/mailto. Keep schema values plain and links outside buttons. Why: consistent clickable contact details without invalid nested controls.
-- MedicalClinic and Physician JSON-LD use `clinic.maps.address` for `hasMap`. Why: structured data must match the map linked from the practice address.
-- Keep training and clinical hospital names and URLs in `doctor.credentials`, reused by credential cards and physician JSON-LD. Why: visible institution links and structured data must agree without implying an employment status.
-- Keep the MedicalClinic identity in `clinic.hostClinic` separate from the doctor's clinical activity card and profile links. Why: the practice schema and retained external physician affiliations have distinct identities.
+- Address text links use `clinic.maps.address`; telephone and email text use the contact fields with tel/mailto. Keep links outside buttons. Why: consistent clickable contact details without invalid nested controls.
+- The only JSON-LD is the fixed, owner-provided graph in `src/site/_lib/home-schema.json`, emitted in the homepage `head()`; no other page has schema and nothing generates it from site data. Update that file by hand when contact details or FAQ text change. `src/test/home-schema.test.ts` enforces it. Why: the user replaced all generated schema with their own.
+- Keep training and clinical hospital names and URLs in `doctor.credentials`, reused by the credential cards. Why: one source for visible institution links.

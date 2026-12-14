@@ -2,7 +2,6 @@ import { Pieces } from "../_components/sections/ArticleBody";
 import { linkify } from "../_lib/autolink";
 import type { Metadata } from "../next";
 import Image from "../next/image";
-import { JsonLd } from "../_components/seo/JsonLd";
 import { Plate } from "../_components/layout/Plate";
 import { ContactCta } from "../_components/sections/ContactCta";
 import { LinkSection } from "../_components/sections/LinkSection";
@@ -22,7 +21,6 @@ import { services } from "../_lib/services";
 import {
   buildMetadata,
   conditionPath,
-  jsonLdPhysicianPage,
   servicePath,
 } from "../_lib/site";
 
@@ -79,7 +77,6 @@ export default function DoctorPage() {
 
   return (
     <>
-      <JsonLd data={jsonLdPhysicianPage()} />
 
       <Plate tone="page" fill={false}>
         <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:items-center lg:gap-16">

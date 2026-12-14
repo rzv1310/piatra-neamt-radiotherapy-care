@@ -21,8 +21,7 @@ import { Plate } from "../site/_components/layout/Plate";
 import { ScrollToTop } from "../site/_components/layout/ScrollToTop";
 import { StackController } from "../site/_components/layout/StackController";
 import { ScrollProgress } from "../site/_components/ui/motion/ScrollProgress";
-import { JsonLd } from "../site/_components/seo/JsonLd";
-import { jsonLdSite, site } from "../site/_lib/site";
+import { site } from "../site/_lib/site";
 
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
@@ -131,7 +130,6 @@ function RootComponent() {
       >
         Sari la conținut
       </a>
-      <JsonLd data={jsonLdSite()} />
       <ScrollToTop />
       <StackController />
       <HashScroll />

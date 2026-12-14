@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sitemapEntries, jsonLdSite } from "@/site/_lib/site";
+import { sitemapEntries } from "@/site/_lib/site";
 import { services } from "@/site/_lib/services";
 import { conditions } from "@/site/_lib/conditions";
 
@@ -19,8 +19,5 @@ describe("Sitemap content dates", () => {
         expect(entries.find((e) => e.path === `/${prefix}/${item.slug}`)?.lastModified).toBe(item.lastReviewed);
       }
     }
-  });
-  it("retains the verified physician profile in structured data", () => {
-    expect(JSON.stringify(jsonLdSite())).toContain("https://amethyst-radiotherapy.ro/doctor/dr-tudor-ciobanu/");
   });
 });
