@@ -207,7 +207,7 @@ function clinicSchema() {
       longitude: clinic.coords.lon,
     },
     medicalSpecialty: SPECIALTY,
-    hasMap: clinic.maps.short,
+    hasMap: clinic.maps.address,
     areaServed: [
       { "@type": "City", name: clinic.locality },
       { "@type": "AdministrativeArea", name: `Județul ${clinic.county}` },
@@ -252,6 +252,7 @@ function physicianSchema() {
       availableLanguage: ["ro"],
     },
     address: postalAddress(),
+    hasMap: clinic.maps.address,
     areaServed: [
       { "@type": "City", name: clinic.locality },
       { "@type": "AdministrativeArea", name: `Județul ${clinic.county}` },

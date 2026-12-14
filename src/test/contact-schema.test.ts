@@ -1,0 +1,30 @@
+import { describe, expect, it } from "vitest";
+import { jsonLdSite } from "@/site/_lib/site";
+
+describe("Practice contact structured data", () => {
+  const graph = jsonLdSite()["@graph"];
+
+  it.each(["MedicalClinic", "Physician"])("uses the requested address map for %s", (type) => {
+    expect(graph.find((entity) => entity["@type"] === type)).toMatchObject({
+      hasMap: "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Strada Ion Ionescu de la Brad 31H, cabinet nr. 1",
+        postalCode: "610209",
+        addressLocality: "Piatra Neamț",
+      },
+    });
+  });
+
+  it("keeps the physician phone and email as plain contact values", () => {
+    expect(graph.find((entity) => entity["@type"] === "Physician")).toMatchObject({
+      telephone: "+40 745 987 084",
+      email: "contact@radioterapiepiatraneamt.ro",
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+40 745 987 084",
+        email: "contact@radioterapiepiatraneamt.ro",
+      },
+    });
+  });
+});

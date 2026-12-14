@@ -12,3 +12,7 @@
 # Linkuri pentru datele de contact
 - [x] Adaugă linkuri pe adresă, telefon și email în toate textele, păstrând linkurile existente.
 - [x] Verifică cele 22 de pagini, afișarea pe telefon și desktop și consimțământul hărții.
+
+# Datele de contact în schema
+- [x] Folosește linkul comun al adresei în schema clinicii și medicului, păstrând valorile simple pentru datele de contact.
+- [x] Verifică testele, compilarea și JSON-LD din homepage, pagina medicului și Contact.

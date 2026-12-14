@@ -39,3 +39,4 @@ use the editor.
 - Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.
 - Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.
 - Address text links use `clinic.maps.address`; telephone and email text use the contact fields with tel/mailto. Keep schema values plain and links outside buttons. Why: consistent clickable contact details without invalid nested controls.
+- MedicalClinic and Physician JSON-LD use `clinic.maps.address` for `hasMap`. Why: structured data must match the map linked from the practice address.
