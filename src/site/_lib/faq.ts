@@ -28,6 +28,6 @@ export const faqs: FaqEntry[] = [
   },
   {
     q: "Vin din alt oraș din județ. Cum se organizează deplasările?",
-    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivesc ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor.",
+    a: "Ședințele sunt zilnice, de luni până vineri, și durează câteva minute fiecare. Pentru pacienții din Roman, Târgu Neamț sau Bicaz încercăm să potrivim ora ședinței cu mijloacele de transport, ca drumul să fie cât mai ușor.",
   },
 ];
