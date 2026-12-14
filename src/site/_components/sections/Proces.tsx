@@ -74,7 +74,7 @@ export function Proces() {
                 rel="nofollow noopener noreferrer"
                 className="underline underline-offset-2 hover:text-paper"
               >
-                accelerator {clinic.equipment.accelerator}
+                accelerator liniar {clinic.equipment.accelerator}
               </a>
               , cu verificare imagistică înaintea
               fiecărei ședințe. Tehnologia rămâne însă doar instrumentul: planul
