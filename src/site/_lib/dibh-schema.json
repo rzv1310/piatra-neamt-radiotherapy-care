@@ -34,7 +34,7 @@
       ]
     },
     {
-      "@type": "RadiationTherapy",
+      "@type": "MedicalProcedure",
       "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure",
       "name": "DIBH · Tehnica retenției inspiratorii profunde",
       "url": "https://radioterapiepiatraneamt.ro/servicii/dibh",
@@ -44,18 +44,7 @@
         "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#webpage"
       },
       "preparation": "Nu ai nevoie de o capacitate pulmonară ieșită din comun, ci de un inspir constant, la fel de fiecare dată. Îl exersăm împreună înaintea CT-ului de simulare, fără grabă și fără cronometru la primele încercări. Cu cât exersezi mai mult acum, cu atât poziția va fi mai ușor de reprodus la fiecare ședință. Așa arată antrenamentul pe care ți-l propun: Întinde-te pe spate și ridică brațele peste cap, exact ca pe masa de tratament. Inspiră lent pe nas, până simți pieptul plin, dar fără să forțezi la maximum. Ține aerul cu umerii relaxați, vreo douăzeci de secunde, numărând în gând. Expiră liniștit, respiră normal o jumătate de minut, apoi reia. Repetă seria de câteva ori pe zi, până când manevra devine un reflex.",
-      "howPerformed": "Nimic nu se lasă pe seama memoriei sau a intuiției. Un sistem de monitorizare a respirației urmărește poziția toracelui și o compară cu cea înregistrată la simulare, iar aparatul de tratament este legat de el printr-un prag: fasciculul pornește doar cât timp te afli în fereastra stabilită și se oprește de la sine în clipa în care ieși din ea. Nu contează dacă motivul este expirul, o tuse sau o mișcare involuntară - iradierea se întrerupe automat, fără urmări. Înainte de reprize se face verificarea imagistică obișnuită, iar echipa îți spune prin interfon când să inspiri, când să îți ții respirația și când poți respira normal.",
-      "followup": "Radioterapia sânului este un tratament urmat, cel mai adesea, de mulți ani de viață. Tocmai de aceea privesc dincolo de săptămânile de acum: efectele asupra inimii nu se manifestă imediat, ci după un deceniu sau mai mult, iar riscul urmează doza primită de cord - cu cât rămâne mai mică, cu atât mai bine. În comparație cu o ședință în respirație liberă, doza de radiații primită de inimă scade cu până la 63%, iar arterele coronare din vecinătate primesc, la rândul lor, mai puțin. Scrisorile medicale și rezultatele controalelor ajung la medicul oncolog curant, ca urmărirea de după tratament să rămână coerentă.",
-      "adverseOutcome": [
-        {
-          "@type": "MedicalSignOrSymptom",
-          "name": "Oboseală"
-        },
-        {
-          "@type": "MedicalSignOrSymptom",
-          "name": "Reacții ale pielii"
-        }
-      ]
+      "howPerformed": "Nimic nu se lasă pe seama memoriei sau a intuiției. Un sistem de monitorizare a respirației urmărește poziția toracelui și o compară cu cea înregistrată la simulare, iar aparatul de tratament este legat de el printr-un prag: fasciculul pornește doar cât timp te afli în fereastra stabilită și se oprește de la sine în clipa în care ieși din ea. Nu contează dacă motivul este expirul, o tuse sau o mișcare involuntară - iradierea se întrerupe automat, fără urmări. Înainte de reprize se face verificarea imagistică obișnuită, iar echipa îți spune prin interfon când să inspiri, când să îți ții respirația și când poți respira normal."
     },
     {
       "@type": [
