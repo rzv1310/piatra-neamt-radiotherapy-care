@@ -35,7 +35,7 @@ use the editor.
 - tsconfig has noUncheckedIndexedAccess, noPropertyAccessFromIndexSignature and exactOptionalPropertyTypes off. Why: the ported code was written without them.
 - The contact form posts to `/__forms.html` (Netlify Forms) on purpose; the user chose to keep it. Why: the site is meant to be hosted on Netlify.
 - Sitemap review dates come only from page-specific content metadata; run `bun scripts/update-sitemap.ts` to synchronize dates in the existing public XML. Why: generic site dates do not establish a page review date.
-- Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Why: the user wants no AI-looking typography.
+- Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Ranges have no spaces ("3-5 ședințe", "08:00-18:00"). Why: the user wants no AI-looking typography.
 - Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.
 - Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.
 - Address text links use `clinic.maps.address`; telephone and email text use the contact fields with tel/mailto. Keep links outside buttons. Why: consistent clickable contact details without invalid nested controls.

@@ -31,7 +31,7 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Tumori mici, pacienți inoperabili: SBRT ca alternativă",
       body: [
-        "Pentru o leziune de mici dimensiuni, fără afectarea ganglionilor limfatici, chirurgia rămâne varianta preferată. Dacă plămânul nu mai are rezerva necesară, dacă există boli de inimă asociate sau dacă refuzi intervenția, radioterapia stereotaxică poate avea același scop curativ. Concentrăm o doză mare de radiații asupra leziunii, de obicei în 3 - 5 ședințe, la intervale de una sau două zile. Leziunile așezate lângă bronhiile mari, lângă esofag sau lângă vasele din mijlocul toracelui cer prudență, cu doze mai mici pe ședință și mai multe fracții. Nu presupune anestezie sau spitalizare: vii, stai nemișcat un sfert de oră și pleci acasă.",
+        "Pentru o leziune de mici dimensiuni, fără afectarea ganglionilor limfatici, chirurgia rămâne varianta preferată. Dacă plămânul nu mai are rezerva necesară, dacă există boli de inimă asociate sau dacă refuzi intervenția, radioterapia stereotaxică poate avea același scop curativ. Concentrăm o doză mare de radiații asupra leziunii, de obicei în 3-5 ședințe, la intervale de una sau două zile. Leziunile așezate lângă bronhiile mari, lângă esofag sau lângă vasele din mijlocul toracelui cer prudență, cu doze mai mici pe ședință și mai multe fracții. Nu presupune anestezie sau spitalizare: vii, stai nemișcat un sfert de oră și pleci acasă.",
       ],
     },
     {

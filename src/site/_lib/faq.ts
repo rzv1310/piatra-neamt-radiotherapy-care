@@ -12,7 +12,7 @@ export const faqs: FaqEntry[] = [
   },
   {
     q: "Cât durează un tratament complet?",
-    a: "Depinde de diagnostic și de scopul tratamentului: de la o singură ședință, în unele situații paliative, la 3 - 5 ședințe în tehnicile stereotaxice și până la 6 - 7 săptămâni în schemele curative clasice. Schema exactă ți-o explic la consult.",
+    a: "Depinde de diagnostic și de scopul tratamentului: de la o singură ședință, în unele situații paliative, la 3-5 ședințe în tehnicile stereotaxice și până la 6-7 săptămâni în schemele curative clasice. Schema exactă ți-o explic la consult.",
   },
   {
     q: "Ce documente aduc la primul consult?",

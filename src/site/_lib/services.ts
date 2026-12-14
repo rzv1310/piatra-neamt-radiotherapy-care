@@ -90,11 +90,11 @@ const baseServices: ServiceBase[] = [
     title: "SRT / SBRT · Radioterapia stereotaxică",
     short: "Tratament stereotaxic fracționat",
     summary:
-      "Tratamentul se administrează de obicei în 3 - 5 ședințe (cel mult 10), cu doze mari la fiecare ședință și precizie milimetrică. Denumirea SBRT se folosește pentru tratamentele stereotaxice extracraniene.",
+      "Tratamentul se administrează de obicei în 3-5 ședințe (cel mult 10), cu doze mari la fiecare ședință și precizie milimetrică. Denumirea SBRT se folosește pentru tratamentele stereotaxice extracraniene.",
     description:
       "Radioterapia stereotaxică (stereotactic radiation therapy / stereotactic body radiation therapy): tratament fracționat - de obicei 3-5 ședințe (maxim 10), cu doze mari per ședință și precizie milimetrică. Se aplică la nivel cerebral, vertebral sau extracerebral; denumirea SBRT este folosită specific pentru localizările extracraniene.",
     detail: [
-      "3 - 5 ședințe (cel mult 10), cu doze mari la fiecare ședință.",
+      "3-5 ședințe (cel mult 10), cu doze mari la fiecare ședință.",
       "Precizie milimetrică; planificare 4D-CT și verificare CBCT.",
       "SBRT este denumirea radioterapiei stereotaxice extracraniene.",
     ],

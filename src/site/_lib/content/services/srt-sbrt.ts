@@ -21,7 +21,7 @@ export const srtSbrt: ServiceCopy = {
     {
       heading: "Radioterapia stereotaxică fracționată: doze mari, puține ședințe",
       body: [
-        "Într-o schemă clasică, doza se împarte în 20 - 30 de fracții mici, ca țesuturile sănătoase din jur să se refacă între ele. Stereotaxia răstoarnă raportul: volumul iradiat este mult mai mic și net delimitat, așa că doza pe ședință poate crește de câteva ori fără ca structurile din jur să depășească limitele lor de siguranță. Ținta nu mai primește un tratament care o ține în loc, ci unul menit să o distrugă - de aici expresia doză ablativă.",
+        "Într-o schemă clasică, doza se împarte în 20-30 de fracții mici, ca țesuturile sănătoase din jur să se refacă între ele. Stereotaxia răstoarnă raportul: volumul iradiat este mult mai mic și net delimitat, așa că doza pe ședință poate crește de câteva ori fără ca structurile din jur să depășească limitele lor de siguranță. Ținta nu mai primește un tratament care o ține în loc, ci unul menit să o distrugă - de aici expresia doză ablativă.",
         "De ce mai împărțim totuși doza în câteva fracții, în loc să o administrăm într-o singură ședință? Pentru că unele ținte sunt mai voluminoase sau au lângă ele organe care nu tolerează un asemenea vârf: bronhia principală, esofagul, măduva, intestinul. Intervalul dintre ședințe depinde de planul de tratament. În anumite cazuri, schema poate cuprinde opt sau zece ședințe.",
       ],
     },
