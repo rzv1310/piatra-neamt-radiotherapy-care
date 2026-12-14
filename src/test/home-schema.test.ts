@@ -33,6 +33,34 @@ const walk = (dir: string): string[] =>
 
 describe("Structured data", () => {
   it.each([
+    { path: "servicii/radioterapie-curativa", schema: curativeSchema },
+    { path: "servicii/radioterapie-paliativa", schema: palliativeSchema },
+    { path: "servicii/imrt-vmat", schema: imrtVmatSchema },
+    { path: "servicii/srs", schema: srsSchema },
+    { path: "servicii/srt-sbrt", schema: srtSbrtSchema },
+    { path: "servicii/dibh", schema: dibhSchema },
+    { path: "servicii/igrt", schema: igrtSchema },
+    { path: "afectiuni/cancer-san", schema: cancerSanSchema },
+    { path: "afectiuni/cancer-cap-gat", schema: cancerCapGatSchema },
+    { path: "afectiuni/cancer-prostata", schema: cancerProstataSchema },
+    { path: "afectiuni/cancer-pulmonar", schema: cancerPulmonarSchema },
+    { path: "afectiuni/metastaze-oligometastatice-osoase", schema: metastazeSchema },
+    { path: "afectiuni/tumori-cerebrale", schema: tumoriCerebraleSchema },
+  ])("keeps the requested author, reviewer and publisher on $path", ({ path, schema }) => {
+    const page = schema["@graph"].find(
+      (entry) => entry["@id"] === `https://radioterapiepiatraneamt.ro/${path}#webpage`,
+    );
+    expect(page).toBeDefined();
+    for (const [key, id] of [
+      ["author", "https://radioterapiepiatraneamt.ro/#clinic"],
+      ["reviewedBy", "https://radioterapiepiatraneamt.ro/#physician"],
+      ["publisher", "https://radioterapiepiatraneamt.ro/#clinic"],
+    ]) {
+      expect(Reflect.get(page!, key)).toEqual({ "@id": id });
+    }
+  });
+
+  it.each([
     ["homepage", homeSchema],
     ["doctor", doctorSchema],
   ])("keeps the requested clinic coordinates on %s", (_page, schema) => {

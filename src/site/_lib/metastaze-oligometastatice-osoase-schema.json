@@ -11,6 +11,9 @@
       "isPartOf": {
         "@id": "https://radioterapiepiatraneamt.ro/#website"
       },
+      "author": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
       "publisher": {
         "@id": "https://radioterapiepiatraneamt.ro/#clinic"
       },
