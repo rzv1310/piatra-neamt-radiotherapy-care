@@ -40,3 +40,4 @@ use the editor.
 - Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.
 - Address text links use `clinic.maps.address`; telephone and email text use the contact fields with tel/mailto. Keep schema values plain and links outside buttons. Why: consistent clickable contact details without invalid nested controls.
 - MedicalClinic and Physician JSON-LD use `clinic.maps.address` for `hasMap`. Why: structured data must match the map linked from the practice address.
+- Keep training and clinical hospital names and URLs in `doctor.credentials`, reused by credential cards and physician JSON-LD. Why: visible institution links and structured data must agree without implying an employment status.

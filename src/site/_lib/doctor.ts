@@ -41,11 +41,18 @@ export const doctor = {
   credentials: {
     specialistSince: 2021,
     training: "Institutul Regional de Oncologie Iași",
+    trainingUrl: "https://www.iroiasi.ro/",
     affiliation: "Centrul Medical Amethyst Piatra Neamț",
+    clinicalHospital: {
+      name: "Spitalul Județean de Urgență Bacău",
+      url: "https://www.spitaluljudeteanbacau.ro/compartiment-radioterapie/",
+    },
   } as {
     specialistSince?: number;
     training?: string;
+    trainingUrl?: string;
     affiliation?: string;
+    clinicalHospital?: { name: string; url: string };
     srro?: string;
     estro?: string;
     education?: string;

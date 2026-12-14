@@ -16,3 +16,8 @@
 # Datele de contact în schema
 - [x] Folosește linkul comun al adresei în schema clinicii și medicului, păstrând valorile simple pentru datele de contact.
 - [x] Verifică testele, compilarea și JSON-LD din homepage, pagina medicului și Contact.
+
+# Instituțiile medicului
+- [x] Adaugă linkul nofollow pentru IRO Iași și caseta de activitate clinică Bacău.
+- [x] Completează schema cu URL-ul formării și spitalul Bacău, păstrând Amethyst.
+- [x] Verifică linkurile și casetele pe telefon și desktop, schema și testele.

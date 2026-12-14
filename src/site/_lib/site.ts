@@ -180,7 +180,9 @@ function credentialProps() {
     ...(c.education
       ? [{ "@type": "EducationalOrganization", name: c.education }]
       : []),
-    ...(c.training ? [{ "@type": "Organization", name: c.training }] : []),
+    ...(c.training
+      ? [{ "@type": "Organization", name: c.training, ...(c.trainingUrl ? { url: c.trainingUrl } : {}) }]
+      : []),
   ];
   const memberOf = [c.srro, c.estro]
     .filter((x): x is string => Boolean(x))
@@ -260,7 +262,12 @@ function physicianSchema() {
     knowsLanguage: ["ro", "en"],
     knowsAbout: [...doctor.knowsAbout],
     worksFor: { "@id": clinicId },
-    hospitalAffiliation: { "@id": clinicId },
+    hospitalAffiliation: [
+      { "@id": clinicId },
+      ...(doctor.credentials.clinicalHospital
+        ? [{ "@type": "Hospital", ...doctor.credentials.clinicalHospital }]
+        : []),
+    ],
     availableService: services.map((s) => procedureRef(s.slug)),
     ...(doctor.sameAs.length ? { sameAs: [...doctor.sameAs] } : {}),
     ...credentialProps(),

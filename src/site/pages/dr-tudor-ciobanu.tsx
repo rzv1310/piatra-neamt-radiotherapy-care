@@ -53,13 +53,19 @@ function credentialRows() {
       value: `Medic specialist radioterapie (din ${c.specialistSince})`,
     });
   if (c.training)
-    rows.push({ label: "Formare profesională", value: c.training });
+    rows.push({ label: "Formare profesională", value: c.training, href: c.trainingUrl });
   if (c.education) rows.push({ label: "Studii", value: c.education });
   if (c.affiliation)
     rows.push({
       label: "Activitate clinică",
       value: c.affiliation,
       href: doctor.sameAs[0],
+    });
+  if (c.clinicalHospital)
+    rows.push({
+      label: "Activitate clinică",
+      value: c.clinicalHospital.name,
+      href: c.clinicalHospital.url,
     });
   if (c.srro) rows.push({ label: "Afiliere", value: c.srro });
   if (c.estro) rows.push({ label: "Afiliere", value: c.estro });
