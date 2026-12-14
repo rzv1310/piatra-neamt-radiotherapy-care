@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import homeSchema from "@/site/_lib/home-schema.json";
 import doctorSchema from "@/site/_lib/doctor-schema.json";
 import contactSchema from "@/site/_lib/contact-schema.json";
+import servicesSchema from "@/site/_lib/services-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -81,10 +82,23 @@ describe("Structured data", () => {
     });
   });
 
-  it("is limited to the homepage, doctor and contact page routes", () => {
+  it("keeps the services page schema the owner provided", () => {
+    const graph = servicesSchema["@graph"];
+    expect(graph).toHaveLength(12);
+    expect(graph.find((entry) => entry["@type"] === "CollectionPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      url: "https://radioterapiepiatraneamt.ro/servicii",
+    });
+    expect(graph.find((entry) => entry["@type"] === "ItemList")).toMatchObject({
+      numberOfItems: 7,
+    });
+    expect(graph.find((entry) => entry["@type"] === "ItemList")?.itemListElement).toHaveLength(7);
+  });
+
+  it("is limited to the homepage, doctor, contact and services page routes", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
       .filter((f) => readFileSync(f, "utf8").includes("ld+json"));
-    expect(withSchema).toEqual(["src/routes/contact.tsx", "src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx"]);
+    expect(withSchema).toEqual(["src/routes/contact.tsx", "src/routes/dr-tudor-ciobanu.tsx", "src/routes/index.tsx", "src/routes/servicii.index.tsx"]);
   });
 });

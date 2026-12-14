@@ -34,3 +34,7 @@
 # Schema nouă
 - [x] Șterge schema veche de pe toate paginile și adaugă în head-ul homepage-ului schema trimisă.
 - [x] Verifică toate paginile din sitemap și testele.
+
+# Schema Tratamente
+- [x] Adaugă exact schema trimisă în head-ul paginii /servicii.
+- [x] Verifică toate cele 22 de pagini, testele și compilarea.

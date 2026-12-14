@@ -1,0 +1,259 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#webpage",
+      "url": "https://radioterapiepiatraneamt.ro/servicii",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#itemlist"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/servicii#breadcrumb"
+      },
+      "about": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#itemlist",
+      "name": "Tratamente de radioterapie în Piatra Neamț",
+      "numberOfItems": 7,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamente",
+          "item": "https://radioterapiepiatraneamt.ro/servicii"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure"
+        }
+      ]
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa#procedure",
+      "name": "Radioterapie curativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-curativa",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa#procedure",
+      "name": "Radioterapie paliativă",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/radioterapie-paliativa",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat#procedure",
+      "name": "IMRT / VMAT",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/imrt-vmat",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srs#procedure",
+      "name": "SRS · Radiochirurgia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srs",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt#procedure",
+      "name": "SRT / SBRT · Radioterapia stereotaxică",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/srt-sbrt",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/dibh#procedure",
+      "name": "DIBH · Tehnica retenției inspiratorii profunde",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/dibh",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/servicii/igrt#procedure",
+      "name": "IGRT · Radioterapie ghidată imagistic",
+      "url": "https://radioterapiepiatraneamt.ro/servicii/igrt",
+      "relevantSpecialty": "https://schema.org/Oncologic"
+    }
+  ]
+}
