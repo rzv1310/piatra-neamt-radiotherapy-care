@@ -20,9 +20,9 @@ export function MapEmbed({ src }: { src: string }) {
         <iframe
           src={src}
           title="Hartă - Radioterapie Piatra Neamț"
-          className="absolute inset-1.5 h-[calc(100%-0.75rem)] w-[calc(100%-0.75rem)] rounded-[0.9rem] transition-[filter] duration-500 hover:saturate-110"
+          className="absolute inset-1.5 h-[calc(100%-0.75rem)] w-[calc(100%-0.75rem)] rounded-[0.9rem] border-0 transition-[filter] duration-500 hover:saturate-110"
           loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
+          referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen
         />
       ) : (

@@ -16,7 +16,7 @@ export const clinic = {
   maps: {
     short: "https://maps.app.goo.gl/kkJU7PNaY5WujjZn7",
     embed:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d399.6633790188517!2d26.399962843701097!3d46.932820264442306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473554545b4a73db%3A0xe1f83ab206c3b9d8!2sStrada%20Ion%20Ionescu%20de%20la%20Brad%2031H%2C%20Piatra%20Neam%C8%9B!5e1!3m2!1sen!2sro!4v1780233566439!5m2!1sen!2sro",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2724.4666816848635!2d26.397751611580716!3d46.93286623413922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x41d657b9f450dc29%3A0x36354ceed94f5645!2sRadioterapie%20Piatra%20Neamt!5e0!3m2!1sro!2sro!4v1797248373009!5m2!1sro!2sro",
   },
   hours: { days: "Luni - Vineri", time: "08:00 - 18:00" },
   contact: {

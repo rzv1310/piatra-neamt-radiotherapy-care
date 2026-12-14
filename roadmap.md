@@ -4,3 +4,7 @@
 - [x] Verificați profilul Amethyst existent în datele structurate.
 - [x] Rulați testele și verificați paginile și sitemap-ul.
 - [ ] Profil Google: așteaptă crearea profilului de către proprietar; utilizatorul nu are încă unul.
+
+# Harta Google Maps
+- [x] Înlocuiește harta în homepage și pagina medicului, păstrând afișarea adaptată ecranului și consimțământul.
+- [x] Verifică încărcarea noii hărți pe ambele pagini, pe telefon și desktop.
