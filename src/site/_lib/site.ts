@@ -202,6 +202,7 @@ function clinicSchema() {
     "@id": clinicId,
     name: clinic.hostClinic.name,
     url: clinic.hostClinic.url,
+    telephone: clinic.contact.phone,
     address: postalAddress(),
     geo: {
       "@type": "GeoCoordinates",

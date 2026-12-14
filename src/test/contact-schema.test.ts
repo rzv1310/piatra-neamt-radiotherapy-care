@@ -4,6 +4,12 @@ import { jsonLdSite } from "@/site/_lib/site";
 describe("Practice contact structured data", () => {
   const graph = jsonLdSite()["@graph"];
 
+  it.each(["MedicalClinic", "Physician"])("includes the practice telephone for %s", (type) => {
+    expect(graph.find((entity) => entity["@type"] === type)).toMatchObject({
+      telephone: "+40 745 987 084",
+    });
+  });
+
   it("uses the requested practice name and URL for the clinic", () => {
     const entity = graph.find((entry) => entry["@type"] === "MedicalClinic");
     expect(entity).toMatchObject({
