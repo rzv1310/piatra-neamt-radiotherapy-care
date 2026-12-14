@@ -76,7 +76,7 @@ export const radioterapiePaliativa: ServiceCopy = {
     },
     {
       q: "Pot primi radioterapie paliativă dacă sunt slăbit și mă deplasez greu?",
-      a: "De cele mai multe ori, da - tocmai pentru astfel de situații există schemele foarte scurte. Contează să poți sta întins câteva minute; restul adaptez noi, de la poziție și sprijin până la ora programării. Dacă vii în scaun rulant sau cu targa, spune-mi dinainte, ca să pregătim ședința.",
+      a: "De cele mai multe ori, da - tocmai pentru astfel de situații există schemele foarte scurte. Contează să poți sta întins câteva minute. Restul îl adaptăm noi, de la poziție și sprijin până la ora programării. Dacă vii în scaun rulant sau cu targa, spune-mi dinainte, ca să pregătim ședința.",
     },
     {
       q: "Cum îmi dau seama că tratamentul a funcționat?",
