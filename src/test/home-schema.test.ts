@@ -13,6 +13,7 @@ import srtSbrtSchema from "@/site/_lib/srt-sbrt-schema.json";
 import dibhSchema from "@/site/_lib/dibh-schema.json";
 import igrtSchema from "@/site/_lib/igrt-schema.json";
 import conditionsSchema from "@/site/_lib/conditions-schema.json";
+import cancerSanSchema from "@/site/_lib/cancer-san-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -187,12 +188,24 @@ describe("Structured data", () => {
     expect(graph.find((entry) => entry["@type"] === "ItemList")?.itemListElement).toHaveLength(6);
   });
 
-  it("is limited to the homepage, doctor, contact and treatment routes with supplied schemas", () => {
+  it("keeps the breast cancer page schema the owner provided", () => {
+    const graph = cancerSanSchema["@graph"];
+    expect(graph).toHaveLength(11);
+    expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san#webpage",
+      url: "https://radioterapiepiatraneamt.ro/afectiuni/cancer-san",
+      dateModified: "2026-08-15",
+    });
+    expect(graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity).toHaveLength(4);
+  });
+
+  it("is limited to routes with supplied schemas", () => {
     const withSchema = walk("src")
       .filter((f) => /\.tsx?$/.test(f) && !f.includes("src/test/"))
       .filter((f) => readFileSync(f, "utf8").includes("ld+json"))
       .sort();
     expect(withSchema).toEqual([
+      "src/routes/afectiuni.$slug.tsx",
       "src/routes/afectiuni.index.tsx",
       "src/routes/contact.tsx",
       "src/routes/dr-tudor-ciobanu.tsx",

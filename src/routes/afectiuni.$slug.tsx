@@ -3,6 +3,7 @@ import { ConditionPage } from "@/site/_components/templates/ConditionPage";
 import { getCondition } from "@/site/_lib/conditions";
 import { buildMetadata, conditionPath } from "@/site/_lib/site";
 import { toHead } from "@/site/head";
+import cancerSanSchema from "@/site/_lib/cancer-san-schema.json";
 
 export const Route = createFileRoute("/afectiuni/$slug")({
   loader: ({ params }) => {
@@ -13,7 +14,7 @@ export const Route = createFileRoute("/afectiuni/$slug")({
   head: ({ loaderData }) => {
     const item = loaderData ? getCondition(loaderData.slug) : undefined;
     if (!item) return { meta: [{ title: "Pagina nu a fost găsită" }, { name: "robots", content: "noindex" }] };
-    return toHead(
+    const metadata = toHead(
       buildMetadata({
         title: { absolute: item.seo.title },
         description: item.seo.description,
@@ -23,6 +24,9 @@ export const Route = createFileRoute("/afectiuni/$slug")({
         modifiedTime: item.lastReviewed,
       }),
     );
+    return item.slug === "cancer-san"
+      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(cancerSanSchema) }] }
+      : metadata;
   },
   component: Page,
 });
