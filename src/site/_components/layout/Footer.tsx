@@ -31,8 +31,8 @@ export function Footer() {
               </Link>
             </h2>
             <p className="mt-4 max-w-xs text-[14px] leading-6 text-muted">
-              Radioterapie oncologică modernă, planificată individual pentru
-              fiecare pacient.
+              Radioterapie oncologică modernă în municipiul Piatra Neamț,
+              planificată individual pentru fiecare pacient.
             </p>
             <address className="mt-6 flex flex-col gap-2 not-italic text-[14px] text-muted">
               <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">
