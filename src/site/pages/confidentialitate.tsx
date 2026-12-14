@@ -25,7 +25,7 @@ export default function Page() {
 
       <h2>Operatorul de date</h2>
       <p>
-        {clinic.name}, cu punctul de lucru în <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street}, {clinic.postalCode}{" "}
+        {clinic.name}, la adresa: <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">{clinic.street}, {clinic.postalCode}{" "}
         {clinic.locality}</a>, județul {clinic.county}. Pentru orice solicitare
         privind protecția datelor ne puteți contacta la{" "}
         <a href={`mailto:${clinic.contact.email}`}>{clinic.contact.email}</a>{" "}
