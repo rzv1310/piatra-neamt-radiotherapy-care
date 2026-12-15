@@ -1,4 +1,5 @@
 import type { Metadata } from "../next";
+import Link from "../next/link";
 import { LegalArticle } from "../_components/sections/LegalArticle";
 import { clinic } from "../_lib/clinic";
 import { buildMetadata } from "../_lib/site";
@@ -29,7 +30,7 @@ export default function Page() {
       <p>Urmărim ca informațiile să fie corecte din punct de vedere medical, relevante pentru pacienți și formulate într-un limbaj ușor de înțeles, inclusiv pentru persoanele fără pregătire medicală.</p>
       <h2>2. Cine redactează și verifică informațiile medicale</h2>
       <p>Materialele sunt redactate de echipa care administrează conținutul site-ului Radioterapie Piatra Neamț și sunt supuse verificării medicale înainte de publicare.</p>
-      <p>Revizuirea medicală este realizată de Dr. Tudor Ciobanu, medic specialist în radioterapie, cu experiență în evaluarea pacienților oncologici, planificarea tratamentelor și monitorizarea acestora pe parcursul radioterapiei.</p>
+      <p>Revizuirea medicală este realizată de <Link href="/dr-tudor-ciobanu">Dr. Tudor Ciobanu</Link>, medic specialist în radioterapie, cu experiență în evaluarea pacienților oncologici, planificarea tratamentelor și monitorizarea acestora pe parcursul radioterapiei.</p>
       <p>În cadrul procesului de revizuire, medicul verifică:</p>
       <ul>
         <li>corectitudinea informațiilor medicale;</li>
@@ -100,8 +101,8 @@ export default function Page() {
       <p>Pentru recomandări adaptate situației tale, discută cu medicul curant sau solicită o consultație de radioterapie.</p>
       <h2>9. Responsabilitatea editorială</h2>
       <p>Publicație: Radioterapie Piatra Neamț</p>
-      <p>Website: radioterapiepiatraneamt.ro</p>
-      <p>Responsabil pentru revizuirea medicală: Dr. Tudor Ciobanu</p>
+      <p>Website: <a href="https://radioterapiepiatraneamt.ro/">radioterapiepiatraneamt.ro</a></p>
+      <p>Responsabil pentru revizuirea medicală: <Link href="/dr-tudor-ciobanu">Dr. Tudor Ciobanu</Link></p>
       <p>Specialitate: Radioterapie</p>
       <p>Adresă: <a href={clinic.maps.address} target="_blank" rel="noopener noreferrer">cabinet nr. 1, Strada Ion Ionescu de la Brad 31H, 610209 Piatra Neamț</a>, județul Neamț</p>
       <p>Telefon: <a href={`tel:${clinic.contact.phoneHref}`}>0745 987 084</a></p>
