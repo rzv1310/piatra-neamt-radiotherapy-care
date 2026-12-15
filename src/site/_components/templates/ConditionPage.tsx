@@ -25,6 +25,7 @@ export function ConditionPage({ slug }: { slug: string }) {
       eyebrow={`${condition.code} · afecțiune`}
       h1={condition.h1}
       intro={condition.intro}
+      splitIntroAfterFirst={condition.slug === "cancer-prostata"}
       lastReviewed={condition.lastReviewed}
       sections={condition.sections}
       sources={medicalPageSources[conditionPath(condition.slug)]}
