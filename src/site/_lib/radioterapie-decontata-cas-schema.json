@@ -25,34 +25,35 @@
       },
       "about": [
         {
-          "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+          "@type": "Thing",
+          "name": "Decontarea radioterapiei prin CAS în Piatra Neamț"
         },
         {
-          "@id": "https://radioterapiepiatraneamt.ro/#physician"
+          "@type": "RadiationTherapy",
+          "name": "Radioterapie externă"
         }
       ],
-      "mainEntity": {
-        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure"
-      },
       "breadcrumb": {
         "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#breadcrumb"
       },
       "hasPart": {
         "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#faq"
-      }
-    },
-    {
-      "@type": "RadiationTherapy",
-      "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure",
-      "name": "Radioterapie decontată prin CAS în Piatra Neamț",
-      "url": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas",
-      "description": "Radioterapie pentru pacienții oncologici eligibili, decontată în cadrul Programului Național de Oncologie, în funcție de indicația medicală și de condițiile de acces la program.",
-      "relevantSpecialty": "https://schema.org/Oncologic",
-      "mainEntityOfPage": {
-        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#webpage"
       },
-      "preparation": "Documentele administrative și medicale necesare se verifică înainte de tratament. Acestea pot include actul de identitate, cardul național de sănătate sau documentul care îl înlocuiește, biletul de trimitere atunci când este necesar pentru consultație, rezultatul examenului histopatologic, investigațiile imagistice, scrisorile medicale și documentele tratamentelor anterioare.",
-      "howPerformed": "Parcursul include programarea, consultația de radioterapie, verificarea documentelor pentru decontare, CT-ul de simulare, pregătirea planului individual de tratament și ședințele de radioterapie. Tehnica este aleasă în funcție de localizarea tumorii, dimensiunea acesteia, organele aflate în apropiere și obiectivul tratamentului."
+      "mentions": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/#physician"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Amethyst Piatra Neamț",
+          "url": "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/"
+        }
+      ],
+      "citation": [
+        "https://cnas.ro/wp-content/uploads/2024/06/PROGRAMUL-NATIONAL-DE-ONCOLOGIE.pdf",
+        "https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/",
+        "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/"
+      ]
     },
     {
       "@type": "MedicalClinic",
@@ -109,9 +110,6 @@
         ],
         "opens": "08:00:00",
         "closes": "18:00:00"
-      },
-      "availableService": {
-        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure"
       }
     },
     {

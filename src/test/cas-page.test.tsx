@@ -144,13 +144,25 @@ describe("Radioterapie decontată prin CAS", () => {
   it("keeps the schema aligned with the ten visible answers and adds no price or free-access flags", () => {
     const graph = casSchema["@graph"];
     const faq = graph.find((entry) => entry["@type"] === "FAQPage");
-    expect(graph).toHaveLength(7);
+    expect(graph.map((entry) => entry["@type"])).toEqual([
+      "MedicalWebPage", "MedicalClinic", ["Person", "IndividualPhysician"],
+      "WebSite", "BreadcrumbList", "FAQPage",
+    ]);
     expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
       url: "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas",
       dateModified: CAS_LAST_REVIEWED,
       author: { "@id": "https://radioterapiepiatraneamt.ro/#clinic" },
       reviewedBy: { "@id": "https://radioterapiepiatraneamt.ro/#physician" },
       publisher: { "@id": "https://radioterapiepiatraneamt.ro/#clinic" },
+      about: [
+        { "@type": "Thing", name: "Decontarea radioterapiei prin CAS în Piatra Neamț" },
+        { "@type": "RadiationTherapy", name: "Radioterapie externă" },
+      ],
+      citation: [
+        "https://cnas.ro/wp-content/uploads/2024/06/PROGRAMUL-NATIONAL-DE-ONCOLOGIE.pdf",
+        "https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/",
+        "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/",
+      ],
     });
     expect(faq?.mainEntity).toHaveLength(casFaqs.length);
     if (!faq || !Array.isArray(faq.mainEntity)) throw new Error("Missing CAS FAQ schema");
