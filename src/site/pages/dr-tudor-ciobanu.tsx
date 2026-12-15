@@ -2,6 +2,7 @@ import { Pieces } from "../_components/sections/ArticleBody";
 import { linkify } from "../_lib/autolink";
 import type { Metadata } from "../next";
 import Image from "../next/image";
+import Link from "../next/link";
 import { Plate } from "../_components/layout/Plate";
 import { ContactCta } from "../_components/sections/ContactCta";
 import { LinkSection } from "../_components/sections/LinkSection";
@@ -196,6 +197,21 @@ export default function DoctorPage() {
 
       <Plate tone="page" fill={false} id="locatie">
         <Locatie />
+      </Plate>
+
+      <Plate tone="sand" fill={false}>
+        <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
+          <h2 className="max-w-3xl font-serif text-[clamp(1.8rem,1.3rem+2vw,2.8rem)] leading-[1.12] text-ink">
+            Responsabilitatea editorială și revizuirea medicală
+          </h2>
+          <div className="mt-7 flex max-w-3xl flex-col gap-4 text-[16px] leading-8 text-muted">
+            <p>Pe lângă activitatea clinică, mă ocup de verificarea și aprobarea informațiilor medicale publicate pe Radioterapie Piatra Neamț.</p>
+            <p>Îmi doresc ca explicațiile pe care le găsești aici să fie la fel de clare și de atent formulate ca cele pe care ți le-aș oferi în cabinet. De aceea, înainte de publicare, verific acuratețea informațiilor, concordanța acestora cu ghidurile clinice și modul în care sunt prezentate beneficiile, limitele și posibilele efecte adverse ale tratamentelor.</p>
+            <p>Acord o atenție deosebită întrebărilor pe care le primesc frecvent de la pacienți și de la familiile lor. Multe dintre subiectele abordate pe acest site pornesc de la aceste discuții.</p>
+            <p>Consider că fiecare pacient are dreptul să înțeleagă de ce i se recomandă un anumit tratament, ce alternative există și la ce se poate aștepta pe parcursul acestuia.</p>
+            <p>Poți afla mai multe despre procesul de redactare, sursele de documentare și verificarea informațiilor medicale în <Link href="/politica-editoriala" className="text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">politica noastră editorială</Link>.</p>
+          </div>
+        </div>
       </Plate>
 
       <Plate tone="dark" fill={false}>
