@@ -10,7 +10,7 @@ import srsSchema from "@/site/_lib/srs-schema.json";
 import srtSbrtSchema from "@/site/_lib/srt-sbrt-schema.json";
 import dibhSchema from "@/site/_lib/dibh-schema.json";
 import igrtSchema from "@/site/_lib/igrt-schema.json";
-import { withMedicalPageCitations } from "@/site/_lib/schema-citations";
+import { withMedicalPageMetadata } from "@/site/_lib/schema-citations";
 
 const serviceSchemas = {
   "radioterapie-curativa": curativeSchema,
@@ -39,14 +39,14 @@ export const Route = createFileRoute("/servicii/$slug")({
         keywords: item.seo.keywords,
         path,
         type: "article",
-        modifiedTime: item.lastReviewed,
+        modifiedTime: item.updatedAt,
       }),
     );
     const schema = serviceSchemas[item.slug as keyof typeof serviceSchemas];
     if (!schema) return head;
     return {
       ...head,
-      scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageCitations(schema, path)) }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageMetadata(schema, path, item.updatedAt)) }],
     };
   },
   component: Page,

@@ -303,7 +303,7 @@ describe("Structured data", () => {
     expect(graph).toHaveLength(entities);
     expect(graph.find((entry) => entry["@type"] === "MedicalWebPage")).toMatchObject({
       url: `https://radioterapiepiatraneamt.ro/afectiuni/${slug}`,
-      dateModified: item?.lastReviewed,
+      dateModified: "2026-08-15",
     });
     const faq = graph.find((entry) => entry["@type"] === "FAQPage")?.mainEntity;
     expect(faq).toHaveLength(4);

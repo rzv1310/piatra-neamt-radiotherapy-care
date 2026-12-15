@@ -101,5 +101,5 @@ export const radioterapieCurativa: ServiceCopy = {
     "cancer-pulmonar",
     "cancer-cap-gat",
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

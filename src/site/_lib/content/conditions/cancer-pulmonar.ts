@@ -85,5 +85,5 @@ export const cancerPulmonar: Condition = {
       a: "Da, atunci când există un simptom de rezolvat. Radioterapia paliativă nu urmărește vindecarea, ci confortul: oprește o sângerare, reduce durerea, ușurează respirația. Se administrează în puține ședințe, aproape de casă, fără drumuri lungi și epuizante.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

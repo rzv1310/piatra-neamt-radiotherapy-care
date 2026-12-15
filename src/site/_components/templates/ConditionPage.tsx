@@ -26,7 +26,7 @@ export function ConditionPage({ slug }: { slug: string }) {
       h1={condition.h1}
       intro={condition.intro}
       splitIntroAfterFirst={condition.slug === "cancer-prostata"}
-      lastReviewed={condition.lastReviewed}
+      updatedAt={condition.updatedAt}
       sections={condition.sections}
       sources={medicalPageSources[conditionPath(condition.slug)]}
       pillsLabel="Tehnici folosite"

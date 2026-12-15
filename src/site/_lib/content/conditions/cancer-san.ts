@@ -90,5 +90,5 @@ export const cancerSan: Condition = {
       a: "În cele mai multe cazuri, foarte aproape de cum arăta înainte. Pot rămâne o nuanță ușor diferită a pielii sau o fermitate mai mare acolo unde s-a administrat suplimentul de doză. Emolientele și protecția solară ajută rezultatul final.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

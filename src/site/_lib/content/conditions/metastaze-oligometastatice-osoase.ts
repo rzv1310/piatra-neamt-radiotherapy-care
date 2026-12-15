@@ -92,5 +92,5 @@ export const metastazeOligometastaticeOsoase: Condition = {
       a: "Da. Ședința paliativă durează câteva minute, iar poziția o alegem împreună, cu suporturi sub genunchi sau sub cap. Spune-mi din timp dacă durerea te împiedică să stai nemișcat. Discutăm împreună când să iei calmantul prescris.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

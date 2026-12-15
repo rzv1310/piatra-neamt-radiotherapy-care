@@ -93,5 +93,5 @@ export const igrt: ServiceCopy = {
   ],
   related: ["imrt-vmat", "srs", "srt-sbrt", "dibh"],
   conditions: ["cancer-prostata", "cancer-cap-gat", "cancer-pulmonar"],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

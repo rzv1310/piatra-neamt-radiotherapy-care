@@ -94,5 +94,5 @@ export const cancerCapGat: Condition = {
       a: "Îți dăm o oră fixă, aceeași în fiecare zi, de luni până vineri, iar vizita durează un sfert de oră. Pentru pacienții din Roman, Târgu Neamț sau Bicaz înseamnă un drum scurt și previzibil, cu weekendul liber pentru refacerea mucoasei.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

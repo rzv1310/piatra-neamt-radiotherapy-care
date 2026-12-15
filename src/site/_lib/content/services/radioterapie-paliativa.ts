@@ -93,5 +93,5 @@ export const radioterapiePaliativa: ServiceCopy = {
     "tumori-cerebrale",
     "cancer-pulmonar",
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

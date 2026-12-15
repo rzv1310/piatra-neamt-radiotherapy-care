@@ -9,7 +9,7 @@ import cancerProstataSchema from "@/site/_lib/cancer-prostata-schema.json";
 import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
 import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schema.json";
 import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
-import { withMedicalPageCitations, type SchemaWithGraph } from "@/site/_lib/schema-citations";
+import { withMedicalPageMetadata, type SchemaWithGraph } from "@/site/_lib/schema-citations";
 
 const conditionSchemas: Record<string, SchemaWithGraph> = {
   "cancer-san": cancerSanSchema,
@@ -37,12 +37,12 @@ export const Route = createFileRoute("/afectiuni/$slug")({
         keywords: item.seo.keywords,
         path,
         type: "article",
-        modifiedTime: item.lastReviewed,
+        modifiedTime: item.updatedAt,
       }),
     );
     const schema = conditionSchemas[item.slug];
     return schema
-      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageCitations(schema, path)) }] }
+      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageMetadata(schema, path, item.updatedAt)) }] }
       : metadata;
   },
   component: Page,

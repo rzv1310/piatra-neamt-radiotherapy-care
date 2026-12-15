@@ -36,7 +36,7 @@ export function ServicePage({ slug }: { slug: string }) {
       eyebrow={`${service.code} · ${service.short}`}
       h1={service.h1 ?? service.title}
       intro={service.intro}
-      lastReviewed={service.lastReviewed}
+      updatedAt={service.updatedAt}
       sections={service.sections}
       sources={medicalPageSources[servicePath(service.slug)]}
       summaryTitle="Cum decurge"

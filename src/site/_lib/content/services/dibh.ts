@@ -89,5 +89,5 @@ export const dibh: ServiceCopy = {
   related: ["imrt-vmat", "igrt", "radioterapie-curativa"],
   conditions: ["cancer-san"],
   bodyLocation: ["Sân stâng", "Perete toracic"],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

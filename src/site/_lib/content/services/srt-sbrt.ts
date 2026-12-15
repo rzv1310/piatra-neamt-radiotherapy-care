@@ -91,5 +91,5 @@ export const srtSbrt: ServiceCopy = {
   related: ["srs", "igrt", "imrt-vmat"],
   conditions: ["cancer-pulmonar", "cancer-prostata", "metastaze-oligometastatice-osoase"],
   bodyLocation: ["Plămân", "Ficat", "Pancreas", "Prostată", "Coloană vertebrală"],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

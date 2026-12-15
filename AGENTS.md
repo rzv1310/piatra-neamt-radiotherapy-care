@@ -35,6 +35,7 @@ use the editor.
 - tsconfig has noUncheckedIndexedAccess, noPropertyAccessFromIndexSignature and exactOptionalPropertyTypes off. Why: the ported code was written without them.
 - The contact form posts to `/__forms.html` (Netlify Forms) on purpose; the user chose to keep it. Why: the site is meant to be hosted on Netlify.
 - Sitemap review dates come only from page-specific content metadata; run `bun scripts/update-sitemap.ts` to synchronize dates in the existing public XML. Why: generic site dates do not establish a page review date.
+- Individual medical pages use their content updatedAt for visible review, HTML modified time, sitemap dates and withMedicalPageMetadata's main MedicalWebPage dateModified; preserve supplied datePublished and secondary entities. Why: one page-specific date prevents divergent revision dates without inventing publication history.
 - Site text uses only "-", never em/en dashes; `src/test/no-dashes.test.ts` enforces it. Ranges have no spaces ("3-5 ședințe", "08:00-18:00"). Why: the user wants no AI-looking typography.
 - Contextual links in article text come from the term list in `src/site/_lib/autolink.ts` (first mention per page, max 5, never self); content strings stay plain. Why: links follow existing wording without editing copy.
 - Images live in `public/images/` and are referenced as `/images/...`; never Lovable CDN (`.asset.json`, `/__l5e/`); `src/test/self-hosted-assets.test.ts` enforces it. Why: the site is hosted on Netlify.

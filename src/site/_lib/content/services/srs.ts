@@ -90,5 +90,5 @@ export const srs: ServiceCopy = {
   related: ["srt-sbrt", "igrt", "radioterapie-paliativa"],
   conditions: ["tumori-cerebrale", "metastaze-oligometastatice-osoase"],
   bodyLocation: ["Creier", "Coloană vertebrală"],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

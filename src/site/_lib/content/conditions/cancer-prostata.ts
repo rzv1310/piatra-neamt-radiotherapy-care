@@ -94,5 +94,5 @@ export const cancerProstata: Condition = {
       a: "Rămâi în legătură cu mine și, în același timp, cu urologul și cu medicul oncolog curant. Trimit scrisoarea medicală cu tot ce s-a administrat, iar controalele periodice cu PSA continuă fără să reiei explicațiile de la zero.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

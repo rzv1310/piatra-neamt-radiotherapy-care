@@ -175,13 +175,13 @@ export function sitemapEntries(): RouteEntry[] {
     { path: "/politica-editoriala", lastModified: "2026-12-15", priority: 0.3, changeFrequency: "yearly" },
     ...services.map((s) => ({
       path: servicePath(s.slug),
-      lastModified: s.lastReviewed,
+      lastModified: s.updatedAt,
       priority: 0.8,
       changeFrequency: "monthly" as const,
     })),
     ...conditions.map((c) => ({
       path: conditionPath(c.slug),
-      lastModified: c.lastReviewed,
+      lastModified: c.updatedAt,
       priority: 0.8,
       changeFrequency: "monthly" as const,
     })),

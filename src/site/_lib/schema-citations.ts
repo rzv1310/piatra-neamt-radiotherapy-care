@@ -3,6 +3,18 @@ import { medicalPageSources } from "./external-sources";
 export type SchemaEntity = Record<string, unknown>;
 export type SchemaWithGraph = { "@graph": SchemaEntity[] };
 
+/** Extend only the principal page entity; keep publication dates and supplied graphs intact. */
+export function withMedicalPageMetadata(schema: SchemaWithGraph, path: string, updatedAt: string): SchemaWithGraph {
+  const result = withMedicalPageCitations(schema, path);
+  const webpageId = `https://radioterapiepiatraneamt.ro${path}#webpage`;
+  return {
+    ...result,
+    "@graph": result["@graph"].map((entity) => entity["@id"] === webpageId
+      ? { ...entity, dateModified: updatedAt }
+      : entity),
+  };
+}
+
 export function withMedicalPageCitations(schema: SchemaWithGraph, path: string): SchemaWithGraph {
   const sources = medicalPageSources[path];
   if (!sources) throw new Error(`No medical sources configured for ${path}`);

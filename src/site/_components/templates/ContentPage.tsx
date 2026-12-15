@@ -20,7 +20,7 @@ export type ContentPageProps = {
   eyebrow: string;
   h1: string;
   intro: string | readonly string[];
-  lastReviewed: string;
+  updatedAt: string;
   sections: readonly ContentSection[];
   sources?: readonly ExternalSource[];
   /** "Pe scurt" card contents rendered next to the intro. */
@@ -126,7 +126,7 @@ export function ContentPage(props: ContentPageProps) {
               </FadeIn>
 
               <ReviewedBy
-                lastReviewed={props.lastReviewed}
+                updatedAt={props.updatedAt}
                 className="order-5 mt-5 lg:col-start-2 lg:row-start-2"
               />
             </header>
@@ -145,7 +145,7 @@ export function ContentPage(props: ContentPageProps) {
                     </p>
                   ))}
                 </div>
-                <ReviewedBy lastReviewed={props.lastReviewed} className="mt-5" />
+                <ReviewedBy updatedAt={props.updatedAt} className="mt-5" />
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
                   {appointmentButton}
                   {phoneButton}

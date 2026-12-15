@@ -88,5 +88,5 @@ export const tumoriCerebrale: Condition = {
       a: "De regulă nu. Planificarea se face pe imagini recente, pentru că o leziune își poate schimba dimensiunea între timp, iar conturarea trebuie să fie exactă. Îți spun la consult ce investigație mai este necesară și cum o programezi rapid.",
     },
   ],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

@@ -95,5 +95,5 @@ export const imrtVmat: ServiceCopy = {
     "cancer-san",
   ],
   bodyLocation: ["Prostată", "Cap și gât", "Plămân", "Pelvis"],
-  lastReviewed: "2026-08-15",
+  updatedAt: "2026-12-15",
 };

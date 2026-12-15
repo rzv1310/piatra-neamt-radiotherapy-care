@@ -50,8 +50,8 @@ export type ServiceCopy = {
   bodyLocation?: string[];
   /** Descriptive alt for the service photo, when one exists. */
   imageAlt?: string;
-  /** ISO date of the last medical review; drives MedicalWebPage.lastReviewed + sitemap lastmod. */
-  lastReviewed: string;
+  /** Page-specific ISO update date for visible review, JSON-LD, HTML and sitemap. */
+  updatedAt: string;
 };
 
 /** A pathology landing page (`/afectiuni/[slug]`). */
@@ -70,7 +70,7 @@ export type Condition = {
   /** Service slugs used for this condition → "Tehnici folosite". */
   techniques: string[];
   faq: FaqEntry[];
-  lastReviewed: string;
+  updatedAt: string;
   image?: string;
   imageAlt?: string;
 };

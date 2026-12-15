@@ -26,7 +26,7 @@ describe("Sitemap content dates", () => {
     const entries = sitemapEntries();
     for (const [prefix, items] of [["servicii", services], ["afectiuni", conditions]] as const) {
       for (const item of items) {
-        expect(entries.find((e) => e.path === `/${prefix}/${item.slug}`)?.lastModified).toBe(item.lastReviewed);
+        expect(entries.find((e) => e.path === `/${prefix}/${item.slug}`)?.lastModified).toBe(item.updatedAt);
       }
     }
   });
