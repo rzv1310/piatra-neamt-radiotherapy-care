@@ -205,13 +205,13 @@ export default function CasPage() {
         <article className="mx-auto w-full max-w-6xl px-5 pb-12 pt-6 sm:px-8 sm:pb-16 sm:pt-8">
           <header className="border-b border-line pb-10">
             <Eyebrow>Decontare CAS</Eyebrow>
-            <h1 className="mt-4 max-w-4xl font-serif text-[clamp(2.2rem,1.55rem+3vw,4rem)] leading-[1.04] text-ink">Radioterapie decontată prin CAS în Piatra Neamț</h1>
+            <h1 className="mt-4 max-w-4xl font-serif text-[clamp(2.2rem,1.55rem+3vw,4rem)] max-md:text-[clamp(2.075rem,calc(1.55rem+3vw-2px),4rem)] leading-[1.04] text-ink">Radioterapie decontată prin CAS în Piatra Neamț</h1>
             <div className="mt-7 grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
               <div className="space-y-5 text-[17px] leading-8 text-muted">
-                <p data-speakable><strong className="font-bold">Te îngrijorează costurile tratamentului?</strong> În Piatra Neamț, pacienții eligibili pot beneficia de radioterapie decontată integral prin Casa de Asigurări de Sănătate, în cadrul Programului Național de Oncologie.</p>
+                <p data-speakable><strong className="font-bold">Te îngrijorează costurile tratamentului?</strong> În Piatra Neamț, pacienții <span className="hidden md:inline">eligibili </span>pot beneficia de radioterapie decontată integral prin Casa de Asigurări de Sănătate, în cadrul Programului Național de Oncologie.</p>
               </div>
               <div>
-                <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap md:w-fit md:flex-col">
                   <Button href={`tel:${clinic.contact.phoneHref}`}>Sună pentru programare<ArrowIcon /></Button>
                   <a
                     href={`https://wa.me/${clinic.contact.phoneHref.replace(/\D/g, "")}`}

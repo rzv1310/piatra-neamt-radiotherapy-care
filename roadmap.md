@@ -41,4 +41,10 @@
 - [x] Subtitlu actualizat și paragraf secundar eliminat
 - [x] Verificare mobil/desktop și teste existente
 
+## Ajustări responsive antet CAS
+- [x] H1 cu 2px mai mic doar pe mobil
+- [x] Subtitlu fără „eligibili” doar pe mobil
+- [x] Butoane call și WhatsApp cu lățimi egale pe desktop
+- [x] Verificare la șase lățimi și teste existente
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.
