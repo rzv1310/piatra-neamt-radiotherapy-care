@@ -101,7 +101,7 @@ export function Hero() {
             </p>
           </div>
           <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 max-md:text-white sm:text-[18px]">
-            <span className="max-md:block">Ai primit o recomandare</span>{" "}pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
+            <span className="max-md:block">Ai o recomandare pentru</span>{" "}radioterapie sau vrei de o a doua opinie? Îți explic ce{" "}
             <Link href="/servicii" className="no-underline">opțiuni de tratament</Link>{" "}
             ai, cât durează și care sunt pașii următori.
           </p>
