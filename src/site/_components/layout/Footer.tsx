@@ -100,13 +100,18 @@ export function Footer() {
               Navigare
             </h3>
             <ul className="mt-4 flex flex-col gap-2 text-[14px]">
-              {primaryNav.map((n) => (
+              {primaryNav.filter((n) => n.href !== "/radioterapie-decontata-cas").map((n) => (
                 <li key={n.href}>
                   <Link href={n.href} className={`${fLink} ${underline}`}>
                     {n.label}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href="/radioterapie-decontata-cas" className={`${fLink} ${underline}`}>
+                  Radioterapie prin CAS
+                </Link>
+              </li>
               <li>
                 <a href="https://reclamatiisal.anpc.ro/" target="_blank" rel="nofollow noopener noreferrer" className={`${fLink} ${underline}`}>
                   ANPC-SAL

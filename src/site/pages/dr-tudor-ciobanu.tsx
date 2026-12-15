@@ -180,6 +180,9 @@ export default function DoctorPage() {
               sub: s.short,
             }))}
           />
+          <Link href="/radioterapie-decontata-cas" className="w-fit font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
+            Radioterapie prin CAS în Piatra Neamț
+          </Link>
           <LinkSection
             eyebrow="Afecțiuni"
             title="Afecțiuni pe care le tratez"

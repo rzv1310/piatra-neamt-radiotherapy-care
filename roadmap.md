@@ -18,4 +18,11 @@
 - [x] Poziția și lățimea desktop păstrate în dreapta
 - [x] Comparare vizuală homepage/Contact și teste existente
 
+## Pagina Radioterapie decontată prin CAS
+- [x] Pagina nouă cu textul furnizat și linkurile interne
+- [x] Schema JSON-LD construită din conținutul paginii
+- [x] Secțiune homepage, navigare, footer și linkuri din paginile existente
+- [x] Intrare în sitemapul TypeScript și XML
+- [x] Teste automate și verificare mobil/desktop
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.

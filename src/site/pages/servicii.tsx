@@ -1,4 +1,5 @@
 import type { Metadata } from "../next";
+import Link from "../next/link";
 import { HubPage } from "../_components/templates/HubPage";
 import { services } from "../_lib/services";
 import { buildMetadata, servicePath } from "../_lib/site";
@@ -47,11 +48,18 @@ export default function ServiciiHub() {
           title: "Vrei să afli ce tratamente se folosesc pentru diagnosticul tău? Am pregătit câte o pagină pentru șase grupe de afecțiuni.",
         }}
         footnote={
-          <p>
-            Dacă nu ești sigur ce tehnică ți se potrivește, nu e nicio problemă:
-            la consult analizez documentele medicale și îți explic ce opțiuni
-            există în cazul tău, inclusiv atunci când vii pentru o a doua opinie.
-          </p>
+          <>
+            <p>
+              Dacă nu ești sigur ce tehnică ți se potrivește, nu e nicio problemă:
+              la consult analizez documentele medicale și îți explic ce opțiuni
+              există în cazul tău, inclusiv atunci când vii pentru o a doua opinie.
+            </p>
+            <p className="mt-4">
+              <Link href="/radioterapie-decontata-cas" className="font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
+                Află ce tratamente pot fi decontate prin CAS
+              </Link>
+            </p>
+          </>
         }
       />
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from "../next";
 import { Plate } from "../_components/layout/Plate";
 import { ContactCta } from "../_components/sections/ContactCta";
 import { Despre } from "../_components/sections/Despre";
+import { DecontareCas } from "../_components/sections/DecontareCas";
 import { Faq } from "../_components/sections/Faq";
 import { Hero } from "../_components/sections/Hero";
 import { Ingrijorari } from "../_components/sections/Ingrijorari";
@@ -53,6 +54,9 @@ export default function Home() {
           indications: [...s.indications],
         }))}
       />
+      <Plate tone="sand" fill={false} mobileFlow>
+        <DecontareCas />
+      </Plate>
       <Plate tone="page" id="pregatire">
         <Pregatire />
       </Plate>

@@ -1,3 +1,4 @@
+import Link from "../../next/link";
 import { notFound } from "../../next/navigation";
 import { conditionsFor } from "../../_lib/conditions";
 import { getService, relatedServices } from "../../_lib/services";
@@ -8,6 +9,13 @@ import { ContentPage } from "./ContentPage";
 const faqSubjects: Record<string, string> = {
   "radioterapie-curativa": "radioterapia curativă",
   "radioterapie-paliativa": "radioterapia paliativă",
+};
+
+const casAnchors: Record<string, string> = {
+  "radioterapie-curativa": "Decontarea radioterapiei prin CAS",
+  "radioterapie-paliativa": "Tratament decontat prin CAS",
+  srs: "Condiții de decontare prin CNAS",
+  "srt-sbrt": "Decontarea radioterapiei stereotaxice",
 };
 
 export function ServicePage({ slug }: { slug: string }) {
@@ -38,6 +46,11 @@ export function ServicePage({ slug }: { slug: string }) {
       faqName={`faq-${service.slug}`}
       related={
         <div className="flex flex-col gap-14">
+          {casAnchors[service.slug] ? (
+            <Link href="/radioterapie-decontata-cas" className="w-fit font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
+              {casAnchors[service.slug]}
+            </Link>
+          ) : null}
           <LinkSection
             eyebrow="Afecțiuni"
             title="Afecțiuni tratate cu această tehnică"

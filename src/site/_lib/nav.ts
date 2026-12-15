@@ -5,6 +5,7 @@ export const primaryNav = [
   { href: "/servicii", label: "Tratamente" },
   { href: "/afectiuni", label: "Afecțiuni" },
   { href: doctorPath, label: "Medic" },
+  { href: "/radioterapie-decontata-cas", label: "Decontare CAS" },
   { href: "/contact", label: "Contact" },
 ] as const;
 

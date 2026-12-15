@@ -26,7 +26,7 @@ export function Header() {
 
         <nav
           aria-label="Principal"
-          className="hidden items-center gap-6 md:flex"
+          className="hidden items-center gap-4 md:flex lg:gap-6"
         >
           {primaryNav.map((n) => {
             const active =
@@ -56,7 +56,7 @@ export function Header() {
           <a
             href={`tel:${clinic.contact.phoneHref}`}
             aria-label={`Sună-mă la ${clinic.contact.phone}`}
-            className={`inline-flex h-10 items-center gap-2 rounded-[9px] px-3 text-[13px] font-semibold shadow-soft transition-colors sm:px-4 ${pillClass}`}
+            className={`inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-[9px] px-3 text-[13px] font-semibold shadow-soft transition-colors sm:px-4 ${pillClass}`}
           >
             <PhoneGlyph />
             <span className="hidden sm:inline">{clinic.contact.phone}</span>

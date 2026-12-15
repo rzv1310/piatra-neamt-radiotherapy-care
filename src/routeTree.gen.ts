@@ -16,6 +16,7 @@ import { Route as DrTudorCiobanuRouteImport } from './routes/dr-tudor-ciobanu'
 import { Route as DrepturiPacientRouteImport } from './routes/drepturi-pacient'
 import { Route as InformarePacientRouteImport } from './routes/informare-pacient'
 import { Route as PoliticaEditorialaRouteImport } from './routes/politica-editoriala'
+import { Route as RadioterapieDecontataCasRouteImport } from './routes/radioterapie-decontata-cas'
 import { Route as TermeniRouteImport } from './routes/termeni'
 import { Route as AfectiuniIndexRouteImport } from './routes/afectiuni.index'
 import { Route as AfectiuniSlugRouteImport } from './routes/afectiuni.$slug'
@@ -57,6 +58,12 @@ const PoliticaEditorialaRoute = PoliticaEditorialaRouteImport.update({
   path: '/politica-editoriala',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RadioterapieDecontataCasRoute =
+  RadioterapieDecontataCasRouteImport.update({
+    id: '/radioterapie-decontata-cas',
+    path: '/radioterapie-decontata-cas',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TermeniRoute = TermeniRouteImport.update({
   id: '/termeni',
   path: '/termeni',
@@ -91,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
   '/politica-editoriala': typeof PoliticaEditorialaRoute
+  '/radioterapie-decontata-cas': typeof RadioterapieDecontataCasRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -105,6 +113,7 @@ export interface FileRoutesByTo {
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
   '/politica-editoriala': typeof PoliticaEditorialaRoute
+  '/radioterapie-decontata-cas': typeof RadioterapieDecontataCasRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -120,6 +129,7 @@ export interface FileRoutesById {
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
   '/politica-editoriala': typeof PoliticaEditorialaRoute
+  '/radioterapie-decontata-cas': typeof RadioterapieDecontataCasRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -136,6 +146,7 @@ export interface FileRouteTypes {
     | '/drepturi-pacient'
     | '/informare-pacient'
     | '/politica-editoriala'
+    | '/radioterapie-decontata-cas'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -150,6 +161,7 @@ export interface FileRouteTypes {
     | '/drepturi-pacient'
     | '/informare-pacient'
     | '/politica-editoriala'
+    | '/radioterapie-decontata-cas'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -164,6 +176,7 @@ export interface FileRouteTypes {
     | '/drepturi-pacient'
     | '/informare-pacient'
     | '/politica-editoriala'
+    | '/radioterapie-decontata-cas'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -179,6 +192,7 @@ export interface RootRouteChildren {
   DrepturiPacientRoute: typeof DrepturiPacientRoute
   InformarePacientRoute: typeof InformarePacientRoute
   PoliticaEditorialaRoute: typeof PoliticaEditorialaRoute
+  RadioterapieDecontataCasRoute: typeof RadioterapieDecontataCasRoute
   TermeniRoute: typeof TermeniRoute
   AfectiuniSlugRoute: typeof AfectiuniSlugRoute
   ServiciiSlugRoute: typeof ServiciiSlugRoute
@@ -237,6 +251,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PoliticaEditorialaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/radioterapie-decontata-cas': {
+      id: '/radioterapie-decontata-cas'
+      path: '/radioterapie-decontata-cas'
+      fullPath: '/radioterapie-decontata-cas'
+      preLoaderRoute: typeof RadioterapieDecontataCasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/termeni': {
       id: '/termeni'
       path: '/termeni'
@@ -283,6 +304,7 @@ const rootRouteChildren: RootRouteChildren = {
   DrepturiPacientRoute: DrepturiPacientRoute,
   InformarePacientRoute: InformarePacientRoute,
   PoliticaEditorialaRoute: PoliticaEditorialaRoute,
+  RadioterapieDecontataCasRoute: RadioterapieDecontataCasRoute,
   TermeniRoute: TermeniRoute,
   AfectiuniSlugRoute: AfectiuniSlugRoute,
   ServiciiSlugRoute: ServiciiSlugRoute,

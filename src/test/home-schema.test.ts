@@ -25,6 +25,7 @@ import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schem
 import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
 import { getCondition } from "@/site/_lib/conditions";
 import editorialSchema from "@/site/_lib/politica-editoriala-schema.json";
+import casSchema from "@/site/_lib/radioterapie-decontata-cas-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -59,6 +60,7 @@ describe("Structured data", () => {
     ["cancer-pulmonar", cancerPulmonarSchema], ["metastaze", metastazeSchema],
     ["tumori-cerebrale", tumoriCerebraleSchema], ["privacy", privacySchema],
     ["rights", rightsSchema], ["information", informationSchema], ["terms", termsSchema],
+    ["radioterapie-decontata-cas", casSchema],
   ])("links the clinic publishing principles to the editorial policy on %s", (_page, schema) => {
     const clinics = schema["@graph"].filter((entry) => entry["@type"] === "MedicalClinic");
     expect(clinics).toHaveLength(1);
@@ -343,6 +345,7 @@ describe("Structured data", () => {
       "src/routes/index.tsx",
       "src/routes/informare-pacient.tsx",
       "src/routes/politica-editoriala.tsx",
+      "src/routes/radioterapie-decontata-cas.tsx",
       "src/routes/servicii.$slug.tsx",
       "src/routes/servicii.index.tsx",
       "src/routes/termeni.tsx",

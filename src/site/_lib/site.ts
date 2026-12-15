@@ -90,7 +90,8 @@ export function buildMetadata(input: PageMetaInput): Metadata {
   const type = input.type ?? "website";
   const image = { ...ogImage, alt: plainTitle, ...input.image };
   const hasAuthor = services.some((service) => servicePath(service.slug) === input.path)
-    || conditions.some((condition) => conditionPath(condition.slug) === input.path);
+    || conditions.some((condition) => conditionPath(condition.slug) === input.path)
+    || input.path === "/radioterapie-decontata-cas";
   const isReviewed = hasAuthor || ["/", "/servicii", "/afectiuni"].includes(input.path);
   return {
     title: input.title,
@@ -170,6 +171,7 @@ export function sitemapEntries(): RouteEntry[] {
       images: [photos.doctorPortrait],
     },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
+    { path: "/radioterapie-decontata-cas", lastModified: "2026-12-15", priority: 0.8, changeFrequency: "monthly" },
     { path: "/politica-editoriala", lastModified: "2026-12-15", priority: 0.3, changeFrequency: "yearly" },
     ...services.map((s) => ({
       path: servicePath(s.slug),
@@ -200,6 +202,7 @@ export const staticRoutes = [
   "/afectiuni",
   doctorPath,
   "/contact",
+  "/radioterapie-decontata-cas",
   "/confidentialitate",
   "/termeni",
   "/informare-pacient",

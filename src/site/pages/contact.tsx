@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { Metadata } from "../next";
+import Link from "../next/link";
 import { Plate } from "../_components/layout/Plate";
 import { MapEmbed } from "../_components/sections/MapEmbed";
 import { ContactForm } from "../_components/sections/ContactForm";
@@ -109,6 +110,11 @@ export default function ContactPage() {
             </div>
           </FadeIn>
         </Stagger>
+        <FadeIn className="mt-8">
+          <Link href="/radioterapie-decontata-cas" className="inline-flex font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
+            Ce documente sunt necesare pentru decontare?
+          </Link>
+        </FadeIn>
       </div>
       <div className="mx-auto w-full max-w-6xl px-5 pb-[30px] sm:px-8">
         <div className="mx-auto w-full">

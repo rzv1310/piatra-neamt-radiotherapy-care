@@ -7,6 +7,13 @@ describe("Sitemap content dates", () => {
   it("uses the owner's page-specific editorial policy update date", () => {
     expect(sitemapEntries().find((entry) => entry.path === "/politica-editoriala")?.lastModified).toBe("2026-12-15");
   });
+  it("includes the CAS page with its own publication date", () => {
+    expect(sitemapEntries().find((entry) => entry.path === "/radioterapie-decontata-cas")).toMatchObject({
+      lastModified: "2026-12-15",
+      priority: 0.8,
+      changeFrequency: "monthly",
+    });
+  });
   it("omits fallback dates on pages without their own review date", () => {
     const entries = sitemapEntries();
     for (const path of ["/", "/servicii", "/afectiuni", "/contact", "/dr-tudor-ciobanu", "/termeni", "/confidentialitate", "/informare-pacient", "/drepturi-pacient"]) {

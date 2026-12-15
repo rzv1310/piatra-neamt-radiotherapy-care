@@ -1,0 +1,262 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#webpage",
+      "name": "Radioterapie prin CAS în Piatra Neamț | Dr. Tudor Ciobanu",
+      "headline": "Radioterapie decontată prin CAS în Piatra Neamț",
+      "description": "Află cum poți beneficia de radioterapie decontată prin CAS în Piatra Neamț, ce documente sunt necesare și cum te programezi la Dr. Tudor Ciobanu.",
+      "url": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas",
+      "inLanguage": "ro-RO",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/#website"
+      },
+      "author": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "reviewedBy": {
+        "@id": "https://radioterapiepiatraneamt.ro/#physician"
+      },
+      "about": [
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+        },
+        {
+          "@id": "https://radioterapiepiatraneamt.ro/#physician"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure"
+      },
+      "breadcrumb": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#faq"
+      }
+    },
+    {
+      "@type": "RadiationTherapy",
+      "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure",
+      "name": "Radioterapie decontată prin CAS în Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas",
+      "description": "Radioterapie pentru pacienții oncologici eligibili, decontată în cadrul Programului Național de Oncologie, în funcție de indicația medicală și de condițiile de acces la program.",
+      "relevantSpecialty": "https://schema.org/Oncologic",
+      "mainEntityOfPage": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#webpage"
+      },
+      "preparation": "Documentele administrative și medicale necesare se verifică înainte de tratament. Acestea pot include actul de identitate, cardul național de sănătate sau documentul care îl înlocuiește, biletul de trimitere atunci când este necesar pentru consultație, rezultatul examenului histopatologic, investigațiile imagistice, scrisorile medicale și documentele tratamentelor anterioare.",
+      "howPerformed": "Parcursul include programarea, consultația de radioterapie, verificarea documentelor pentru decontare, CT-ul de simulare, pregătirea planului individual de tratament și ședințele de radioterapie. Tehnica este aleasă în funcție de localizarea tumorii, dimensiunea acesteia, organele aflate în apropiere și obiectivul tratamentului."
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://radioterapiepiatraneamt.ro/#clinic",
+      "name": "Radioterapie Piatra Neamt",
+      "alternateName": "Radioterapie Piatra Neamț",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "description": "Consultații, planificarea tratamentului și monitorizare în radioterapie oncologică în Piatra Neamț, cu Dr. Tudor Ciobanu.",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "publishingPrinciples": "https://radioterapiepiatraneamt.ro/politica-editoriala",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-4.webp",
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "programări",
+        "telephone": "+40745987084",
+        "email": "contact@radioterapiepiatraneamt.ro",
+        "availableLanguage": "ro",
+        "url": "https://radioterapiepiatraneamt.ro/contact"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.9328626,
+        "longitude": 26.4003319
+      },
+      "hasMap": "https://maps.app.goo.gl/AFpERQPdHds9yvhVA",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Piatra Neamț"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Județul Neamț"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday"
+        ],
+        "opens": "08:00:00",
+        "closes": "18:00:00"
+      },
+      "availableService": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#procedure"
+      }
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://radioterapiepiatraneamt.ro/#physician",
+      "name": "Dr. Tudor Ciobanu",
+      "jobTitle": "Medic specialist în radioterapie",
+      "medicalSpecialty": "https://schema.org/Oncologic",
+      "url": "https://radioterapiepiatraneamt.ro/dr-tudor-ciobanu",
+      "practicesAt": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "cabinet nr. 1, Strada Ion Ionescu de la Brad 31H",
+        "addressLocality": "Piatra Neamț",
+        "addressRegion": "Neamț",
+        "postalCode": "610209",
+        "addressCountry": "RO"
+      },
+      "telephone": "+40745987084",
+      "email": "contact@radioterapiepiatraneamt.ro",
+      "image": "https://radioterapiepiatraneamt.ro/images/dr-tudor-ciobanu-1.webp"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://radioterapiepiatraneamt.ro/#website",
+      "url": "https://radioterapiepiatraneamt.ro/",
+      "name": "Radioterapie Piatra Neamț",
+      "inLanguage": "ro-RO",
+      "publisher": {
+        "@id": "https://radioterapiepiatraneamt.ro/#clinic"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://radioterapiepiatraneamt.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Radioterapie decontată prin CAS",
+          "item": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#faq",
+      "name": "Întrebări frecvente despre radioterapia decontată prin CAS",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Radioterapia este gratuită pentru pacienții cu cancer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pentru pacienții eligibili, serviciile de radioterapie incluse în Programul Național de Oncologie sunt decontate integral prin CNAS. Eventualele servicii suplimentare care nu sunt incluse în decontare trebuie verificate înainte de efectuarea lor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cât costă o ședință de radioterapie prin CAS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dacă tratamentul tău este inclus în programul de decontare, nu plătești individual fiecare ședință de radioterapie acoperită prin program."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Consultația inițială de radioterapie este decontată?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultația în ambulatoriu poate fi decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare. La programare, poți verifica dacă consultația solicitată la Dr. Tudor Ciobanu se poate efectua prin CAS sau în regim privat și care este eventualul tarif."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot veni fără bilet de trimitere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Poți solicita o programare și dacă nu ai încă bilet de trimitere. Înainte de consultație, verificăm ce documente sunt necesare în funcție de serviciul solicitat și de modalitatea de plată."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot beneficia de radioterapie prin CAS într-o clinică privată?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Centrele medicale private care au contract cu sistemul public de asigurări pentru serviciile respective pot efectua tratamente de radioterapie decontate pentru pacienții eligibili."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Radioterapia stereotaxică este decontată prin CAS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Radioterapia stereotaxică este inclusă între serviciile prevăzute în cadrul subprogramului național de radioterapie. Indicația medicală, eligibilitatea și disponibilitatea procedurii se verifică pentru fiecare pacient în parte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Trebuie să mă internez pe toată durata radioterapiei?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De regulă, radioterapia externă se efectuează în regim de spitalizare de zi. Vii la ședință și te poți întoarce acasă în aceeași zi, dacă starea generală îți permite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot face radioterapie în Piatra Neamț dacă am fost operat în alt oraș?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Adu raportul intervenției chirurgicale, rezultatul examenului histopatologic, scrisoarea medicală și investigațiile disponibile. Pe baza acestora, stabilim dacă radioterapia este indicată și când poate începe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce fac dacă nu figurez ca asigurat în sistemul CNAS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contactează centrul medical și casa de asigurări pentru verificarea situației tale. Pentru pacienții oncologici există prevederi speciale privind accesul la servicii medicale. Nu amâna solicitarea unei evaluări din cauza unei neclarități administrative."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pot solicita o a doua opinie înainte să încep radioterapia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Poți veni cu recomandarea primită și cu dosarul medical. Îți explic de ce a fost propus tratamentul, ce alternative există și ce presupune fiecare variantă. Condițiile de plată ale consultației pentru a doua opinie se confirmă la programare."
+          }
+        }
+      ]
+    }
+  ]
+}

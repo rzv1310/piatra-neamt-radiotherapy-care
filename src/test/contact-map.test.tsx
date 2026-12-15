@@ -2,6 +2,9 @@ import { act, cleanup, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import ContactPage from "../site/pages/contact";
 
+vi.mock("../site/next/link", () => ({
+  default: ({ children, href, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => <a href={href} {...props}>{children}</a>,
+}));
 vi.mock("../site/_components/layout/Plate", () => ({ Plate: ({ children }: { children: React.ReactNode }) => <div>{children}</div> }));
 vi.mock("../site/_components/ui/motion/FadeIn", () => ({ FadeIn: ({ children }: { children: React.ReactNode }) => <div>{children}</div> }));
 vi.mock("../site/_components/ui/motion/Stagger", () => {
