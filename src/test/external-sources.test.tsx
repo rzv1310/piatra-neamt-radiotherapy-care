@@ -1,7 +1,7 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { SourcesSection } from "../site/_components/sections/SourcesSection";
-import { editorialSources, medicalPageSources } from "../site/_lib/external-sources";
+import { editorialSources, medicalPageSources, SOURCES_DISCLAIMER } from "../site/_lib/external-sources";
 
 const expectedMedicalUrls: Record<string, string[]> = {
   "/servicii/radioterapie-curativa": [
@@ -114,6 +114,15 @@ describe("external medical sources", () => {
       }
       unmount();
     }
+  });
+
+  it("shows the exact shared medical disclaimer after the sources", () => {
+    const sources = Object.values(medicalPageSources)[0] ?? [];
+    const { container } = render(<SourcesSection sources={sources} />);
+    const list = screen.getByRole("list");
+    const disclaimer = screen.getByText(SOURCES_DISCLAIMER);
+    expect(list.nextElementSibling).toBe(disclaimer);
+    expect(container.querySelectorAll("p")).toHaveLength(1);
   });
 
   it("keeps the eight supplied editorial-policy URLs without added parameters", () => {

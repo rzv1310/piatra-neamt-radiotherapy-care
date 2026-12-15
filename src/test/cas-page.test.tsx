@@ -4,6 +4,7 @@ import CasPage, { CAS_LAST_REVIEWED, CAS_PATH, casFaqs, metadata } from "../site
 import { DecontareCas } from "../site/_components/sections/DecontareCas";
 import { primaryNav } from "../site/_lib/nav";
 import casSchema from "../site/_lib/radioterapie-decontata-cas-schema.json";
+import { SOURCES_DISCLAIMER } from "../site/_lib/external-sources";
 
 vi.mock("../site/next/link", () => ({
   default: ({ children, href, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => <a href={href} {...props}>{children}</a>,
@@ -137,8 +138,10 @@ describe("Radioterapie decontată prin CAS", () => {
     });
   });
 
-  it("keeps all three external sources nofollow", () => {
+  it("keeps all three external sources nofollow and replaces the old note with the shared disclaimer", () => {
     const { container } = render(<CasPage />);
+    expect(screen.getByText(SOURCES_DISCLAIMER)).toBeInTheDocument();
+    expect(screen.queryByText(/Informațiile privind decontarea serviciilor medicale se pot modifica/)).not.toBeInTheDocument();
     for (const href of [
       "https://cnas.ro/wp-content/uploads/2024/06/PROGRAMUL-NATIONAL-DE-ONCOLOGIE.pdf",
       "https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/",

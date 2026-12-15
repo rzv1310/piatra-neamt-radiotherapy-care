@@ -11,6 +11,7 @@ import { ReviewedBy } from "../_components/ui/ReviewedBy";
 import { clinic } from "../_lib/clinic";
 import { doctor } from "../_lib/doctor";
 import { photos } from "../_lib/images";
+import { SOURCES_DISCLAIMER } from "../_lib/external-sources";
 import { buildMetadata } from "../_lib/site";
 
 export const CAS_PATH = "/radioterapie-decontata-cas";
@@ -466,7 +467,7 @@ export default function CasPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-7 border-t border-line pt-6 text-[14px] leading-7 text-muted">Informațiile privind decontarea serviciilor medicale se pot modifica în funcție de reglementările în vigoare și de condițiile contractuale ale furnizorului. Eligibilitatea și documentele necesare se confirmă înainte de efectuarea serviciilor.</p>
+          <p className="mt-7 border-t border-line pt-6 text-[14px] leading-7 text-muted">{SOURCES_DISCLAIMER}</p>
         </section>
       </Plate>
     </>

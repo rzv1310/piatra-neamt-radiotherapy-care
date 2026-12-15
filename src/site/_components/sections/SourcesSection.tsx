@@ -1,4 +1,4 @@
-import type { ExternalSource } from "../../_lib/external-sources";
+import { SOURCES_DISCLAIMER, type ExternalSource } from "../../_lib/external-sources";
 
 export function SourcesSection({ sources }: { sources: readonly ExternalSource[] }) {
   return (
@@ -18,6 +18,7 @@ export function SourcesSection({ sources }: { sources: readonly ExternalSource[]
           </li>
         ))}
       </ul>
+      <p className="mt-7 border-t border-line pt-6 text-[14px] leading-7 text-muted">{SOURCES_DISCLAIMER}</p>
     </section>
   );
 }

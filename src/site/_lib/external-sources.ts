@@ -3,6 +3,8 @@ export type ExternalSource = {
   href: string;
 };
 
+export const SOURCES_DISCLAIMER = "Informațiile prezentate au caracter informativ și nu înlocuiesc consultația medicală. Indicația de radioterapie, tehnica utilizată, durata tratamentului și numărul de ședințe se stabilesc individual, în funcție de diagnostic și de situația clinică a fiecărui pacient. Recomandările medicale și condițiile de decontare se pot modifica în funcție de evoluția ghidurilor clinice și a reglementărilor în vigoare.";
+
 export const medicalPageSources: Record<string, readonly ExternalSource[]> = {
   "/servicii/radioterapie-curativa": [
     { label: "National Cancer Institute - Radioterapia în tratamentul cancerului", href: "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy" },
