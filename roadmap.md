@@ -47,4 +47,8 @@
 - [x] Butoane call și WhatsApp cu lățimi egale pe desktop
 - [x] Verificare la șase lățimi și teste existente
 
+## Reducere suplimentară h1 CAS pe mobil
+- [x] H1 cu încă 2px mai mic doar sub 768px
+- [x] Verificare mobil și teste existente
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.
