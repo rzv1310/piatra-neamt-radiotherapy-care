@@ -91,7 +91,7 @@ export function Hero() {
           <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 max-md:text-white sm:text-[18px]">
             <span className="max-md:block">Ai primit o recomandare</span>{" "}pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
             <Link href="/servicii" className="underline decoration-paper/40 max-md:decoration-current underline-offset-4 hover:decoration-paper max-md:hover:decoration-current">opțiuni de tratament</Link>{" "}
-            ai, cum se desfășoară și care sunt pașii următori.
+            ai, cât durează și care sunt pașii următori.
           </p>
 
           <div className="mt-8 flex flex-col items-start gap-3 max-md:-translate-y-[25px] max-md:[@media(max-height:650px)]:mt-2 max-md:[@media(max-height:650px)]:gap-1">
