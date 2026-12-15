@@ -197,7 +197,7 @@
           "name": "Consultația inițială de radioterapie este decontată?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Consultația în ambulatoriu poate fi decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare. La programare, poți verifica dacă consultația solicitată la Dr. Tudor Ciobanu se poate efectua prin CAS sau în regim privat și care este eventualul tarif."
+            "text": "Consultația în ambulatoriu este decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare."
           }
         },
         {

@@ -29,6 +29,8 @@
   --color-coral-soft: #efe2d2;
   --color-sage: #a8987f;
   --color-clay: #ad9067;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #20bd5a;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
     sans-serif;

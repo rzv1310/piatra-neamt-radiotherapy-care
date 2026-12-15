@@ -35,7 +35,7 @@ describe("Radioterapie decontată prin CAS", () => {
   it("renders the supplied sections, FAQs and treatment and condition links", () => {
     const { container } = render(<CasPage />);
     expect(screen.getByRole("heading", { level: 1, name: "Radioterapie decontată prin CAS în Piatra Neamț" })).toBeInTheDocument();
-    expect(screen.getAllByText("centrul Amethyst precizează că nu solicită bilet de internare.", { exact: false })).toHaveLength(1);
+    expect(screen.getAllByText("nu solicităm bilet de internare.", { exact: false })).toHaveLength(1);
     expect(container.querySelectorAll("details")).toHaveLength(10);
     for (const href of [
       "/servicii/radioterapie-curativa",
@@ -54,7 +54,47 @@ describe("Radioterapie decontată prin CAS", () => {
     ]) {
       expect(container.querySelector(`a[href="${href}"]`)).not.toBeNull();
     }
-    expect(container.querySelector('a[href="https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/"]')).toHaveAttribute("rel", expect.stringContaining("nofollow"));
+  });
+
+  it("uses the WhatsApp button and removes the phone number from the schedule line", () => {
+    render(<CasPage />);
+    const whatsapp = screen.getByRole("link", { name: "Scrie-mi pe WhatsApp" });
+    expect(whatsapp).toHaveAttribute("href", "https://wa.me/40745987084");
+    expect(whatsapp).toHaveAttribute("target", "_blank");
+    expect(whatsapp).toHaveAttribute("rel", expect.stringContaining("noopener"));
+    expect(screen.queryByRole("link", { name: "Trimite o solicitare de programare" })).not.toBeInTheDocument();
+    expect(screen.queryByText(/0745 987 084 · Luni-vineri, 08:00-18:00/)).not.toBeInTheDocument();
+    expect(screen.getAllByText("Luni-vineri, 08:00-18:00")).not.toHaveLength(0);
+  });
+
+  it("shows only linked treatment titles as bullets and removes the treatment location summary", () => {
+    render(<CasPage />);
+    const treatmentList = screen.getByRole("list", { name: "Tipuri de radioterapie" });
+    expect(treatmentList.querySelectorAll("li")).toHaveLength(7);
+    expect(treatmentList.querySelectorAll("a")).toHaveLength(7);
+    expect(treatmentList).not.toHaveTextContent("Tratament cu intenție de vindecare");
+    expect(treatmentList).not.toHaveTextContent("Tehnici care permit adaptarea");
+    expect(screen.queryByText(/Locul tratamentului/)).not.toBeInTheDocument();
+  });
+
+  it("uses the revised scheduling step and initial-consultation answer", () => {
+    render(<CasPage />);
+    expect(screen.getByText(/Mă suni la/)).toHaveTextContent("Mă suni la 0745 987 084 sau completezi formularul de programare.");
+    expect(casFaqs).toContainEqual({
+      q: "Consultația inițială de radioterapie este decontată?",
+      a: "Consultația în ambulatoriu este decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare.",
+    });
+  });
+
+  it("keeps all three external sources nofollow", () => {
+    const { container } = render(<CasPage />);
+    for (const href of [
+      "https://cnas.ro/wp-content/uploads/2024/06/PROGRAMUL-NATIONAL-DE-ONCOLOGIE.pdf",
+      "https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/",
+      "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/",
+    ]) {
+      expect(container.querySelector(`a[href="${href}"]`)).toHaveAttribute("rel", expect.stringContaining("nofollow"));
+    }
   });
 
   it("adds the requested navigation item and homepage call to action", () => {

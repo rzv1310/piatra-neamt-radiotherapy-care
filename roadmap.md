@@ -25,4 +25,10 @@
 - [x] Intrare în sitemapul TypeScript și XML
 - [x] Teste automate și verificare mobil/desktop
 
+## Corecturi pagina Radioterapie decontată prin CAS
+- [x] Buton WhatsApp, program și texte actualizate
+- [x] Lista tratamentelor simplificată la titluri cu marcatori
+- [x] Răspuns FAQ sincronizat în schema paginii
+- [x] Teste automate și verificare mobil/desktop
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.

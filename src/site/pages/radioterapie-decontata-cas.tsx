@@ -3,7 +3,7 @@ import Image from "../next/image";
 import Link from "../next/link";
 import { Plate } from "../_components/layout/Plate";
 import { MapEmbed } from "../_components/sections/MapEmbed";
-import { ArrowIcon, Button } from "../_components/ui/Button";
+import { ArrowIcon, Button, btnBase } from "../_components/ui/Button";
 import { Breadcrumbs } from "../_components/ui/Breadcrumbs";
 import { FaqAccordion } from "../_components/ui/FaqAccordion";
 import { Eyebrow } from "../_components/ui/Section";
@@ -27,41 +27,13 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const treatments = [
-  {
-    title: "Radioterapie curativă",
-    href: "/servicii/radioterapie-curativa",
-    description: "Tratament cu intenție de vindecare sau de control pe termen lung al bolii, administrat singur sau în asociere cu alte tratamente oncologice.",
-  },
-  {
-    title: "Radioterapie paliativă",
-    href: "/servicii/radioterapie-paliativa",
-    description: "Tratament pentru ameliorarea simptomelor provocate de cancer, precum durerea asociată metastazelor osoase. În anumite situații, poate fi suficientă o singură ședință.",
-  },
-  {
-    title: "Radioterapie IMRT / VMAT",
-    href: "/servicii/imrt-vmat",
-    description: "Tehnici care permit adaptarea distribuției dozei de radiații la forma zonei tratate, cu scopul de a proteja cât mai mult țesuturile sănătoase din apropiere.",
-  },
-  {
-    title: "Radiochirurgie stereotaxică SRS",
-    href: "/servicii/srs",
-    description: "Tratament de înaltă precizie pentru anumite leziuni intracraniene, realizat fără incizie chirurgicală.",
-  },
-  {
-    title: "Radioterapie stereotaxică SRT / SBRT",
-    href: "/servicii/srt-sbrt",
-    description: "Tratament administrat într-un număr redus de ședințe, pentru pacienți atent selecționați, în funcție de caracteristicile și localizarea leziunilor.",
-  },
-  {
-    title: "Radioterapie ghidată imagistic IGRT",
-    href: "/servicii/igrt",
-    description: "Tehnică prin care verificăm poziția zonei de tratament cu ajutorul imaginilor obținute înaintea iradierii, conform planului terapeutic.",
-  },
-  {
-    title: "DIBH - Tehnica retenției inspiratorii profunde",
-    href: "/servicii/dibh",
-    description: "Tehnică de control al respirației utilizată, printre altele, pentru reducerea dozei de radiații primite de inimă în timpul tratamentului cancerului de sân stâng.",
-  },
+  { title: "Radioterapie curativă", href: "/servicii/radioterapie-curativa" },
+  { title: "Radioterapie paliativă", href: "/servicii/radioterapie-paliativa" },
+  { title: "Radioterapie IMRT / VMAT", href: "/servicii/imrt-vmat" },
+  { title: "Radiochirurgie stereotaxică SRS", href: "/servicii/srs" },
+  { title: "Radioterapie stereotaxică SRT / SBRT", href: "/servicii/srt-sbrt" },
+  { title: "Radioterapie ghidată imagistic IGRT", href: "/servicii/igrt" },
+  { title: "DIBH - Tehnica retenției inspiratorii profunde", href: "/servicii/dibh" },
 ] as const;
 
 const treatedConditions = [
@@ -95,7 +67,7 @@ const medicalDocuments = [
 const steps = [
   {
     title: "Soliciți o programare",
-    body: <>Suni la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau completezi <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact">formularul de programare</Link>.</>,
+    body: <>Mă suni la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau completezi <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact">formularul de programare</Link>.</>,
     extra: "Poți solicita o consultație și dacă ai primit deja o recomandare de radioterapie într-un alt centru medical.",
   },
   {
@@ -143,7 +115,7 @@ export const casFaqs = [
   },
   {
     q: "Consultația inițială de radioterapie este decontată?",
-    a: "Consultația în ambulatoriu poate fi decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare. La programare, poți verifica dacă consultația solicitată la Dr. Tudor Ciobanu se poate efectua prin CAS sau în regim privat și care este eventualul tarif.",
+    a: "Consultația în ambulatoriu este decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare.",
   },
   {
     q: "Pot veni fără bilet de trimitere?",
@@ -245,9 +217,17 @@ export default function CasPage() {
                 <ReviewedBy lastReviewed={CAS_LAST_REVIEWED} />
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                   <Button href={`tel:${clinic.contact.phoneHref}`}>Sună pentru programare<ArrowIcon /></Button>
-                  <Button href="/contact" variant="ghost">Trimite o solicitare de programare</Button>
+                  <a
+                    href={`https://wa.me/${clinic.contact.phoneHref.replace(/\D/g, "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${btnBase} bg-whatsapp text-ink hover:bg-whatsapp-hover`}
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" className="shrink-0" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41" /></svg>
+                    Scrie-mi pe WhatsApp
+                  </a>
                 </div>
-                <p className="mt-4 text-[13px] leading-5 text-muted">{phoneDisplay} · {clinic.hours.days}, {clinic.hours.time}</p>
+                <p className="mt-4 text-[13px] leading-5 text-muted">{clinic.hours.days}, {clinic.hours.time}</p>
               </div>
             </div>
           </header>
@@ -263,7 +243,6 @@ export default function CasPage() {
                 <li><strong className="text-ink">Ședințe de radioterapie</strong> - decontate integral pentru pacienții eligibili, în cadrul programului.</li>
                 <li><strong className="text-ink">Numărul de ședințe</strong> - stabilit în funcție de diagnostic și de indicația medicală.</li>
                 <li><strong className="text-ink">Internare peste noapte</strong> - de regulă, nu este necesară.</li>
-                <li><strong className="text-ink">Locul tratamentului</strong> - Piatra Neamț, Strada Ion Ionescu de la Brad 31H.</li>
                 <li><strong className="text-ink">Pacienți din alte județe</strong> - pot solicita tratament în Piatra Neamț.</li>
               </ul>
             </div>
@@ -287,14 +266,13 @@ export default function CasPage() {
           <ContentSection index="03" eyebrow="Servicii medicale" title="Ce tipuri de radioterapie pot fi decontate?">
             <p>Tehnica de radioterapie este aleasă în funcție de localizarea tumorii, dimensiunea acesteia, organele aflate în apropiere și obiectivul tratamentului.</p>
             <p>În Piatra Neamț sunt disponibile mai multe tehnici de radioterapie externă, inclusiv tehnici moderne de iradiere cu intensitate modulată și tratamente stereotaxice.</p>
-            <div className="grid max-w-none gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul aria-label="Tipuri de radioterapie" className="list-disc space-y-3 pl-5">
               {treatments.map((treatment) => (
-                <Link key={treatment.href} href={treatment.href} className="group flex h-full flex-col rounded-2xl border border-line bg-sand p-5 transition-colors hover:border-teal/50">
-                  <span className="font-serif text-[20px] leading-tight text-ink transition-colors group-hover:text-teal-deep">{treatment.title}</span>
-                  <span className="mt-3 text-[14px] leading-6 text-muted">{treatment.description}</span>
-                </Link>
+                <li key={treatment.href}>
+                  <Link href={treatment.href} className="font-semibold text-teal-deep underline-offset-4 hover:underline">{treatment.title}</Link>
+                </li>
               ))}
-            </div>
+            </ul>
             <p>Disponibilitatea și condițiile de decontare pentru procedura recomandată se confirmă individual, înainte de începerea tratamentului.</p>
             <p><Link href="/servicii" className="inline-flex items-center gap-2 font-semibold text-teal-deep underline-offset-4 hover:underline">Vezi toate tratamentele și tehnicile de radioterapie<ArrowIcon /></Link></p>
           </ContentSection>
@@ -316,7 +294,7 @@ export default function CasPage() {
           <ContentSection index="05" eyebrow="Biletul de trimitere" title="Este necesar un bilet de trimitere pentru radioterapie?">
             <p>Depinde de serviciul medical pentru care te programezi.</p>
             <p>Pentru consultația de radioterapie în ambulatoriu, decontată prin CAS, este necesar, de regulă, un bilet de trimitere eliberat de medicul de familie sau de un medic specialist aflat în contract cu casa de asigurări.</p>
-            <p>Pentru tratamentul de radioterapie efectuat prin Programul Național de Oncologie, în regim de spitalizare de zi, centrul Amethyst precizează că nu solicită bilet de internare.</p>
+            <p>Pentru tratamentul de radioterapie efectuat prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicităm bilet de internare.</p>
             <p>Recomandarea medicală, documentele care confirmă diagnosticul și verificarea eligibilității rămân importante pentru stabilirea tratamentului.</p>
             <p>Dacă nu știi ce tip de trimitere trebuie să ceri sau ai deja un bilet și vrei să afli dacă este potrivit, contactează cabinetul înainte de programare.</p>
           </ContentSection>
