@@ -5,7 +5,6 @@ import { MapEmbed } from "../_components/sections/MapEmbed";
 import { ContactForm } from "../_components/sections/ContactForm";
 import { FadeIn } from "../_components/ui/motion/FadeIn";
 import { Stagger, StaggerItem } from "../_components/ui/motion/Stagger";
-import { Eyebrow } from "../_components/ui/Section";
 import { Breadcrumbs } from "../_components/ui/Breadcrumbs";
 import { clinic } from "../_lib/clinic";
 import { buildMetadata } from "../_lib/site";
@@ -42,15 +41,7 @@ export default function ContactPage() {
     <Plate tone="page">
       <div className="relative mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <FadeIn>
-          <Breadcrumbs
-            items={[{ href: "/", label: "Acasă" }, { label: "Contact și programare" }]}
-          />
-        </FadeIn>
-        <FadeIn>
-          <div className="mt-8">
-            <Eyebrow>Programare și contact</Eyebrow>
-          </div>
-          <h1 className="mt-5 max-w-3xl font-serif text-h2 text-ink">
+          <h1 className="max-w-3xl font-serif text-h2 text-ink">
             Sună pentru un consult de radioterapie în Piatra Neamț
           </h1>
         </FadeIn>
@@ -110,10 +101,25 @@ export default function ContactPage() {
           </FadeIn>
         </Stagger>
       </div>
-      <div className="mx-auto w-full max-w-6xl pb-[40px] md:px-8">
+      <div className="mx-auto w-full max-w-6xl pb-[30px] md:px-8">
         <div className="mx-auto w-[70%] md:w-full">
-          <MapEmbed src={clinic.maps.embed} height={mapHeight} />
+          <div className="overflow-hidden rounded-[10px]">
+            <MapEmbed src={clinic.maps.embed} height={mapHeight} />
+          </div>
+          <a
+            href={clinic.maps.address}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-[40px] inline-flex min-h-12 w-full items-center justify-center rounded-[9px] bg-teal-deep px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-deep"
+          >
+            Obține indicații
+          </a>
         </div>
+        <FadeIn className="mt-10 px-5 md:px-0">
+          <Breadcrumbs
+            items={[{ href: "/", label: "Acasă" }, { label: "Contact și programare" }]}
+          />
+        </FadeIn>
       </div>
     </Plate>
   );
