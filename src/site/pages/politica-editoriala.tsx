@@ -3,6 +3,7 @@ import Link from "../next/link";
 import { LegalArticle } from "../_components/sections/LegalArticle";
 import { clinic } from "../_lib/clinic";
 import { buildMetadata } from "../_lib/site";
+import { editorialSources, type ExternalSource } from "../_lib/external-sources";
 
 export const metadata: Metadata = buildMetadata({
   title: { absolute: "Politica editorială | Radioterapie Piatra Neamț" },
@@ -11,6 +12,19 @@ export const metadata: Metadata = buildMetadata({
   type: "article",
   modifiedTime: "2026-12-15",
 });
+
+function EditorialSourceLink({ source }: { source: ExternalSource }) {
+  return (
+    <a
+      href={source.href}
+      target="_blank"
+      rel="nofollow noopener noreferrer"
+      className="text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal"
+    >
+      {source.label}
+    </a>
+  );
+}
 
 export default function Page() {
   return (
@@ -48,14 +62,14 @@ export default function Page() {
       <table className="w-full table-fixed border-collapse text-left text-[13px] leading-6 sm:text-[15px]">
         <thead><tr><th scope="col" className="border-b border-line p-2 align-top font-semibold text-ink">Organizație</th><th scope="col" className="border-b border-line p-2 align-top font-semibold text-ink">Domeniu de referință</th></tr></thead>
         <tbody>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">ESTRO - European Society for Radiotherapy and Oncology</td><td className="border-b border-line p-2 align-top wrap-break-word">Radioterapie și oncologie</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">ASTRO - American Society for Radiation Oncology</td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri și recomandări de radioterapie</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">ESMO - European Society for Medical Oncology</td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri europene de tratament oncologic</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">NCCN - National Comprehensive Cancer Network</td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri de practică clinică în oncologie</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">NCI - National Cancer Institute</td><td className="border-b border-line p-2 align-top wrap-break-word">Informații despre cancer și opțiunile de tratament</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">IAEA - International Atomic Energy Agency</td><td className="border-b border-line p-2 align-top wrap-break-word">Utilizarea radiațiilor în medicină și radioprotecție</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">PubMed - National Library of Medicine</td><td className="border-b border-line p-2 align-top wrap-break-word">Literatură medicală și studii științifice</td></tr>
-          <tr><td className="border-b border-line p-2 align-top wrap-break-word">Organizația Mondială a Sănătății</td><td className="border-b border-line p-2 align-top wrap-break-word">Sănătate publică și informații epidemiologice</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.ESTRO} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Radioterapie și oncologie</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.ASTRO} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri și recomandări de radioterapie</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.ESMO} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri europene de tratament oncologic</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.NCCN} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Ghiduri de practică clinică în oncologie</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.NCI} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Informații despre cancer și opțiunile de tratament</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.IAEA} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Utilizarea radiațiilor în medicină și radioprotecție</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.PubMed} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Literatură medicală și studii științifice</td></tr>
+          <tr><td className="border-b border-line p-2 align-top wrap-break-word"><EditorialSourceLink source={editorialSources.OMS} /></td><td className="border-b border-line p-2 align-top wrap-break-word">Sănătate publică și informații epidemiologice</td></tr>
         </tbody>
       </table>
       <p>Selectăm sursele în funcție de subiectul fiecărui material, de actualitatea informațiilor și de relevanța acestora pentru practica medicală.</p>

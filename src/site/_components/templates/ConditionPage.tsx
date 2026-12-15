@@ -1,6 +1,7 @@
 import { notFound } from "../../next/navigation";
 import { conditions, getCondition } from "../../_lib/conditions";
 import { getService } from "../../_lib/services";
+import { medicalPageSources } from "../../_lib/external-sources";
 import { conditionPath, servicePath } from "../../_lib/site";
 import { LinkSection } from "../sections/LinkSection";
 import { ContentPage } from "./ContentPage";
@@ -26,6 +27,7 @@ export function ConditionPage({ slug }: { slug: string }) {
       intro={condition.intro}
       lastReviewed={condition.lastReviewed}
       sections={condition.sections}
+      sources={medicalPageSources[conditionPath(condition.slug)]}
       pillsLabel="Tehnici folosite"
       pills={techniques.map((s) => s.title)}
       faq={condition.faq}

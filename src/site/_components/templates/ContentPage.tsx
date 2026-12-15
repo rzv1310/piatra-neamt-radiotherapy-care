@@ -11,6 +11,8 @@ import { FadeIn } from "../ui/motion/FadeIn";
 import { MagneticButton } from "../ui/motion/MagneticButton";
 import { TextReveal } from "../ui/motion/TextReveal";
 import { ReviewedBy } from "../ui/ReviewedBy";
+import type { ExternalSource } from "../../_lib/external-sources";
+import { SourcesSection } from "../sections/SourcesSection";
 
 export type ContentPageProps = {
   breadcrumb: Crumb[];
@@ -20,6 +22,7 @@ export type ContentPageProps = {
   intro: string | readonly string[];
   lastReviewed: string;
   sections: readonly ContentSection[];
+  sources?: readonly ExternalSource[];
   /** "Pe scurt" card contents rendered next to the intro. */
   summaryTitle?: string;
   summaryItems?: readonly string[];
@@ -163,6 +166,12 @@ export function ContentPage(props: ContentPageProps) {
       <Plate tone="dark" fill={false}>
         <ContactCta />
       </Plate>
+
+      {props.sources?.length ? (
+        <Plate tone="page" fill={false}>
+          <SourcesSection sources={props.sources} />
+        </Plate>
+      ) : null}
     </>
   );
 }

@@ -2,6 +2,7 @@ import Link from "../../next/link";
 import { notFound } from "../../next/navigation";
 import { conditionsFor } from "../../_lib/conditions";
 import { getService, relatedServices } from "../../_lib/services";
+import { medicalPageSources } from "../../_lib/external-sources";
 import { conditionPath, servicePath } from "../../_lib/site";
 import { LinkSection } from "../sections/LinkSection";
 import { ContentPage } from "./ContentPage";
@@ -37,6 +38,7 @@ export function ServicePage({ slug }: { slug: string }) {
       intro={service.intro}
       lastReviewed={service.lastReviewed}
       sections={service.sections}
+      sources={medicalPageSources[servicePath(service.slug)]}
       summaryTitle="Cum decurge"
       summaryItems={service.detail}
       pillsLabel="Indicații frecvente"
