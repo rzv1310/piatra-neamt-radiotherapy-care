@@ -88,13 +88,13 @@ export function Hero() {
               text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
               className="font-serif text-[calc(clamp(1.1rem,6vw,4rem)+2px)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-white"
             />
-            <p className="mt-2 flex items-center gap-2 text-[13px] leading-5 text-teal-deep [text-shadow:none] md:absolute md:bottom-[calc(100%+20px)] md:left-0 md:mt-0">
+            <p className="mt-2 flex items-center gap-2 text-[13px] leading-5 text-white [text-shadow:none] md:absolute md:bottom-[calc(100%+20px)] md:left-0 md:mt-0">
               <span className="font-bold">5<span className="sr-only"> stele</span></span>
-              <span aria-hidden="true" className="flex gap-0.5 text-teal-deep">
+              <span aria-hidden="true" className="flex gap-0.5 text-white">
                 {[0, 1, 2, 3, 4].map((star) => (
                   <svg key={star} viewBox="0 0 24 24" className="size-4 shrink-0" fill="currentColor">
                     <path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z" />
-                    <path className="hero-review-shine" style={{ animationDelay: `${star * 180}ms` }} fill="var(--color-paper)" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z" />
+                    <path className="hero-review-shine" style={{ animationDelay: `${star * 180}ms` }} fill="var(--color-teal-deep)" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z" />
                   </svg>
                 ))}
               </span>
