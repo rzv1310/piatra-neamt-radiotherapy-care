@@ -77,7 +77,7 @@ export function Hero() {
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[#1f1810]/45 md:bg-transparent md:bg-gradient-to-b md:from-[#1f1810]/30 md:via-[#1f1810]/20 md:to-[#1f1810]/85"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1f1810]/30 via-[#1f1810]/20 to-[#1f1810]/85"
       />
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
@@ -86,11 +86,11 @@ export function Hero() {
           <TextReveal
             as="h1"
             text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
-            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
+            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-black"
           />
-          <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 sm:text-[18px]">
+          <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 max-md:text-black sm:text-[18px]">
             Ai primit o recomandare pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
-            <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiuni de tratament</Link>{" "}
+            <Link href="/servicii" className="underline decoration-paper/40 max-md:decoration-current underline-offset-4 hover:decoration-paper max-md:hover:decoration-current">opțiuni de tratament</Link>{" "}
             ai, cum se desfășoară și care sunt pașii următori.
           </p>
 
