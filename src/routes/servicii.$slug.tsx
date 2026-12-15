@@ -10,6 +10,7 @@ import srsSchema from "@/site/_lib/srs-schema.json";
 import srtSbrtSchema from "@/site/_lib/srt-sbrt-schema.json";
 import dibhSchema from "@/site/_lib/dibh-schema.json";
 import igrtSchema from "@/site/_lib/igrt-schema.json";
+import { withMedicalPageCitations } from "@/site/_lib/schema-citations";
 
 const serviceSchemas = {
   "radioterapie-curativa": curativeSchema,
@@ -30,12 +31,13 @@ export const Route = createFileRoute("/servicii/$slug")({
   head: ({ loaderData }) => {
     const item = loaderData ? getService(loaderData.slug) : undefined;
     if (!item) return { meta: [{ title: "Pagina nu a fost găsită" }, { name: "robots", content: "noindex" }] };
+    const path = servicePath(item.slug);
     const head = toHead(
       buildMetadata({
         title: { absolute: item.seo.title },
         description: item.seo.description,
         keywords: item.seo.keywords,
-        path: servicePath(item.slug),
+        path,
         type: "article",
         modifiedTime: item.lastReviewed,
       }),
@@ -44,7 +46,7 @@ export const Route = createFileRoute("/servicii/$slug")({
     if (!schema) return head;
     return {
       ...head,
-      scripts: [{ type: "application/ld+json", children: JSON.stringify(schema) }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageCitations(schema, path)) }],
     };
   },
   component: Page,

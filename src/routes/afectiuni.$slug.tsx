@@ -9,8 +9,9 @@ import cancerProstataSchema from "@/site/_lib/cancer-prostata-schema.json";
 import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
 import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schema.json";
 import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
+import { withMedicalPageCitations, type SchemaWithGraph } from "@/site/_lib/schema-citations";
 
-const conditionSchemas: Record<string, object> = {
+const conditionSchemas: Record<string, SchemaWithGraph> = {
   "cancer-san": cancerSanSchema,
   "cancer-cap-gat": cancerCapGatSchema,
   "cancer-prostata": cancerProstataSchema,
@@ -28,19 +29,20 @@ export const Route = createFileRoute("/afectiuni/$slug")({
   head: ({ loaderData }) => {
     const item = loaderData ? getCondition(loaderData.slug) : undefined;
     if (!item) return { meta: [{ title: "Pagina nu a fost găsită" }, { name: "robots", content: "noindex" }] };
+    const path = conditionPath(item.slug);
     const metadata = toHead(
       buildMetadata({
         title: { absolute: item.seo.title },
         description: item.seo.description,
         keywords: item.seo.keywords,
-        path: conditionPath(item.slug),
+        path,
         type: "article",
         modifiedTime: item.lastReviewed,
       }),
     );
     const schema = conditionSchemas[item.slug];
     return schema
-      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(schema) }] }
+      ? { ...metadata, scripts: [{ type: "application/ld+json", children: JSON.stringify(withMedicalPageCitations(schema, path)) }] }
       : metadata;
   },
   component: Page,
