@@ -32,6 +32,7 @@ Cuprinsul va avea titlul „Cuprins”, o listă pe o coloană pe telefon și do
 
 - Adaug identificatorii ceruti pe secțiunile existente și un element de navigare cu numele accesibil „Cuprins”.
 - Ajustez calculul existent pentru linkuri cu ancora, astfel încât să țină cont și de poziția unei secțiuni în interiorul cartonașului paginii, nu doar de începutul cartonașului.
+- Implementez derulare lină pentru toate cele opt salturi, cu o animație controlată care funcționează cu secțiunile suprapuse ale paginii și cu stabilizarea poziției finale. Pentru utilizatorii care preferă mișcare redusă, saltul rămâne instant.
 - Păstrez breadcrumb-ul și revizuirea medicală împreună, deasupra secțiunii despre costuri.
 - Nu modific textele medicale, metadatele, schema JSON-LD sau sitemapul.
 
@@ -39,4 +40,4 @@ Cuprinsul va avea titlul „Cuprins”, o listă pe o coloană pe telefon și do
 
 - Extind testele paginii pentru cele opt etichete, destinații și identificatori unici, plus poziția cuprinsului imediat după introducere.
 - Adaug o verificare pentru saltul la o secțiune interioară paginii.
-- Rulez toate testele și verific în previzualizare fiecare link pe telefon și desktop, inclusiv accesarea directă a adreselor cu ancora.
+- Rulez toate testele și verific în previzualizare fiecare link pe telefon și desktop, inclusiv derularea lină și accesarea directă a adreselor cu ancora.
