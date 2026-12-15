@@ -90,7 +90,7 @@ export function Hero() {
               className="font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-white"
             />
             <p aria-label="recenzii Google de 5 stele" className="mt-2 flex items-center gap-2 text-[13px] leading-5 text-teal-deep [text-shadow:none] md:absolute md:bottom-[calc(100%+20px)] md:left-0 md:mt-0">
-              <span aria-hidden="true">recenzii Google de 5</span>
+              <span aria-hidden="true" className="font-bold">recenzii Google de 5</span>
               <span aria-hidden="true" className="flex gap-0.5 text-teal-deep">
                 {[0, 1, 2, 3, 4].map((star) => (
                   <svg key={star} viewBox="0 0 24 24" className="size-4 shrink-0" fill="currentColor">
