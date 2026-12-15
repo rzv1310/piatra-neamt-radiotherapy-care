@@ -1,4 +1,4 @@
-# Re aranjarea antetului paginii Cancer de prostată
+# Rearanjarea antetului paginii Cancer de prostată
 
 ## Modificări
 
