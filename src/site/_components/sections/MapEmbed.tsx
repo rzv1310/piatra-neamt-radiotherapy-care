@@ -2,7 +2,7 @@ import { useState } from "react";
 import { clinic } from "../../_lib/clinic";
 import { useCookieConsent } from "../layout/CookieConsent";
 
-export function MapEmbed({ src, height }: { src: string; height?: number }) {
+export function MapEmbed({ src, height }: { src: string; height?: number | string }) {
   const consent = useCookieConsent();
   const [adHocLoad, setAdHocLoad] = useState(false);
   const showIframe = consent === "accepted" || adHocLoad;

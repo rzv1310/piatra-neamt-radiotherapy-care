@@ -13,8 +13,8 @@ export function Locatie() {
   ];
 
   return (
-    <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:items-start lg:gap-12">
-      <FadeIn className="lg:col-span-5 lg:self-start">
+    <div className="mx-auto grid w-full min-w-0 max-w-6xl grid-cols-1 gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:items-start lg:gap-12">
+      <FadeIn className="min-w-0 lg:col-span-5 lg:self-start">
         <Eyebrow index="07">Locație</Eyebrow>
         <SectionHeading className="mt-5">
           Unde mă găsești în Piatra Neamț.
@@ -46,8 +46,10 @@ export function Locatie() {
         </a>
       </FadeIn>
 
-      <FadeIn delay={120} className="lg:col-span-7 lg:self-stretch">
-        <MapEmbed src={clinic.maps.embed} />
+      <FadeIn delay={120} className="min-w-0 lg:col-span-7 lg:self-stretch">
+        <div className="overflow-hidden rounded-[10px] [--homepage-map-height:202px] min-[360px]:[--homepage-map-height:182px] sm:[--homepage-map-height:180px] md:[--homepage-map-height:340px] lg:[--homepage-map-height:360px]">
+          <MapEmbed src={clinic.maps.embed} height="var(--homepage-map-height)" />
+        </div>
       </FadeIn>
     </div>
   );

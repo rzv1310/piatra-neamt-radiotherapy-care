@@ -13,4 +13,9 @@
 - [x] Înălțimea hărții redusă la 50% pe mobil
 - [x] Teste automate și verificare mobil/desktop
 
+## Hartă homepage ca în Contact
+- [x] Înălțimi adaptive și colțuri de 10px pe homepage
+- [x] Poziția și lățimea desktop păstrate în dreapta
+- [x] Comparare vizuală homepage/Contact și teste existente
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.
