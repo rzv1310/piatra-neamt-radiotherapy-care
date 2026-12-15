@@ -44,3 +44,5 @@ use the editor.
 - HTML author and reviewedBy tags are selected by page path in buildMetadata and emitted by toHead; publisher is shared via site.metadataPublisher in the root head. Keep these separate from fixed JSON-LD. Why: attribution varies by page without changing owner-provided schemas.
 - Informational pages use LegalArticle and legalLinks for footer navigation; the editorial policy uses owner-supplied content, its own recorded update date for sitemap lastmod and its fixed owner-supplied JSON-LD graph. Why: preserve document wording and page-specific provenance.
 - Plate's mobileFlow opt-in disables sticky positioning below 768px; use it for the doctor editorial section only. Why: keep its final link tappable before the next card, without changing other stacks.
+
+- Keep the homepage mobile headline independently top-positioned below 768px; retain desktop head alignment. Why: mobile title moves without shifting the contact details.

@@ -82,19 +82,20 @@ export function Hero() {
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
       <div ref={textRef} className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 [text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
-        <div className="-mb-3 max-w-3xl max-md:-translate-y-[25px] sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
+        <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
           <TextReveal
             as="h1"
             text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
-            className="font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
+            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 max-md:[text-shadow:0_2px_2px_rgb(0_0_0/0.95)] font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
           />
-          <p className="mt-5 max-w-xl text-[17px] leading-7 text-paper/85 sm:text-[18px]">
-            Consultația, planificarea și ședințele de radioterapie sunt etapele
-            îngrijirii tale. Discută direct cu mine despre diagnostic și{" "}
-            <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiunile de tratament</Link>.
+          <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[text-shadow:0_2px_2px_rgb(0_0_0/0.95)] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 sm:text-[18px]">
+            Ai primit o recomandare pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
+            <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiuni de tratament</Link>{" "}
+            ai, cum se desfășoară și care sunt pașii următori.
           </p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-8 flex flex-col items-start gap-3 max-md:-translate-y-[25px] max-md:[@media(max-height:650px)]:mt-2 max-md:[@media(max-height:650px)]:gap-1">
+            <p className="text-[17px] leading-7 text-paper">Discută direct cu mine</p>
             <MagneticButton
               href={`tel:${clinic.contact.phoneHref}`}
               variant="light"
@@ -104,7 +105,7 @@ export function Hero() {
             </MagneticButton>
           </div>
 
-          <p className="mt-6 text-[13px] leading-5 text-paper/70">
+          <p className="mt-6 max-md:-translate-y-[25px] max-md:[@media(max-height:650px)]:mt-2 text-[13px] leading-5 text-paper/70">
             <Link href="/dr-tudor-ciobanu" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">{doctor.name}</Link> · {doctor.title} · {clinic.hours.days},{" "}
             {clinic.hours.time}
           </p>
