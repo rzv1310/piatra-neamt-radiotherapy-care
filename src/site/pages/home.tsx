@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <Plate tone="photo">
+      <Plate tone="photo" mobileFlow>
         <Hero />
       </Plate>
       <Plate tone="sand">
