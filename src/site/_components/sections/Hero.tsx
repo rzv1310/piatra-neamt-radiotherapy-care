@@ -3,8 +3,7 @@ import Image from "../../next/image";
 import { clinic } from "../../_lib/clinic";
 import { doctor } from "../../_lib/doctor";
 import { photos } from "../../_lib/images";
-import { ArrowIcon } from "../ui/Button";
-import { MagneticButton } from "../ui/motion/MagneticButton";
+import { ArrowIcon, Button } from "../ui/Button";
 import { TextReveal } from "../ui/motion/TextReveal";
 import { useEffect, useRef } from "react";
 
@@ -109,13 +108,14 @@ export function Hero() {
 
           <div className="mt-8 flex flex-col items-start gap-3 max-md:-translate-y-[35px] max-md:[@media(max-height:650px)]:mt-2 max-md:[@media(max-height:650px)]:gap-1">
             <p className="text-[17px] leading-7 text-paper">Discută direct cu mine</p>
-            <MagneticButton
+            <Button
               href={`tel:${clinic.contact.phoneHref}`}
               variant="light"
+              className="transition-none! duration-0! hover:bg-paper! active:bg-paper!"
             >
               Programează un consult
-              <ArrowIcon />
-            </MagneticButton>
+              <ArrowIcon className="transition-none! duration-0! group-hover:translate-x-0!" />
+            </Button>
           </div>
 
           <p className="mt-6 max-md:-translate-y-[35px] max-md:[@media(max-height:650px)]:mt-2 text-[13px] leading-5 text-paper/70">

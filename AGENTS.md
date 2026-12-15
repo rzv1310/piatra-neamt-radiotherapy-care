@@ -47,3 +47,4 @@ use the editor.
 
 - Keep the homepage mobile headline independently top-positioned below 768px; retain desktop head alignment. Why: mobile title moves without shifting the contact details.
 - Anchor the homepage review row to the headline wrapper, below it on mobile and absolutely above it on desktop; animate only the decorative star overlay once with reduced-motion support. Why: reviews must not shift existing content or repeat their animation.
+- Use a static Button with local interaction overrides for the homepage appointment CTA and its arrow. Why: this CTA must not animate, without changing other buttons.
