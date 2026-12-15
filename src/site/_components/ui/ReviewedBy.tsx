@@ -1,5 +1,6 @@
 import { doctor } from "../../_lib/doctor";
 import { formatRoDate } from "../../_lib/format";
+import Link from "../../next/link";
 
 /**
  * Visible counterpart of `MedicalWebPage.lastReviewed` / `reviewedBy` -
@@ -14,8 +15,8 @@ export function ReviewedBy({
 }) {
   return (
     <p className={`text-[13px] leading-5 text-muted ${className}`}>
-      Revizuit medical de {doctor.name}, {doctor.title.toLowerCase()} ·
-      Actualizat {formatRoDate(lastReviewed)}
+      Revizuit medical de <Link href="/dr-tudor-ciobanu">{doctor.name}</Link>, {doctor.title.toLowerCase()} ·{" "}
+      Actualizat {formatRoDate(lastReviewed)} · <Link href="/politica-editoriala">Politica editorială</Link>
     </p>
   );
 }
