@@ -8,13 +8,13 @@
 
 - Păstrez linkul către `/servicii` pe cuvintele „opțiuni de tratament”, conform noii formulări.
 - Ridic subtitlul cu 30px față de poziția lui actuală, separat de mutarea h1.
-- Adaug „Discută direct cu mine” imediat deasupra butonului „Programează un consult”.
-- Păstrez textul de sub buton, linkul către medic și informațiile despre program neschimbate.
+- Adaug „Discută direct cu mine” imediat deasupra butonului „Programează un consult”, atât pe mobil, cât și pe desktop.
+- Păstrez textul de sub buton, linkul către medic și informațiile despre program neschimbate, atât pe mobil, cât și pe desktop.
 - Aplic titlului și subtitlului o umbră neagră scurtă, orientată în jos, pentru lizibilitatea fiecărei litere, inclusiv a textului linkului.
 - Păstrez înălțimea secțiunii și imaginea existentă; ajustez separat pozițiile textelor, fără să ridic întregul grup împreună.
 
 ## Pe desktop, de la 768px
-- Înlocuiesc numai subtitlul cu același text exact și păstrez linkul pe „opțiuni de tratament”.
+- Înlocuiesc subtitlul cu același text exact și păstrez linkul pe „opțiuni de tratament”; adaug și „Discută direct cu mine” imediat deasupra butonului.
 - Păstrez poziționarea titlului, alinierea capului medicului, butonul, textul inferior și aspectul existent.
 
 ## Detalii tehnice
