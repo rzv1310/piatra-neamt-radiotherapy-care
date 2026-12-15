@@ -110,7 +110,11 @@ export default function ContactPage() {
           </FadeIn>
         </Stagger>
       </div>
-      <MapEmbed src={clinic.maps.embed} height={mapHeight} />
+      <div className="mx-auto w-full max-w-6xl pb-[40px] md:px-8">
+        <div className="mx-auto w-[70%] md:w-full">
+          <MapEmbed src={clinic.maps.embed} height={mapHeight} />
+        </div>
+      </div>
     </Plate>
   );
 }
