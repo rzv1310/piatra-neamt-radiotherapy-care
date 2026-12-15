@@ -86,9 +86,9 @@ export function Hero() {
           <TextReveal
             as="h1"
             text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
-            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 max-md:[text-shadow:0_2px_2px_rgb(0_0_0/0.95)] font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
+            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 max-md:isolate max-md:[text-shadow:none] max-md:before:pointer-events-none max-md:before:absolute max-md:before:-inset-2 max-md:before:-z-10 max-md:before:rounded-xl max-md:before:bg-ink/60 max-md:before:blur-md font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper"
           />
-          <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[text-shadow:0_2px_2px_rgb(0_0_0/0.95)] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 sm:text-[18px]">
+          <p className="mt-5 max-w-xl max-md:relative max-md:isolate max-md:-translate-y-[55px] max-md:[text-shadow:none] max-md:before:pointer-events-none max-md:before:absolute max-md:before:-inset-2 max-md:before:-z-10 max-md:before:rounded-xl max-md:before:bg-ink/60 max-md:before:blur-md max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 sm:text-[18px]">
             Ai primit o recomandare pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
             <Link href="/servicii" className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper">opțiuni de tratament</Link>{" "}
             ai, cum se desfășoară și care sunt pașii următori.
