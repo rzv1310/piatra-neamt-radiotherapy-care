@@ -55,13 +55,12 @@ const administrativeDocuments = [
 const medicalDocuments = [
   "Rezultatul biopsiei sau al examenului histopatologic.",
   "Rezultatele analizelor imunohistochimice, dacă au fost efectuate.",
-  "Investigațiile imagistice disponibile - CT, RMN, PET-CT.",
-  "Imaginile investigațiilor, pe CD, DVD sau prin link de acces.",
+  "Rapoartele investigațiilor imagistice (CT, RMN, PET-CT) și imaginile disponibile pe CD, pe DVD sau printr-un link.",
   "Scrisorile medicale și biletele de externare.",
   "Raportul intervenției chirurgicale, dacă ai fost operat.",
   "Recomandarea medicului oncolog sau a comisiei oncologice, dacă există.",
   "Documentele privind chimioterapia, imunoterapia ori alte tratamente efectuate.",
-  "Documentele tratamentelor anterioare de radioterapie, dacă ai mai fost iradiat.",
+  "Documentele privind ședințele anterioare de radioterapie, dacă ai mai urmat acest tratament.",
 ];
 
 const steps = [
@@ -85,7 +84,7 @@ const steps = [
   },
   {
     title: "Se pregătește planul individual de tratament",
-    body: "Împreună cu echipa de fizicieni medicali, stabilesc distribuția dozei de radiații și verificăm planul înainte de prima ședință.",
+    body: "Eu și echipa de fizicieni medicali stabilim cum se distribuie doza de radiații și verificăm planul înainte de prima ședință.",
   },
   {
     title: "Începi ședințele de radioterapie",
@@ -260,7 +259,7 @@ export default function CasPage() {
           </div>
 
           <ContentSection id="costuri" index="01" eyebrow="Costurile tratamentului" title="Cât costă radioterapia în Piatra Neamț?">
-            <p>Una dintre primele întrebări pe care și le pune un pacient după ce primește recomandarea de radioterapie este dacă își va permite tratamentul. Mai ales atunci când află că ar putea avea nevoie de câteva săptămâni de ședințe.</p>
+            <p>Dacă ți s-a recomandat radioterapie, probabil te întrebi cât va costa tratamentul, mai ales dacă ședințele se întind pe mai multe săptămâni.</p>
             <p>În Piatra Neamț, tratamentul de radioterapie poate fi efectuat fără ca pacientul eligibil să plătească ședințele de iradiere, prin decontarea serviciilor în cadrul Programului Național de Oncologie.</p>
             <p>Decontarea se realizează direct între furnizorul de servicii medicale și casa de asigurări de sănătate. Pentru serviciile acoperite integral prin program, nu trebuie să achiți tratamentul în avans și să soliciți ulterior recuperarea banilor.</p>
             <p>Consultațiile, investigațiile suplimentare și alte servicii medicale pot avea condiții diferite de decontare. De aceea, este bine să verifici aceste aspecte înainte de programare.</p>
@@ -313,7 +312,7 @@ export default function CasPage() {
             </div>
             <div className="rounded-2xl border border-line bg-cream p-6 sm:p-8">
               <h3 className="font-serif text-[24px] text-ink">Nu ai toate documentele?</h3>
-              <p className="mt-3">Sună înainte să faci un drum până la cabinet. Îți spun ce documente sunt importante pentru prima consultație și ce poate fi completat ulterior.</p>
+              <p className="mt-3">Sună înainte să faci un drum până la cabinet. Îți spun ce acte să aduci la prima consultație și pe care le poți aduce ulterior.</p>
               <Button className="mt-5" href={`tel:${clinic.contact.phoneHref}`}>Sună la {phoneDisplay}</Button>
             </div>
           </ContentSection>
@@ -321,7 +320,7 @@ export default function CasPage() {
           <ContentSection id="bilet-trimitere" index="05" eyebrow="Biletul de trimitere" title="Este necesar un bilet de trimitere pentru radioterapie?">
             <p>Depinde de serviciul medical pentru care te programezi.</p>
             <p>Pentru consultația de radioterapie în ambulatoriu, decontată prin CAS, este necesar, de regulă, un bilet de trimitere eliberat de medicul de familie sau de un medic specialist aflat în contract cu casa de asigurări.</p>
-            <p>Pentru tratamentul de radioterapie efectuat prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicităm bilet de internare.</p>
+            <p>Centrul Amethyst precizează că pentru radioterapia efectuată prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicită bilet de internare.</p>
             <p>Recomandarea medicală, documentele care confirmă diagnosticul și verificarea eligibilității rămân importante pentru stabilirea tratamentului.</p>
             <p>Dacă nu știi ce tip de trimitere trebuie să ceri sau ai deja un bilet și vrei să afli dacă este potrivit, contactează cabinetul înainte de programare.</p>
           </ContentSection>

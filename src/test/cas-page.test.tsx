@@ -72,7 +72,7 @@ describe("Radioterapie decontată prin CAS", () => {
   it("renders the supplied sections, FAQs and treatment and condition links", () => {
     const { container } = render(<CasPage />);
     expect(screen.getByRole("heading", { level: 1, name: "Radioterapie decontată prin CAS în Piatra Neamț" })).toBeInTheDocument();
-    expect(screen.getAllByText("nu solicităm bilet de internare.", { exact: false })).toHaveLength(1);
+    expect(screen.getAllByText("nu solicită bilet de internare.", { exact: false })).toHaveLength(1);
     expect(container.querySelectorAll("details")).toHaveLength(10);
     for (const href of [
       "/servicii/radioterapie-curativa",
