@@ -32,6 +32,7 @@ Nu adaug JSON-LD nou și nu modific schemele existente.
 - Adaug ruta subțire `src/routes/politica-editoriala.tsx`, care folosește `toHead(metadata)`.
 - Adaug linkul în `legalLinks` din `src/site/_lib/nav.ts`.
 - Înregistrez pagina în lista de pagini statice și în `sitemapEntries()` din `src/site/_lib/site.ts`, precum și în `public/sitemap.xml`. Data proprie din document permite `lastmod` de `2026-12-15` numai pentru noua pagină; datele celorlalte pagini rămân neschimbate.
+- Păstrez implementarea actuală a sitemap-ului și domeniul `https://radioterapiepiatraneamt.ro/`. Am verificat cele 13 date `lastmod` existente: provin din `lastReviewed` al fiecărei pagini medicale, nu din data generării. Nu folosesc data curentă sau data compilării ca valoare implicită.
 
 ## Verificare
 
