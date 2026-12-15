@@ -1,7 +1,7 @@
 # Dimensiunile hărții Contact pe mobil
 
 ## Modificări
-- Pe ecrane sub 768px, harta din pagina Contact va avea exact lățimea casetei „Adresă” de deasupra, inclusiv aceleași margini stânga și dreapta.
+- Pe ecrane sub 768px, harta din pagina Contact și butonul „Obține indicații” de sub ea vor avea exact lățimea casetei „Adresă” de deasupra, inclusiv aceleași margini stânga și dreapta.
 - Pe mobil, înălțimea hărții va fi 50% din înălțimea actuală, adică jumătate din înălțimea formularului care îi servește drept referință.
 - Pe desktop, harta rămâne la lățimea și înălțimea actuale. Colțurile de 10px, cei 40px de sub hartă, butonul „Obține indicații”, breadcrumb-ul și restul paginii rămân neschimbate.
 
