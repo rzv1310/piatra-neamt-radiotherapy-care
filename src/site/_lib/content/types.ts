@@ -65,7 +65,7 @@ export type Condition = {
   short: string;
   seo: PageSeo;
   h1: string;
-  intro: string;
+  intro: string | string[];
   sections: ContentSection[];
   /** Service slugs used for this condition → "Tehnici folosite". */
   techniques: string[];

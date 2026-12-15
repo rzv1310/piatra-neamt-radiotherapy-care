@@ -20,8 +20,11 @@ export const cancerProstata: Condition = {
     ],
   },
   h1: "Radioterapie pentru cancerul de prostată în Piatra Neamț",
-  intro:
-    "Cancerul de prostată localizat se poate vindeca prin iradiere la fel de bine ca prin operație, iar tratamentul se face ambulatoriu: vii la ora stabilită, stai pe masă câteva minute și pleci acasă. Pentru bărbații din județul Neamț, asta înseamnă câteva săptămâni de drumuri scurte, nu o mutare temporară în alt oraș. Indicația și schema le stabilim împreună cu urologul și cu medicul oncolog curant.",
+  intro: [
+    "Radioterapia este una dintre opțiunile de tratament cu intenție curativă pentru cancerul de prostată localizat. În anumite situații, rezultatele oncologice pe termen lung pot fi comparabile cu cele ale intervenției chirurgicale.",
+    "Alegerea tratamentului depinde de stadiul bolii, valoarea PSA, scorul Gleason, starea generală de sănătate și preferințele tale. La consultație, îți explic ce avantaje și ce posibile efecte secundare presupune fiecare opțiune.",
+    "Radioterapia se efectuează, de regulă, fără internare peste noapte. Vii la ora programată, efectuezi ședința și te poți întoarce acasă în aceeași zi.",
+  ],
   sections: [
     {
       heading: "Radioterapia, o opțiune curativă în cancerul de prostată",

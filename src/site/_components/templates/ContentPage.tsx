@@ -17,7 +17,7 @@ export type ContentPageProps = {
   /** e.g. "RX.03 · Intensitate modulată" */
   eyebrow: string;
   h1: string;
-  intro: string;
+  intro: string | readonly string[];
   lastReviewed: string;
   sections: readonly ContentSection[];
   /** "Pe scurt" card contents rendered next to the intro. */
@@ -39,6 +39,8 @@ export type ContentPageProps = {
  * contact CTA. Server component; motion comes from the client primitives.
  */
 export function ContentPage(props: ContentPageProps) {
+  const introParagraphs = typeof props.intro === "string" ? [props.intro] : props.intro;
+
   return (
     <>
       <Plate tone="page" fill={false}>
@@ -62,12 +64,17 @@ export function ContentPage(props: ContentPageProps) {
               />
             </div>
             <FadeIn delay={200}>
-              <p
-                data-speakable
-                className="max-w-2xl text-[17px] leading-8 text-muted"
-              >
-                {props.intro}
-              </p>
+              <div className="max-w-2xl space-y-4">
+                {introParagraphs.map((paragraph) => (
+                  <p
+                    key={paragraph}
+                    data-speakable
+                    className="text-[17px] leading-8 text-muted"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
               <ReviewedBy lastReviewed={props.lastReviewed} className="mt-5" />
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <MagneticButton href="/contact" variant="primary">
