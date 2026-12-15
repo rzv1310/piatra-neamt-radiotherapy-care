@@ -10,6 +10,7 @@ import { services } from "./services";
 export const site = {
   name: "Radioterapie Piatra Neamț",
   shortName: "Radioterapie Piatra Neamț",
+  metadataPublisher: "Radioterapie Piatra Neamt",
   url: "https://radioterapiepiatraneamt.ro",
   locale: "ro_RO",
   language: "ro",
@@ -88,8 +89,13 @@ export function buildMetadata(input: PageMetaInput): Metadata {
     typeof input.title === "string" ? input.title : input.title.absolute;
   const type = input.type ?? "website";
   const image = { ...ogImage, alt: plainTitle, ...input.image };
+  const hasAuthor = services.some((service) => servicePath(service.slug) === input.path)
+    || conditions.some((condition) => conditionPath(condition.slug) === input.path);
+  const isReviewed = hasAuthor || ["/", "/servicii", "/afectiuni"].includes(input.path);
   return {
     title: input.title,
+    ...(hasAuthor ? { authors: [{ name: site.metadataPublisher }] } : {}),
+    ...(isReviewed ? { reviewedBy: doctor.name } : {}),
     description: input.description,
     keywords: input.keywords ? [...input.keywords] : undefined,
     ...(input.noIndex ? {} : { alternates: { canonical } }),

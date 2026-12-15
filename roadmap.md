@@ -1,4 +1,4 @@
 # Sarcini curente
-- [x] Adaugă autorul clinică în cele 13 scheme medicale; păstrează revizorul medic și editorul clinică.
-- [x] Verifică cele trei referințe în browser, unicitatea schemelor și testele.
+- [x] Aplică tabelul de autor, revizor și editor numai etichetelor meta HTML.
+- [x] Verifică toate cele 22 de pagini, schemele neschimbate și testele.
 - [ ] Profil Google: așteaptă crearea profilului de către proprietar; utilizatorul nu are încă unul.

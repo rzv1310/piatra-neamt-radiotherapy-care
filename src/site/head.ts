@@ -16,6 +16,10 @@ export function toHead(m: Metadata) {
     if (v !== undefined && v !== null && v !== "") meta.push({ [k]: key, content: String(v) });
   };
   add("name", "description", m["description"]);
+  for (const author of (m["authors"] ?? []) as Array<{ name: string }>) {
+    add("name", "author", author.name);
+  }
+  add("name", "reviewedBy", m["reviewedBy"]);
   add("name", "keywords", "radioterapie piatra neamt");
   const r = m["robots"];
   if (r) add("name", "robots", r.index === false || r.follow === false ? `${r.index === false ? "noindex" : "index"}, ${r.follow === false ? "nofollow" : "follow"}` : ROBOTS);
