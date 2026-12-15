@@ -76,7 +76,7 @@ export function Hero() {
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1f1810]/30 via-[#1f1810]/20 to-[#1f1810]/85"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1f1810]/35 via-[#1f1810]/30 to-[#1f1810]/80"
       />
 
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
