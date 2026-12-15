@@ -1,5 +1,7 @@
+import { useEffect, useRef, useState } from "react";
 import type { Metadata } from "../next";
 import { Plate } from "../_components/layout/Plate";
+import { MapEmbed } from "../_components/sections/MapEmbed";
 import { ContactForm } from "../_components/sections/ContactForm";
 import { FadeIn } from "../_components/ui/motion/FadeIn";
 import { Stagger, StaggerItem } from "../_components/ui/motion/Stagger";
@@ -23,6 +25,19 @@ const info: Array<[string, string, string | null]> = [
 ];
 
 export default function ContactPage() {
+  const formCardRef = useRef<HTMLDivElement>(null);
+  const [mapHeight, setMapHeight] = useState(400);
+
+  useEffect(() => {
+    const card = formCardRef.current;
+    if (!card) return;
+    const update = () => setMapHeight(card.getBoundingClientRect().height);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <Plate tone="page">
       <div className="relative mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
@@ -89,12 +104,13 @@ export default function ContactPage() {
             <h2 className="mb-6 font-serif text-[28px] leading-tight text-ink sm:text-[32px]">
               Vrei să te sunăm noi pentru o programare?
             </h2>
-            <div className="rounded-2xl bg-sand p-6 sm:p-8">
+            <div ref={formCardRef} className="rounded-2xl bg-sand p-6 sm:p-8">
               <ContactForm />
             </div>
           </FadeIn>
         </Stagger>
       </div>
+      <MapEmbed src={clinic.maps.embed} height={mapHeight} />
     </Plate>
   );
 }

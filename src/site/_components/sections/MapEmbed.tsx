@@ -2,7 +2,7 @@ import { useState } from "react";
 import { clinic } from "../../_lib/clinic";
 import { useCookieConsent } from "../layout/CookieConsent";
 
-export function MapEmbed({ src }: { src: string }) {
+export function MapEmbed({ src, height }: { src: string; height?: number }) {
   const consent = useCookieConsent();
   const [adHocLoad, setAdHocLoad] = useState(false);
   const showIframe = consent === "accepted" || adHocLoad;
@@ -15,12 +15,19 @@ export function MapEmbed({ src }: { src: string }) {
    * requests never fire before user action (matching the privacy policy).
    */
   return (
-    <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-sand shadow-soft lg:aspect-auto lg:h-full lg:min-h-[440px]">
+    <div
+      className={height === undefined
+        ? "relative aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-sand shadow-soft lg:aspect-auto lg:h-full lg:min-h-[440px]"
+        : "relative w-full shrink-0 overflow-hidden bg-sand"}
+      style={height === undefined ? undefined : { height }}
+    >
       {showIframe ? (
         <iframe
           src={src}
           title="Hartă - Radioterapie Piatra Neamț"
-          className="absolute inset-1.5 h-[calc(100%-0.75rem)] w-[calc(100%-0.75rem)] rounded-[0.9rem] border-0 transition-[filter] duration-500 hover:saturate-110"
+          className={height === undefined
+            ? "absolute inset-1.5 h-[calc(100%-0.75rem)] w-[calc(100%-0.75rem)] rounded-[0.9rem] border-0 transition-[filter] duration-500 hover:saturate-110"
+            : "absolute inset-0 h-full w-full border-0"}
           loading="lazy"
           referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen

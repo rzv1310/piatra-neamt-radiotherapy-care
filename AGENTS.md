@@ -50,3 +50,5 @@ use the editor.
 - Use a static Button with local interaction overrides for the homepage appointment CTA and its arrow. Why: this CTA must not animate, without changing other buttons.
 
 - Keep the contact page cards and form in one responsive grid, and synchronize submitted fields with public/__forms.html. Why: mobile ordering needs no duplicate form, and Netlify must register the same fields visitors submit.
+
+- MapEmbed accepts an optional measured height only for the full-width contact map; observe the form card with ResizeObserver in an effect. Why: the map tracks responsive form states without changing existing location maps.
