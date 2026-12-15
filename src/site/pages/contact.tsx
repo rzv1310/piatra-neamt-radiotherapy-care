@@ -82,7 +82,7 @@ export default function ContactPage() {
                 key={k}
                 className="glass lift group order-3 min-w-0 rounded-2xl px-5 py-5 lg:order-1 lg:col-start-1"
               >
-                <div className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                <div className="text-[12px] font-bold uppercase tracking-[0.1em] text-accent-text">
                   {k}
                 </div>
                 {href ? (

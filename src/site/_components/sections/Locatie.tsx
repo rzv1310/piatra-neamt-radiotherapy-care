@@ -22,7 +22,7 @@ export function Locatie() {
         <dl className="mt-8 border-t border-line">
           {info.map(([k, v, href]) => (
             <div key={k} className="border-b border-line py-4">
-              <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+              <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-accent-text">
                 {k}
               </dt>
               <dd className="mt-1 break-words font-serif text-[19px] leading-tight text-ink">

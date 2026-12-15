@@ -30,7 +30,7 @@ export function LegalArticle({
         </FadeIn>
 
         <FadeIn delay={120}>
-          <div className="mt-10 flex flex-col gap-5 border-t border-line pt-8 text-[15px] leading-7 text-muted [&_a]:text-teal [&_a]:underline-offset-2 hover:[&_a]:underline [&_h2]:mt-6 [&_h2]:font-serif [&_h2]:text-[24px] [&_h2]:text-ink [&_li]:list-disc [&_ul]:flex [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5">
+          <div className="mt-10 flex flex-col gap-5 border-t border-line pt-8 text-[15px] leading-7 text-muted [&_a]:text-accent-text [&_a]:underline-offset-2 hover:[&_a]:underline [&_h2]:mt-6 [&_h2]:font-serif [&_h2]:text-[24px] [&_h2]:text-ink [&_li]:list-disc [&_ul]:flex [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5">
             {children}
           </div>
         </FadeIn>

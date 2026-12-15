@@ -35,7 +35,7 @@ export function Eyebrow({
   index?: string;
   tone?: "teal" | "soft";
 }) {
-  const color = tone === "soft" ? "text-teal-soft" : "text-teal";
+  const color = tone === "soft" ? "text-teal-soft" : "text-accent-text";
   return (
     <span
       className={`inline-flex items-baseline gap-2 text-[12px] font-bold uppercase tracking-[0.16em] ${color}`}

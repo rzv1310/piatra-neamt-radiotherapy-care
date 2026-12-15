@@ -31,7 +31,7 @@ export function Despre() {
             <p className="font-serif text-[18px] leading-tight text-ink">
               {doctor.name}
             </p>
-            <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-sage">
+            <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-accent-text">
               {doctor.title}
             </p>
           </div>

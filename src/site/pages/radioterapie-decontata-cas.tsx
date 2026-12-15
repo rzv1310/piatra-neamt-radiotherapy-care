@@ -406,10 +406,10 @@ export default function CasPage() {
               <div className="rounded-2xl border border-line bg-sand p-6 sm:p-8">
                 <h3 className="font-serif text-[26px] text-ink"><Link href="/" className="transition-colors hover:text-teal-deep">Radioterapie Piatra Neamț</Link></h3>
                 <dl className="mt-6 space-y-5 text-[15px] leading-7">
-                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-sage">Adresă</dt><dd className="mt-1"><a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="text-ink underline-offset-4 hover:underline">{clinic.street}<br />{clinic.postalCode} {clinic.locality}, județul {clinic.county}</a></dd></div>
-                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-sage">Program telefonic</dt><dd className="mt-1 text-muted">{clinic.hours.days}, {clinic.hours.time}</dd></div>
-                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-sage">Telefon</dt><dd className="mt-1"><a href={`tel:${clinic.contact.phoneHref}`} className="font-semibold text-ink underline-offset-4 hover:underline">{phoneDisplay}</a></dd></div>
-                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-sage">E-mail</dt><dd className="mt-1 break-words"><a href={`mailto:${clinic.contact.email}`} className="text-ink underline-offset-4 hover:underline">{clinic.contact.email}</a></dd></div>
+                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-accent-text">Adresă</dt><dd className="mt-1"><a href={clinic.maps.address} target="_blank" rel="noopener noreferrer" className="text-ink underline-offset-4 hover:underline">{clinic.street}<br />{clinic.postalCode} {clinic.locality}, județul {clinic.county}</a></dd></div>
+                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-accent-text">Program telefonic</dt><dd className="mt-1 text-muted">{clinic.hours.days}, {clinic.hours.time}</dd></div>
+                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-accent-text">Telefon</dt><dd className="mt-1"><a href={`tel:${clinic.contact.phoneHref}`} className="font-semibold text-ink underline-offset-4 hover:underline">{phoneDisplay}</a></dd></div>
+                  <div><dt className="text-[12px] font-bold uppercase tracking-[0.12em] text-accent-text">E-mail</dt><dd className="mt-1 break-words"><a href={`mailto:${clinic.contact.email}`} className="text-ink underline-offset-4 hover:underline">{clinic.contact.email}</a></dd></div>
                 </dl>
                 <Button className="mt-7" href={clinic.maps.address}>Deschide în Google Maps<ArrowIcon /></Button>
               </div>

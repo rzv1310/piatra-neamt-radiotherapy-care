@@ -66,7 +66,7 @@ export function ArticleBody({ sections }: { sections: readonly ContentSection[] 
                   key={k}
                   className="grid grid-cols-[28px_1fr] gap-3 text-[16px] leading-7 text-muted"
                 >
-                  <span className="mt-1 font-mono text-[12px] font-semibold tabular-nums text-teal">
+                  <span className="mt-1 font-mono text-[12px] font-semibold tabular-nums text-accent-text">
                     {String(k + 1).padStart(2, "0")}
                   </span>
                   <span><Pieces pieces={linkify(li, path, used)} /></span>

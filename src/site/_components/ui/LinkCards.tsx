@@ -29,7 +29,7 @@ export function LinkCardGrid({
           >
             <div className="flex items-center justify-between">
               {it.code ? (
-                <span className="font-mono text-[12px] font-semibold tracking-wide text-teal">
+                <span className="font-mono text-[12px] font-semibold tracking-wide text-accent-text">
                   {it.code}
                 </span>
               ) : (

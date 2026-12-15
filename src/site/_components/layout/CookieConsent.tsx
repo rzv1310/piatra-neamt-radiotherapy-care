@@ -74,7 +74,7 @@ export function CookieConsent() {
           transition={{ duration: 0.4, ease: [0.2, 0.8, 0.2, 1] }}
           className="fixed inset-x-3 bottom-3 z-[55] mx-auto max-w-md rounded-xl border border-line bg-paper p-5 shadow-lift sm:inset-x-auto sm:right-4 sm:bottom-4"
         >
-      <p className="text-[12px] font-bold uppercase text-teal">
+      <p className="text-[12px] font-bold uppercase text-accent-text">
         Cookie-uri & confidențialitate
       </p>
       <p className="mt-3 text-[14px] leading-6 text-muted">
@@ -82,7 +82,7 @@ export function CookieConsent() {
         Google încorporată. Detalii în{" "}
         <Link
           href="/confidentialitate"
-          className="text-teal underline-offset-2 hover:underline"
+          className="text-accent-text underline-offset-2 hover:underline"
         >
           Politica de confidențialitate
         </Link>

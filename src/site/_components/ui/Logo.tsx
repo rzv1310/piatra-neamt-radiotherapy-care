@@ -55,7 +55,7 @@ export function Logo({
         <span className="font-serif text-[18px]">Radioterapie</span>
         <span
           className={`mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] ${
-            invert ? "text-teal-soft" : "text-teal"
+            invert ? "text-teal-soft" : "text-accent-text"
           }`}
         >
           Piatra Neamț

@@ -50,7 +50,7 @@ export function ContentPage(props: ContentPageProps) {
           <header className="mt-8 grid gap-8 border-y border-line py-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
             <div>
               <FadeIn>
-                <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-teal">
+                <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-accent-text">
                   {props.eyebrow}
                 </p>
               </FadeIn>
@@ -89,7 +89,7 @@ export function ContentPage(props: ContentPageProps) {
             <div className="mt-10 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
               {props.summaryItems?.length ? (
                 <FadeIn className="glass rounded-2xl p-6 sm:p-8">
-                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-accent-text">
                     {props.summaryTitle ?? "Pe scurt"}
                   </p>
                   <ol className="mt-6 flex flex-col gap-3">
@@ -110,7 +110,7 @@ export function ContentPage(props: ContentPageProps) {
 
               {props.pills?.length ? (
                 <FadeIn delay={120} className="glass rounded-2xl p-6 sm:p-8">
-                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-accent-text">
                     {props.pillsLabel ?? "Indicații frecvente"}
                   </p>
                   <ul className="mt-6 flex flex-wrap gap-2">

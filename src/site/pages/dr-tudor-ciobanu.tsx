@@ -114,7 +114,7 @@ export default function DoctorPage() {
                 <dl className="mt-10 grid gap-3 sm:grid-cols-2">
                   {rows.map((r, i) => (
                     <div key={i} className="glass rounded-xl p-4">
-                      <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-sage">
+                      <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-accent-text">
                         {r.label}
                       </dt>
                       <dd className="mt-1.5 text-[15px] leading-6 text-ink">

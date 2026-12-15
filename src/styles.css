@@ -19,6 +19,7 @@
 
   /* warm beige → brown ramp (token names kept; values re-skinned) */
   --color-teal: #9a8160;
+  --color-accent-text: #765f42;
   --color-teal-deep: #6e5a40;
   --color-teal-soft: #ece2d2;
   --color-aqua: #ad9067;

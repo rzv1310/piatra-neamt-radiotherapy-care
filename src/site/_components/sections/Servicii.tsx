@@ -92,14 +92,14 @@ export function Servicii({ services }: { services: ServiceCard[] }) {
             <h2 className="max-w-2xl font-serif text-ink text-[clamp(1.5rem,1.1rem+2.2vw,3.25rem)] leading-[1.05]">
               O privire clară asupra opțiunilor de tratament.
             </h2>
-            <p className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-sage sm:text-[12px]">
+            <p className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-text sm:text-[12px]">
               <span className="font-serif text-[22px] tabular-nums leading-none text-ink sm:text-[26px]">
                 {services.length}
               </span>
               direcții de tratament
               <Link
                 href="/servicii"
-                className="ml-1 text-teal underline-offset-4 hover:underline"
+                className="ml-1 text-accent-text underline-offset-4 hover:underline"
               >
                 toate tratamentele
               </Link>
@@ -119,7 +119,7 @@ export function Servicii({ services }: { services: ServiceCard[] }) {
               className="servicii-card group flex max-h-full w-[80vw] shrink-0 flex-col overflow-hidden rounded-[20px] border border-line bg-cream p-5 transition-colors hover:border-teal/50 hover:bg-paper sm:w-[54vw] sm:p-7 md:w-[40vw] lg:w-[31vw] xl:w-[27vw]"
             >
               <div className="flex items-center justify-between">
-                <span className="font-mono text-[12px] font-semibold tracking-wide text-teal">
+                <span className="font-mono text-[12px] font-semibold tracking-wide text-accent-text">
                   {s.code}
                 </span>
                 <ArrowIcon className="text-teal transition-transform group-hover:translate-x-1" />

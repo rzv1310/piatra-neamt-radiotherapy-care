@@ -31,7 +31,7 @@ export function Ingrijorari() {
       >
         {concerns.map((c) => (
           <StaggerItem key={c.q} className="border-t border-line pt-6">
-            <dt className="text-[12px] font-bold uppercase tracking-[0.14em] text-teal">
+            <dt className="text-[12px] font-bold uppercase tracking-[0.14em] text-accent-text">
               {c.q}
             </dt>
             <dd className="mt-3">
