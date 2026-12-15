@@ -1,5 +1,10 @@
 # Lucrări curente
 
+## Banerul de cookie-uri
+- [x] Link mai închis și subliniat permanent
+- [x] Centrare mobilă și ordinea inversată a butoanelor
+- [x] Verificare mobil/desktop și axe-core
+
 ## Cuprins pentru pagina Decontare CAS
 - [x] Cuprins cu cele opt linkuri imediat după introducere
 - [x] Identificatori pentru toate secțiunile vizate

@@ -65,14 +65,15 @@ export function CookieConsent() {
   return (
     <AnimatePresence>
       {visible ? (
+        <div className="fixed inset-x-3 top-1/2 z-[55] mx-auto max-w-md -translate-y-1/2 sm:inset-x-auto sm:top-auto sm:right-4 sm:bottom-4 sm:translate-y-0">
         <motion.div
           role="dialog"
           aria-label="Consimțământ cookie-uri"
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, scale: 0.98 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0, scale: 0.98 }}
           transition={{ duration: 0.4, ease: [0.2, 0.8, 0.2, 1] }}
-          className="fixed inset-x-3 bottom-3 z-[55] mx-auto max-w-md rounded-xl border border-line bg-paper p-5 shadow-lift sm:inset-x-auto sm:right-4 sm:bottom-4"
+          className="rounded-xl border border-line bg-paper p-5 shadow-lift"
         >
       <p className="text-[12px] font-bold uppercase text-accent-text">
         Cookie-uri & confidențialitate
@@ -82,7 +83,7 @@ export function CookieConsent() {
         Google încorporată. Detalii în{" "}
         <Link
           href="/confidentialitate"
-          className="text-accent-text underline-offset-2 hover:underline"
+          className="font-semibold text-ink underline underline-offset-2 hover:text-teal-deep"
         >
           Politica de confidențialitate
         </Link>
@@ -91,20 +92,21 @@ export function CookieConsent() {
       <div className="mt-5 flex flex-col gap-2 sm:flex-row">
         <button
           type="button"
-          onClick={() => decide("accepted")}
-          className="inline-flex min-h-11 items-center justify-center rounded-md bg-ink px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-teal-deep"
-        >
-          Accept toate
-        </button>
-        <button
-          type="button"
           onClick={() => decide("essential")}
           className="inline-flex min-h-11 items-center justify-center rounded-md border border-line px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-cream"
         >
           Doar esențiale
         </button>
+        <button
+          type="button"
+          onClick={() => decide("accepted")}
+          className="inline-flex min-h-11 items-center justify-center rounded-md bg-ink px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-teal-deep"
+        >
+          Accept toate
+        </button>
       </div>
         </motion.div>
+        </div>
       ) : null}
     </AnimatePresence>
   );
