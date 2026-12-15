@@ -161,6 +161,7 @@
     },
     {
       "@type": "MedicalClinic",
+      "publishingPrinciples": "https://radioterapiepiatraneamt.ro/politica-editoriala",
       "@id": "https://radioterapiepiatraneamt.ro/#clinic",
       "name": "Radioterapie Piatra Neamt",
       "alternateName": "Radioterapie Piatra Neamț",

@@ -33,6 +33,24 @@ const walk = (dir: string): string[] =>
 
 describe("Structured data", () => {
   it.each([
+    ["home", homeSchema], ["doctor", doctorSchema], ["contact", contactSchema],
+    ["services", servicesSchema], ["conditions", conditionsSchema],
+    ["curative", curativeSchema], ["palliative", palliativeSchema],
+    ["imrt-vmat", imrtVmatSchema], ["srs", srsSchema], ["srt-sbrt", srtSbrtSchema],
+    ["dibh", dibhSchema], ["igrt", igrtSchema], ["cancer-san", cancerSanSchema],
+    ["cancer-cap-gat", cancerCapGatSchema], ["cancer-prostata", cancerProstataSchema],
+    ["cancer-pulmonar", cancerPulmonarSchema], ["metastaze", metastazeSchema],
+    ["tumori-cerebrale", tumoriCerebraleSchema], ["privacy", privacySchema],
+    ["rights", rightsSchema], ["information", informationSchema], ["terms", termsSchema],
+  ])("links the clinic publishing principles to the editorial policy on %s", (_page, schema) => {
+    const clinics = schema["@graph"].filter((entry) => entry["@type"] === "MedicalClinic");
+    expect(clinics).toHaveLength(1);
+    expect(clinics[0]).toMatchObject({
+      publishingPrinciples: "https://radioterapiepiatraneamt.ro/politica-editoriala",
+    });
+  });
+
+  it.each([
     { path: "servicii/radioterapie-curativa", schema: curativeSchema },
     { path: "servicii/radioterapie-paliativa", schema: palliativeSchema },
     { path: "servicii/imrt-vmat", schema: imrtVmatSchema },
