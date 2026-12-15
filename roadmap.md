@@ -36,4 +36,9 @@
 - [x] Revizuirea medicală imediat sub breadcrumb
 - [x] Teste automate și verificare mobil/desktop
 
+## Ajustări antet CAS
+- [x] Eliminarea liniei superioare și ridicarea antetului
+- [x] Subtitlu actualizat și paragraf secundar eliminat
+- [x] Verificare mobil/desktop și teste existente
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.
