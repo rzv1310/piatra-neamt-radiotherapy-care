@@ -31,7 +31,7 @@ export function ContactCta() {
             Sună-mă · {clinic.contact.phone}
             <ArrowIcon />
           </MagneticButton>
-          <MagneticButton href="/contact" variant="outline" strength={0.2}>
+          <MagneticButton href="/contact#programare" variant="outline" strength={0.2}>
             Trimite o solicitare
           </MagneticButton>
         </div>

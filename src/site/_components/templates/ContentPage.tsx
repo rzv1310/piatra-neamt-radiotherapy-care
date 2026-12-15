@@ -66,7 +66,7 @@ export function ContentPage(props: ContentPageProps) {
   );
 
   const appointmentButton = (
-    <MagneticButton href="/contact" variant="primary">
+    <MagneticButton href="/contact#programare" variant="primary">
       Programează un consult
       <ArrowIcon />
     </MagneticButton>

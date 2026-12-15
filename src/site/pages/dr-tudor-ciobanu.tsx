@@ -136,7 +136,7 @@ export default function DoctorPage() {
                 </dl>
               ) : null}
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <MagneticButton href="/contact" variant="primary">
+                <MagneticButton href="/contact#programare" variant="primary">
                   Programează un consult
                   <ArrowIcon />
                 </MagneticButton>

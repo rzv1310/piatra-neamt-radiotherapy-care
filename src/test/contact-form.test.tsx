@@ -16,6 +16,7 @@ it("sends only name, phone and consent with the Netlify registration fields", as
   const fetchMock = vi.fn().mockResolvedValue({ ok: true });
   vi.stubGlobal("fetch", fetchMock);
   const { container } = render(<ContactForm />);
+  expect(container.querySelector("form")).toHaveAttribute("id", "programare");
   fireEvent.change(screen.getByLabelText("Nume"), { target: { value: "Test" } });
   fireEvent.change(screen.getByLabelText("Telefon"), { target: { value: "0745000000" } });
   fireEvent.click(screen.getByRole("checkbox"));

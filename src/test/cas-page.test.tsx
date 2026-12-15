@@ -74,7 +74,7 @@ describe("Radioterapie decontată prin CAS", () => {
     expect(screen.getByRole("heading", { level: 1, name: "Radioterapie decontată prin CAS în Piatra Neamț" })).toBeInTheDocument();
     expect(screen.getAllByText("clinica nu solicită bilet de internare.", { exact: false })).toHaveLength(1);
     expect(screen.queryByText(/Centrul Amethyst precizează/)).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Vreau să fiu sunat" })).toHaveAttribute("href", "/contact");
+    expect(screen.getByRole("link", { name: "Vreau să fiu sunat" })).toHaveAttribute("href", "/contact#programare");
     expect(container.querySelectorAll("details")).toHaveLength(10);
     for (const href of [
       "/servicii/radioterapie-curativa",
@@ -130,7 +130,7 @@ describe("Radioterapie decontată prin CAS", () => {
     render(<CasPage />);
     const step = screen.getByText(/Mă poți suna la/);
     expect(step).toHaveTextContent("Mă poți suna la 0745 987 084 sau poți completa formularul pentru a fi contactat în vederea programării.");
-    expect(within(step).getByRole("link", { name: "formularul" })).toHaveAttribute("href", "/contact");
+    expect(within(step).getByRole("link", { name: "formularul" })).toHaveAttribute("href", "/contact#programare");
     expect(casFaqs).toContainEqual({
       q: "Consultația inițială de radioterapie este decontată?",
       a: "Consultația în ambulatoriu este decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare.",

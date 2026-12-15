@@ -54,3 +54,5 @@ use the editor.
 
 - MapEmbed accepts an optional measured height only for the contact map; observe the form card with ResizeObserver in an effect. Keep its width and bottom spacing in the contact page wrapper. Why: the map tracks responsive form states without changing existing location maps.
 - Keep CookieConsent positioning on an outer wrapper and motion transforms on the inner panel. Why: entrance animation must not override mobile vertical centering.
+
+- Appointment CTAs and contextual form links target /contact#programare; ContactForm owns the programare id. Keep general Contact navigation at /contact. Why: appointment navigation should land directly on the form without changing general contact navigation.

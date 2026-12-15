@@ -81,7 +81,7 @@ const medicalDocuments = [
 const steps = [
   {
     title: "Soliciți o programare",
-    body: <>Mă poți suna la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau poți completa <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact">formularul</Link> pentru a fi contactat în vederea programării.</>,
+    body: <>Mă poți suna la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau poți completa <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact#programare">formularul</Link> pentru a fi contactat în vederea programării.</>,
     extra: "Poți solicita o consultație și dacă ai primit deja o recomandare de radioterapie într-un alt centru medical.",
   },
   {
@@ -451,7 +451,7 @@ export default function CasPage() {
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button href={`tel:${clinic.contact.phoneHref}`} variant="light">Sună la {phoneDisplay}<ArrowIcon /></Button>
-            <Button href="/contact" variant="outline">Vreau să fiu sunat</Button>
+            <Button href="/contact#programare" variant="outline">Vreau să fiu sunat</Button>
           </div>
         </section>
       </Plate>
