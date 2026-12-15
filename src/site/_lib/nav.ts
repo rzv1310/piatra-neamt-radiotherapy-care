@@ -21,4 +21,5 @@ export const legalLinks = [
   { href: "/termeni", label: "Termeni" },
   { href: "/informare-pacient", label: "Notă de informare pentru pacienți" },
   { href: "/drepturi-pacient", label: "Drepturile pacientului" },
+  { href: "/politica-editoriala", label: "Politica editorială" },
 ] as const;

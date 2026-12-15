@@ -1,4 +1,5 @@
 # Sarcini curente
-- [x] Păstrează eticheta keywords numai pe homepage.
-- [x] Verifică homepage-ul și absența etichetei pe celelalte 21 de pagini; rulează testele.
+- [x] Creează pagina Politica editorială cu textul documentului și link în footer.
+- [x] Include pagina în sitemap cu data proprie din document.
+- [x] Verifică pagina, linkurile, metadatele, afișarea pe telefon și testele.
 - [ ] Profil Google: așteaptă crearea profilului de către proprietar; utilizatorul nu are încă unul.

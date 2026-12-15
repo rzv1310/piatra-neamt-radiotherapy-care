@@ -170,6 +170,7 @@ export function sitemapEntries(): RouteEntry[] {
       images: [photos.doctorPortrait],
     },
     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
+    { path: "/politica-editoriala", lastModified: "2026-12-15", priority: 0.3, changeFrequency: "yearly" },
     ...services.map((s) => ({
       path: servicePath(s.slug),
       lastModified: s.lastReviewed,
@@ -203,6 +204,7 @@ export const staticRoutes = [
   "/termeni",
   "/informare-pacient",
   "/drepturi-pacient",
+  "/politica-editoriala",
 ] as const;
 
 export function allRoutes(): string[] {

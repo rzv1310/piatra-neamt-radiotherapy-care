@@ -4,6 +4,9 @@ import { services } from "@/site/_lib/services";
 import { conditions } from "@/site/_lib/conditions";
 
 describe("Sitemap content dates", () => {
+  it("uses the owner's page-specific editorial policy update date", () => {
+    expect(sitemapEntries().find((entry) => entry.path === "/politica-editoriala")?.lastModified).toBe("2026-12-15");
+  });
   it("omits fallback dates on pages without their own review date", () => {
     const entries = sitemapEntries();
     for (const path of ["/", "/servicii", "/afectiuni", "/contact", "/dr-tudor-ciobanu", "/termeni", "/confidentialitate", "/informare-pacient", "/drepturi-pacient"]) {

@@ -15,6 +15,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DrTudorCiobanuRouteImport } from './routes/dr-tudor-ciobanu'
 import { Route as DrepturiPacientRouteImport } from './routes/drepturi-pacient'
 import { Route as InformarePacientRouteImport } from './routes/informare-pacient'
+import { Route as PoliticaEditorialaRouteImport } from './routes/politica-editoriala'
 import { Route as TermeniRouteImport } from './routes/termeni'
 import { Route as AfectiuniIndexRouteImport } from './routes/afectiuni.index'
 import { Route as AfectiuniSlugRouteImport } from './routes/afectiuni.$slug'
@@ -51,6 +52,11 @@ const InformarePacientRoute = InformarePacientRouteImport.update({
   path: '/informare-pacient',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PoliticaEditorialaRoute = PoliticaEditorialaRouteImport.update({
+  id: '/politica-editoriala',
+  path: '/politica-editoriala',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TermeniRoute = TermeniRouteImport.update({
   id: '/termeni',
   path: '/termeni',
@@ -84,6 +90,7 @@ export interface FileRoutesByFullPath {
   '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
+  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -97,6 +104,7 @@ export interface FileRoutesByTo {
   '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
+  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -111,6 +119,7 @@ export interface FileRoutesById {
   '/dr-tudor-ciobanu': typeof DrTudorCiobanuRoute
   '/drepturi-pacient': typeof DrepturiPacientRoute
   '/informare-pacient': typeof InformarePacientRoute
+  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/termeni': typeof TermeniRoute
   '/afectiuni/$slug': typeof AfectiuniSlugRoute
   '/servicii/$slug': typeof ServiciiSlugRoute
@@ -126,6 +135,7 @@ export interface FileRouteTypes {
     | '/dr-tudor-ciobanu'
     | '/drepturi-pacient'
     | '/informare-pacient'
+    | '/politica-editoriala'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -139,6 +149,7 @@ export interface FileRouteTypes {
     | '/dr-tudor-ciobanu'
     | '/drepturi-pacient'
     | '/informare-pacient'
+    | '/politica-editoriala'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -152,6 +163,7 @@ export interface FileRouteTypes {
     | '/dr-tudor-ciobanu'
     | '/drepturi-pacient'
     | '/informare-pacient'
+    | '/politica-editoriala'
     | '/termeni'
     | '/afectiuni/$slug'
     | '/servicii/$slug'
@@ -166,6 +178,7 @@ export interface RootRouteChildren {
   DrTudorCiobanuRoute: typeof DrTudorCiobanuRoute
   DrepturiPacientRoute: typeof DrepturiPacientRoute
   InformarePacientRoute: typeof InformarePacientRoute
+  PoliticaEditorialaRoute: typeof PoliticaEditorialaRoute
   TermeniRoute: typeof TermeniRoute
   AfectiuniSlugRoute: typeof AfectiuniSlugRoute
   ServiciiSlugRoute: typeof ServiciiSlugRoute
@@ -217,6 +230,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InformarePacientRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/politica-editoriala': {
+      id: '/politica-editoriala'
+      path: '/politica-editoriala'
+      fullPath: '/politica-editoriala'
+      preLoaderRoute: typeof PoliticaEditorialaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/termeni': {
       id: '/termeni'
       path: '/termeni'
@@ -262,6 +282,7 @@ const rootRouteChildren: RootRouteChildren = {
   DrTudorCiobanuRoute: DrTudorCiobanuRoute,
   DrepturiPacientRoute: DrepturiPacientRoute,
   InformarePacientRoute: InformarePacientRoute,
+  PoliticaEditorialaRoute: PoliticaEditorialaRoute,
   TermeniRoute: TermeniRoute,
   AfectiuniSlugRoute: AfectiuniSlugRoute,
   ServiciiSlugRoute: ServiciiSlugRoute,
