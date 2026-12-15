@@ -37,19 +37,15 @@ export default function ContactPage() {
             <Eyebrow>Programare și contact</Eyebrow>
           </div>
           <h1 className="mt-5 max-w-3xl font-serif text-h2 text-ink">
-            Programează un consult de radioterapie în Piatra Neamț.
+            Sună pentru un consult de radioterapie în Piatra Neamț
           </h1>
-          <p className="mt-6 max-w-2xl text-[16px] leading-7 text-muted">
-            Pentru programare, descrie pe scurt motivul solicitării. Dacă ai deja un diagnostic sau o recomandare de la oncolog, le poți menționa în mesaj. Îți spun apoi ce documente să aduci la consultație.
-          </p>
         </FadeIn>
 
-        <div className="mt-12 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
-          <Stagger className="flex min-w-0 flex-col gap-3" stagger={0.08}>
+        <Stagger className="mt-12 grid min-w-0 gap-3 lg:grid-cols-[0.9fr_1.1fr] lg:gap-x-12" stagger={0.08}>
             {info.map(([k, v, href]) => (
               <StaggerItem
                 key={k}
-                className="glass lift group min-w-0 rounded-2xl px-5 py-5"
+                className={`glass lift group min-w-0 rounded-2xl px-5 py-5 ${k === "Telefon" ? "order-1" : "order-3"} lg:order-1 lg:col-start-1`}
               >
                 <div className="text-[12px] font-bold uppercase tracking-[0.1em] text-sage">
                   {k}
@@ -70,12 +66,15 @@ export default function ContactPage() {
                 )}
               </StaggerItem>
             ))}
-          </Stagger>
-
-          <FadeIn delay={120} className="min-w-0 rounded-2xl bg-teal-deep p-6 sm:p-8">
-            <ContactForm />
+          <FadeIn delay={120} className="order-2 my-5 min-w-0 self-start lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:my-0">
+            <h2 className="mb-6 font-serif text-[28px] leading-tight text-ink sm:text-[32px]">
+              Vrei să te sunăm noi pentru o programare?
+            </h2>
+            <div className="rounded-2xl bg-sand p-6 sm:p-8">
+              <ContactForm />
+            </div>
           </FadeIn>
-        </div>
+        </Stagger>
       </div>
     </Plate>
   );

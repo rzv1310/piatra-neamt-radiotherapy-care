@@ -5,7 +5,7 @@ import { clinic } from "../../_lib/clinic";
 
 const EASE = [0.2, 0.8, 0.2, 1] as const;
 const fieldCls =
-  "mt-2 h-12 w-full rounded-md border border-line bg-cream px-4 text-[15px] text-ink outline-none transition-all duration-200 focus:border-teal focus:bg-paper focus:ring-4 focus:ring-teal/10";
+  "mt-2 h-12 w-full rounded-md border border-line bg-teal-deep px-4 text-[15px] text-paper placeholder:text-paper/70 outline-none transition-all duration-200 focus:border-ink focus:bg-teal-deep focus:ring-4 focus:ring-teal/20";
 
 function Field({
   label,
@@ -26,7 +26,7 @@ function Field({
     <div className="group">
       <label
         htmlFor={name}
-        className="block text-[12px] font-bold uppercase tracking-[0.1em] text-paper/80 transition-colors group-focus-within:text-paper"
+        className="block text-[12px] font-bold uppercase tracking-[0.1em] text-ink transition-colors group-focus-within:text-teal-deep"
       >
         {label}
       </label>
@@ -103,10 +103,10 @@ export function ContactForm() {
               />
             </svg>
           </span>
-          <h3 className="font-serif text-[26px] text-paper">
+          <h3 className="font-serif text-[26px] text-ink">
             Solicitarea a fost trimisă.
           </h3>
-          <p className="text-[15px] leading-7 text-paper/80">
+          <p className="text-[15px] leading-7 text-muted">
             Te sun în cel mult o zi lucrătoare.
           </p>
         </motion.div>
@@ -139,37 +139,11 @@ export function ContactForm() {
             required
             placeholder="+40 ___ ___ ___"
           />
-          <Field
-            label="E-mail"
-            name="email"
-            type="email"
-            autoComplete="email"
-            required
-            placeholder="adresa@email.ro"
-          />
-
-          <div className="group">
-            <label
-              htmlFor="mesaj"
-              className="block text-[12px] font-bold uppercase tracking-[0.1em] text-paper/80 transition-colors group-focus-within:text-paper"
-            >
-              Motivul solicitării
-            </label>
-            <textarea
-              id="mesaj"
-              name="mesaj"
-              rows={5}
-              required
-              placeholder="Scrie pe scurt ce ți-a recomandat medicul sau ce ai vrea să afli."
-              className="mt-2 w-full rounded-md border border-line bg-cream px-4 py-3 text-[15px] leading-6 text-ink outline-none transition-all duration-200 focus:border-teal focus:bg-paper focus:ring-4 focus:ring-teal/10"
-            />
-          </div>
-
-          <label className="flex items-start gap-3 text-[13px] leading-5 text-paper/80">
+          <label className="flex items-start gap-3 text-[13px] leading-5 text-ink">
             <input type="checkbox" name="gdpr" required className="mt-0.5 h-4 w-4 accent-ink" />
             <span>
               Sunt de acord cu prelucrarea datelor cu caracter personal conform{" "}
-              <Link href="/confidentialitate" className="text-paper underline underline-offset-2">
+              <Link href="/confidentialitate" className="text-teal-deep underline underline-offset-2">
                 Politicii de confidențialitate
               </Link>
               .

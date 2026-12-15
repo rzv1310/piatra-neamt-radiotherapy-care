@@ -1,3 +1,4 @@
-# Current tasks
-- [x] Add the review row and single sequential star shine.
-- [x] Verify mobile/desktop positions, unchanged content and reduced-motion behavior.
+# Lucrări curente
+Nu sunt lucrări deschise pentru actualizarea paginii Contact.
+
+Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.
