@@ -26,6 +26,8 @@ type Props = {
    * screen.
    */
   fill?: boolean;
+  /** Let a long section scroll normally on phones without the next card covering its links. */
+  mobileFlow?: boolean;
 };
 
 /**
@@ -51,6 +53,7 @@ export function Plate({
   className = "",
   id,
   fill = true,
+  mobileFlow = false,
 }: Props) {
   const sectionRef = useRef<HTMLElement>(null);
   const [topOffset, setTopOffset] = useState(0);
@@ -80,7 +83,7 @@ export function Plate({
   }, []);
 
   return (
-    <div className="sticky" style={{ top: `${topOffset}px` }}>
+    <div className={mobileFlow ? "static md:sticky" : "sticky"} style={{ top: `${topOffset}px` }}>
       <section
         ref={sectionRef}
         id={id}

@@ -43,3 +43,4 @@ use the editor.
 - Keep training and clinical hospital names and URLs in `doctor.credentials`, reused by the credential cards. Why: one source for visible institution links.
 - HTML author and reviewedBy tags are selected by page path in buildMetadata and emitted by toHead; publisher is shared via site.metadataPublisher in the root head. Keep these separate from fixed JSON-LD. Why: attribution varies by page without changing owner-provided schemas.
 - Informational pages use LegalArticle and legalLinks for footer navigation; the editorial policy uses owner-supplied content and its own recorded update date for sitemap lastmod, without generated JSON-LD. Why: preserve document wording and page-specific provenance.
+- Plate's mobileFlow opt-in disables sticky positioning below 768px; use it for the doctor editorial section only. Why: keep its final link tappable before the next card, without changing other stacks.

@@ -199,7 +199,7 @@ export default function DoctorPage() {
         <Locatie />
       </Plate>
 
-      <Plate tone="sand" fill={false}>
+      <Plate tone="sand" fill={false} mobileFlow>
         <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
           <h2 className="max-w-3xl font-serif text-[clamp(1.8rem,1.3rem+2vw,2.8rem)] leading-[1.12] text-ink">
             Responsabilitatea editorială și revizuirea medicală
