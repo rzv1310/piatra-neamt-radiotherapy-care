@@ -53,6 +53,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <MobileMenu pillClass={pillClass} />
           <a
             href={`tel:${clinic.contact.phoneHref}`}
             aria-label={`Sună-mă la ${clinic.contact.phone}`}
@@ -61,7 +62,6 @@ export function Header() {
             <PhoneGlyph />
             <span className="hidden sm:inline">{clinic.contact.phone}</span>
           </a>
-          <MobileMenu pillClass={pillClass} />
         </div>
       </div>
     </header>
