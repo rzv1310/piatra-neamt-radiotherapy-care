@@ -15,7 +15,7 @@ Modific numai formulările indicate, în `src/site/pages/radioterapie-decontata-
 
 ## Secțiunea 05 - Biletul de trimitere
 
-Înlocuiesc frața despre internare cu:
+Înlocuiesc fraza despre internare cu:
 „Centrul Amethyst precizează că pentru radioterapia efectuată prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicită bilet de internare.”
 
 ## Secțiunea 06 - Etapele tratamentului
