@@ -111,7 +111,7 @@ export default function ContactPage() {
           </FadeIn>
         </Stagger>
         <FadeIn className="mt-8">
-          <Link href="/radioterapie-decontata-cas" className="inline-flex font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
+          <Link href="/radioterapie-decontata-cas#documente" className="inline-flex font-semibold text-teal-deep underline decoration-teal/40 underline-offset-4 hover:decoration-teal">
             Ce documente sunt necesare pentru decontare?
           </Link>
         </FadeIn>

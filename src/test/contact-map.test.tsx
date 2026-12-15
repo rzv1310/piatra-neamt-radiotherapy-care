@@ -59,6 +59,19 @@ it("uses half the form card height for the map on mobile", () => {
   expect(screen.getByTestId("contact-map")).toHaveStyle({ height: "130px" });
 });
 
+it("links the reimbursement documents question directly to the CAS documents section", () => {
+  vi.stubGlobal("ResizeObserver", class {
+    observe() {}
+    disconnect() {}
+  });
+  render(<ContactPage />);
+
+  expect(screen.getByRole("link", { name: "Ce documente sunt necesare pentru decontare?" })).toHaveAttribute(
+    "href",
+    "/radioterapie-decontata-cas#documente",
+  );
+});
+
 it("opens clinic directions and places the visual breadcrumbs after the map", () => {
   vi.stubGlobal("ResizeObserver", class {
     observe() {}
