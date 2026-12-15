@@ -24,6 +24,7 @@ import cancerPulmonarSchema from "@/site/_lib/cancer-pulmonar-schema.json";
 import metastazeSchema from "@/site/_lib/metastaze-oligometastatice-osoase-schema.json";
 import tumoriCerebraleSchema from "@/site/_lib/tumori-cerebrale-schema.json";
 import { getCondition } from "@/site/_lib/conditions";
+import editorialSchema from "@/site/_lib/politica-editoriala-schema.json";
 
 const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {
@@ -32,6 +33,22 @@ const walk = (dir: string): string[] =>
   });
 
 describe("Structured data", () => {
+  it("keeps the supplied editorial policy schema", () => {
+    const graph = editorialSchema["@graph"];
+    expect(graph).toHaveLength(5);
+    expect(graph.find((entry) => entry["@type"] === "WebPage")).toMatchObject({
+      "@id": "https://radioterapiepiatraneamt.ro/politica-editoriala#webpage",
+      url: "https://radioterapiepiatraneamt.ro/politica-editoriala",
+      dateModified: "2026-12-15",
+    });
+    expect(graph.find((entry) => entry["@type"] === "MedicalClinic")).toMatchObject({
+      publishingPrinciples: "https://radioterapiepiatraneamt.ro/politica-editoriala",
+    });
+    expect(graph.map((entry) => entry["@type"])).toEqual([
+      "WebPage", "BreadcrumbList", "MedicalClinic", ["Person", "IndividualPhysician"], "WebSite",
+    ]);
+  });
+
   it.each([
     ["home", homeSchema], ["doctor", doctorSchema], ["contact", contactSchema],
     ["services", servicesSchema], ["conditions", conditionsSchema],
@@ -325,6 +342,7 @@ describe("Structured data", () => {
       "src/routes/drepturi-pacient.tsx",
       "src/routes/index.tsx",
       "src/routes/informare-pacient.tsx",
+      "src/routes/politica-editoriala.tsx",
       "src/routes/servicii.$slug.tsx",
       "src/routes/servicii.index.tsx",
       "src/routes/termeni.tsx",
