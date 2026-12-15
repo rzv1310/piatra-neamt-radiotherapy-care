@@ -52,7 +52,7 @@ export const imrtVmat: ServiceCopy = {
     {
       heading: "Ce se întâmplă efectiv într-o ședință",
       body: [
-        "Vii la ora programată, te schimbi și intri în sala de tratament. Te așezăm pe masă în poziția stabilită la simulare, cu aceleași suporturi și aceleași repere. Urmează verificarea imagistică, o rotație scurtă a aparatului pe care nu o simți în niciun fel, după care poziția mesei se ajustează dacă este nevoie. Iradierea în sine ține, de regulă, două până la cinci minute. Rămâi singur în sală, însă echipa te urmărește pe monitor și te ascultă permanent; dacă ridici mâna, fasciculul se oprește imediat.",
+        "Vii la ora programată, te schimbi și intri în sala de tratament. Te așezăm pe masă în poziția stabilită la simulare, cu aceleași suporturi și aceleași repere. Urmează verificarea imagistică, o rotație scurtă a aparatului pe care nu o simți în niciun fel, după care poziția mesei se ajustează dacă este nevoie. Iradierea în sine ține, de regulă, două până la cinci minute. Rămâi singur în sală, însă echipa te urmărește pe monitor și te ascultă permanent; dacă ridici mâna, fasciculul se oprește imediat. Cum verifici dacă tratamentul poate fi decontat prin CAS?",
       ],
     },
     {

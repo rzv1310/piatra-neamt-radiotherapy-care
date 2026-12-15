@@ -52,7 +52,7 @@ export const cancerCapGat: Condition = {
     {
       heading: "Ce trebuie făcut înainte de începerea tratamentului",
       body: [
-        "Câteva lucruri se rezolvă înainte de prima ședință, nu în timpul ei. După iradiere osul mandibulei se vindecă greu, iar o extracție devine o problemă mai mare decât ar fi fost. Programează-le din timp, pentru că unele cer două săptămâni de vindecare. Poți face aceste consultații în Piatra Neamț sau în localitatea ta. Îți spun ce documente să aduci înainte de simulare.",
+        "Câteva lucruri se rezolvă înainte de prima ședință, nu în timpul ei. După iradiere osul mandibulei se vindecă greu, iar o extracție devine o problemă mai mare decât ar fi fost. Programează-le din timp, pentru că unele cer două săptămâni de vindecare. Poți face aceste consultații în Piatra Neamț sau în localitatea ta. Îți spun ce documente să aduci înainte de simulare. Condiții de decontare prin CAS - ce documente să pregătești înainte de programare.",
       ],
       list: [
         "Control stomatologic: extracțiile necesare cu cel puțin două săptămâni înainte, tratarea cariilor, fluorizare zilnică.",

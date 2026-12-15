@@ -1,4 +1,5 @@
 import type { Metadata } from "../next";
+import Link from "../next/link";
 import { HubPage } from "../_components/templates/HubPage";
 import { conditions } from "../_lib/conditions";
 import { services } from "../_lib/services";
@@ -32,6 +33,9 @@ export default function AfectiuniHub() {
             </p>
             <p className="mt-5">
               Faci tratamentul în Piatra Neamț, iar eu țin legătura cu medicul tău oncolog.
+            </p>
+            <p className="mt-5">
+              <Link href="/radioterapie-decontata-cas" className="text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-ink">Când poate fi decontată radioterapia prin CAS</Link>? Află ce documente sunt necesare și cum soliciți o programare.
             </p>
           </>
         }

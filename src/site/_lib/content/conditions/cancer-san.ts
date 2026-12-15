@@ -44,7 +44,7 @@ export const cancerSan: Condition = {
     {
       heading: "Scheme scurte: de ce trei săptămâni sunt de obicei suficiente",
       body: [
-        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15-16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: dacă faci cu zece drumuri mai puțin, ai zece dimineți în care nu trebuie să pleci devreme din Roman, Târgu Neamț sau Bicaz.",
+        "Ani la rând, tratamentul însemna cinci săptămâni de ședințe zilnice. Astăzi, majoritatea pacientelor primesc aceeași protecție împotriva recidivei în 15-16 ședințe, adică aproximativ trei săptămâni: doza pe ședință este puțin mai mare, doza totală puțin mai mică, iar rezultatul asupra bolii și asupra aspectului sânului este echivalent. În situații selecționate, când se tratează doar sânul, există și varianta de cinci ședințe într-o singură săptămână. Diferența se simte în viața de zi cu zi: dacă faci cu zece drumuri mai puțin, ai zece dimineți în care nu trebuie să pleci devreme din Roman, Târgu Neamț sau Bicaz. Decontarea radioterapiei pentru cancerul de sân - informații despre eligibilitate, documente și programare.",
       ],
     },
     {

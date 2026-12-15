@@ -1,5 +1,11 @@
 # Lucrări curente
 
+## Linkuri contextuale către Decontare CAS
+- [x] Linkurile cu ancorele cerute pe cele trei pagini de tratament
+- [x] Linkul într-un paragraf de introducere al paginii Afecțiuni, vizibil la derulare
+- [x] Linkurile cu ancorele cerute pe cele șase pagini de afecțiuni
+- [x] Teste automate și verificare mobil/desktop
+
 ## Ajustări Contact
 - [x] Eliminarea textului de deasupra h1
 - [x] Mutarea breadcrumb-ului la finalul paginii

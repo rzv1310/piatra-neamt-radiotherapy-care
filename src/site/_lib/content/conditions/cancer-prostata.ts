@@ -45,7 +45,7 @@ export const cancerProstata: Condition = {
     {
       heading: "Câte ședințe: schemele scurte și SBRT",
       body: [
-        "Prostata este sensibilă la fracții mari de doză, iar asta a permis scurtarea tratamentului fără pierderi de eficacitate. Toate cele trei variante de mai jos se administrează ambulatoriu și păstrează aceeași intenție curativă; alegerea între ele ține de grupa de risc, de volumul prostatei, de simptomele urinare pe care le ai și de tratamentele asociate.",
+        "Prostata este sensibilă la fracții mari de doză, iar asta a permis scurtarea tratamentului fără pierderi de eficacitate. Toate cele trei variante de mai jos se administrează ambulatoriu și păstrează aceeași intenție curativă; alegerea între ele ține de grupa de risc, de volumul prostatei, de simptomele urinare pe care le ai și de tratamentele asociate. Radioterapie pentru cancerul de prostată prin CAS - informații despre decontare și pașii de programare.",
       ],
       list: [
         "Schema clasică: 37-39 de ședințe zilnice, aproximativ opt săptămâni, folosită azi mai ales când se iradiază și ganglionii pelvini.",

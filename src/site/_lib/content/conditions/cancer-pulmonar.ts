@@ -25,7 +25,7 @@ export const cancerPulmonar: Condition = {
     {
       heading: "Când se recomandă radioterapia pentru cancerul pulmonar",
       body: [
-        "Primul lucru pe care îl stabilesc este tipul bolii: cancerul pulmonar cu celule mici și cel fără celule mici se tratează diferit. Vin apoi stadiul, așa cum reiese din CT și PET-CT, și proba funcțională respiratorie, care arată cât plămân sănătos avem de protejat. Din aceste date se vede rolul iradierii: tratament unic cu intenție de vindecare, tratament dat împreună cu chimioterapia, completare după o operație cu margini pozitive ori, în boala extinsă, control rapid al simptomelor. Decizia o luăm cu pneumologul, chirurgul toracic și medicul oncolog curant, iar eu îți explic ce urmează la fiecare etapă.",
+        "Primul lucru pe care îl stabilesc este tipul bolii: cancerul pulmonar cu celule mici și cel fără celule mici se tratează diferit. Vin apoi stadiul, așa cum reiese din CT și PET-CT, și proba funcțională respiratorie, care arată cât plămân sănătos avem de protejat. Din aceste date se vede rolul iradierii: tratament unic cu intenție de vindecare, tratament dat împreună cu chimioterapia, completare după o operație cu margini pozitive ori, în boala extinsă, control rapid al simptomelor. Decizia o luăm cu pneumologul, chirurgul toracic și medicul oncolog curant, iar eu îți explic ce urmează la fiecare etapă. Cum poți beneficia de radioterapie prin CAS?",
       ],
     },
     {

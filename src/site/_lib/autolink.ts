@@ -3,6 +3,15 @@
  * becomes a link to its page. Text stays unchanged; pages never link to themselves.
  */
 export const LINK_TERMS: ReadonlyArray<{ pattern: RegExp; href: string }> = [
+  { pattern: /Cum verifici dacă tratamentul poate fi decontat prin CAS/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Condiții de decontare a radioterapiei/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Ce acte îți trebuie pentru radioterapia prin CAS/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Decontarea radioterapiei pentru cancerul de sân/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Radioterapie pentru cancerul de prostată prin CAS/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Cum poți beneficia de radioterapie prin CAS/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Condiții de decontare prin CAS/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Decontarea tratamentului de radioterapie/u, href: "/radioterapie-decontata-cas" },
+  { pattern: /Radioterapie decontată prin CAS/u, href: "/radioterapie-decontata-cas" },
   { pattern: /tratamentul afecțiunii tale/u, href: "/afectiuni" },
   { pattern: /Dr\. Tudor Ciobanu/u, href: "/dr-tudor-ciobanu" },
   { pattern: /DIBH/u, href: "/servicii/dibh" },

@@ -58,7 +58,7 @@ export const dibh: ServiceCopy = {
     {
       heading: "Cum resimt pacientele tratamentul cu DIBH",
       body: [
-        "Cele mai multe paciente povestesc că prima ședință cere concentrare, iar de la a treia ședință le este mai ușor să repete manevra. Nu simți fasciculul și nimic nu doare; singura deosebire față de o iradiere obișnuită este că participi activ câteva secunde la rând, de câteva ori. Oboseala și reacțiile pielii țin de tratamentul în sine, nu de tehnica de respirație. Dacă într-o zi ești răcită, tușești sau ești prea încordată ca să menții aerul, spune-mi: prelungim pauzele dintre reprize, scurtăm perioada în care îți ții respirația sau reprogramăm ședința. Nimic nu se face pe fugă și nimeni nu te grăbește.",
+        "Cele mai multe paciente povestesc că prima ședință cere concentrare, iar de la a treia ședință le este mai ușor să repete manevra. Nu simți fasciculul și nimic nu doare; singura deosebire față de o iradiere obișnuită este că participi activ câteva secunde la rând, de câteva ori. Oboseala și reacțiile pielii țin de tratamentul în sine, nu de tehnica de respirație. Dacă într-o zi ești răcită, tușești sau ești prea încordată ca să menții aerul, spune-mi: prelungim pauzele dintre reprize, scurtăm perioada în care îți ții respirația sau reprogramăm ședința. Nimic nu se face pe fugă și nimeni nu te grăbește. Ce acte îți trebuie pentru radioterapia prin CAS?",
       ],
     },
     {

@@ -58,7 +58,7 @@ export const igrt: ServiceCopy = {
     {
       heading: "Cât timp adaugă la o ședință și ce simte pacientul",
       body: [
-        "Din punctul tău de vedere, IGRT înseamnă câteva minute în plus și nimic altceva. Nu doare și nu se simte. Auzi aparatul rotindu-se, apoi masa se mișcă discret sub tine; singura ta sarcină este să rămâi relaxat. Dacă imaginea arată că vezica este prea plină sau prea goală, te pot ruga să faci o scurtă pauză, să bei un pahar cu apă sau să mergi la toaletă. Nu este timp pierdut, ci exact motivul pentru care facem verificarea.",
+        "Din punctul tău de vedere, IGRT înseamnă câteva minute în plus și nimic altceva. Nu doare și nu se simte. Auzi aparatul rotindu-se, apoi masa se mișcă discret sub tine; singura ta sarcină este să rămâi relaxat. Dacă imaginea arată că vezica este prea plină sau prea goală, te pot ruga să faci o scurtă pauză, să bei un pahar cu apă sau să mergi la toaletă. Nu este timp pierdut, ci exact motivul pentru care facem verificarea. Condiții de decontare a radioterapiei - ce documente sunt necesare și cum se face programarea.",
       ],
     },
     {

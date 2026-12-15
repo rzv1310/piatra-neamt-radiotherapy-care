@@ -51,7 +51,7 @@ export const metastazeOligometastaticeOsoase: Condition = {
     {
       heading: "Câte ședințe sunt necesare, în funcție de scop",
       body: [
-        "Numărul de ședințe nu ține de gravitatea bolii, ci de ce urmăresc cu tratamentul. Scopul poate fi doar controlul durerii, poate fi și consolidarea osului, iar în boala oligometastatică urmăresc distrugerea leziunii. Îl stabilesc la consult, după locul leziunii, după simptome și după tratamentele pe care le primești deja; iată variantele obișnuite.",
+        "Numărul de ședințe nu ține de gravitatea bolii, ci de ce urmăresc cu tratamentul. Scopul poate fi doar controlul durerii, poate fi și consolidarea osului, iar în boala oligometastatică urmăresc distrugerea leziunii. Îl stabilesc la consult, după locul leziunii, după simptome și după tratamentele pe care le primești deja; iată variantele obișnuite. Radioterapie decontată prin CAS - informații despre eligibilitate și programare.",
       ],
       list: [
         "O singură ședință, pentru o leziune dureroasă necomplicată: efectul asupra durerii este egal cu al schemelor lungi.",

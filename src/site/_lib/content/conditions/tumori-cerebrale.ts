@@ -52,7 +52,7 @@ export const tumoriCerebrale: Condition = {
       heading: "Cum se planifică: imagini fuzionate și masca de imobilizare",
       body: [
         "Planificarea pornește de la un CT de simulare făcut cu masca pe față. Peste imaginile CT suprapunem un RMN recent cu substanță de contrast: CT-ul dă densitățile de care are nevoie calculul dozei, iar RMN-ul arată unde se termină leziunea și pe unde trec nervii. Fuziunea celor două este pasul de care depinde precizia întregului tratament.",
-        "Masca termoplastică, modelată după forma feței și a capului, te ajută să păstrezi aceeași poziție la fiecare ședință; este perforată, așa că vezi și respiri normal prin ea. Înainte de iradiere, o verificare imagistică pe aparat confirmă că totul coincide cu planul, iar masa corectează abaterile de ordinul milimetrilor. Iradierea în sine ține câteva minute și nu produce nicio senzație.",
+        "Masca termoplastică, modelată după forma feței și a capului, te ajută să păstrezi aceeași poziție la fiecare ședință; este perforată, așa că vezi și respiri normal prin ea. Înainte de iradiere, o verificare imagistică pe aparat confirmă că totul coincide cu planul, iar masa corectează abaterile de ordinul milimetrilor. Iradierea în sine ține câteva minute și nu produce nicio senzație. Decontarea tratamentului de radioterapie - informații despre documente și programare.",
       ],
     },
     {
