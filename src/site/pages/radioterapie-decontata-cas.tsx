@@ -441,7 +441,7 @@ export default function CasPage() {
         </div>
       </Plate>
 
-      <Plate tone="dark" fill={false}>
+      <Plate tone="dark" fill={false} mobileFlow>
         <section id="programare" className="mx-auto w-full max-w-3xl scroll-mt-24 px-5 py-20 sm:px-8 sm:py-24">
           <Eyebrow index="13" tone="soft">Programare</Eyebrow>
           <h2 className="mt-6 font-serif text-h2 leading-[1.08] text-paper">Ai primit o recomandare pentru radioterapie și vrei să afli dacă tratamentul poate fi decontat?</h2>
