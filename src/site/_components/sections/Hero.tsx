@@ -89,7 +89,7 @@ export function Hero() {
             className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-white"
           />
           <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 max-md:text-white sm:text-[18px]">
-            Ai primit o recomandare pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
+            <span className="max-md:block">Ai primit o recomandare</span>{" "}pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
             <Link href="/servicii" className="underline decoration-paper/40 max-md:decoration-current underline-offset-4 hover:decoration-paper max-md:hover:decoration-current">opțiuni de tratament</Link>{" "}
             ai, cum se desfășoară și care sunt pașii următori.
           </p>
