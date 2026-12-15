@@ -74,7 +74,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: site.defaultTitle },
       { name: "description", content: site.defaultDescription },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
-      { name: "keywords", content: "radioterapie piatra neamt" },
       { name: "publisher", content: site.metadataPublisher },
       { name: "apple-mobile-web-app-title", content: "Radioterapie" },
       { property: "og:title", content: site.defaultTitle },

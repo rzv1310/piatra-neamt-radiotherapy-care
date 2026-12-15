@@ -97,7 +97,7 @@ export function buildMetadata(input: PageMetaInput): Metadata {
     ...(hasAuthor ? { authors: [{ name: site.metadataPublisher }] } : {}),
     ...(isReviewed ? { reviewedBy: doctor.name } : {}),
     description: input.description,
-    keywords: input.keywords ? [...input.keywords] : undefined,
+    ...(input.path === "/" ? { keywords: ["radioterapie piatra neamt"] } : {}),
     ...(input.noIndex ? {} : { alternates: { canonical } }),
     openGraph: {
       title: plainTitle,

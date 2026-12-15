@@ -1,4 +1,4 @@
 # Sarcini curente
-- [x] Aplică tabelul de autor, revizor și editor numai etichetelor meta HTML.
-- [x] Verifică toate cele 22 de pagini, schemele neschimbate și testele.
+- [x] Păstrează eticheta keywords numai pe homepage.
+- [x] Verifică homepage-ul și absența etichetei pe celelalte 21 de pagini; rulează testele.
 - [ ] Profil Google: așteaptă crearea profilului de către proprietar; utilizatorul nu are încă unul.

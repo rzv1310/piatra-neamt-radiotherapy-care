@@ -20,7 +20,7 @@ export function toHead(m: Metadata) {
     add("name", "author", author.name);
   }
   add("name", "reviewedBy", m["reviewedBy"]);
-  add("name", "keywords", "radioterapie piatra neamt");
+  add("name", "keywords", Array.isArray(m["keywords"]) ? m["keywords"].join(", ") : m["keywords"]);
   const r = m["robots"];
   if (r) add("name", "robots", r.index === false || r.follow === false ? `${r.index === false ? "noindex" : "index"}, ${r.follow === false ? "nofollow" : "follow"}` : ROBOTS);
   const og = m["openGraph"] ?? {};
