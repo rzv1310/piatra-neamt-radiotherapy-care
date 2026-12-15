@@ -48,6 +48,21 @@
   --animate-marquee: marquee 38s linear infinite;
 }
 
+@keyframes hero-review-shine {
+  0%, 100% { opacity: 0; }
+  45% { opacity: 0.8; }
+}
+
+.hero-review-shine {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-review-shine {
+    animation: hero-review-shine 700ms ease-in-out 1;
+  }
+}
+
 :root {
   --text-display: clamp(2.85rem, 1.5rem + 6.4vw, 6rem);
   --text-h2: clamp(2.1rem, 1.3rem + 3.4vw, 3.5rem);

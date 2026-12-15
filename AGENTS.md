@@ -46,3 +46,4 @@ use the editor.
 - Plate's mobileFlow opt-in disables sticky positioning below 768px; use it for the doctor editorial section only. Why: keep its final link tappable before the next card, without changing other stacks.
 
 - Keep the homepage mobile headline independently top-positioned below 768px; retain desktop head alignment. Why: mobile title moves without shifting the contact details.
+- Anchor the homepage review row to the headline wrapper, below it on mobile and absolutely above it on desktop; animate only the decorative star overlay once with reduced-motion support. Why: reviews must not shift existing content or repeat their animation.

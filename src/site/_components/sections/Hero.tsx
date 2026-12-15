@@ -83,11 +83,24 @@ export function Hero() {
       {/* No top eyebrow: the floating header lockup occupies that corner. */}
       <div ref={textRef} className="plate-fill relative z-10 flex flex-col justify-end p-6 sm:p-10 md:p-14 md:[text-shadow:0_1px_18px_rgb(0_0_0/0.5)]">
         <div className="-mb-3 max-w-3xl sm:-mb-2 md:max-w-[60%] xl:max-w-3xl">
-          <TextReveal
-            as="h1"
-            text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
-            className="max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10 font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-white"
-          />
+          <div className="relative max-md:absolute max-md:inset-x-6 max-md:top-6 max-md:sm:inset-x-10">
+            <TextReveal
+              as="h1"
+              text={"Radioterapie în Piatra Neamț\ncu Dr. Tudor Ciobanu"}
+              className="font-serif text-[clamp(1.1rem,6vw,4rem)] md:text-[clamp(1.75rem,3.8vw,4rem)] leading-[1.06] tracking-[-0.015em] text-paper max-md:text-white"
+            />
+            <p aria-label="recenzii Google de 5 stele" className="mt-2 flex items-center gap-2 text-[13px] leading-5 text-paper [text-shadow:none] md:absolute md:bottom-[calc(100%+20px)] md:left-0 md:mt-0">
+              <span aria-hidden="true">recenzii Google de 5</span>
+              <span aria-hidden="true" className="flex gap-0.5 text-teal-deep">
+                {[0, 1, 2, 3, 4].map((star) => (
+                  <svg key={star} viewBox="0 0 24 24" className="size-4 shrink-0" fill="currentColor">
+                    <path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z" />
+                    <path className="hero-review-shine" style={{ animationDelay: `${star * 180}ms` }} fill="var(--color-paper)" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z" />
+                  </svg>
+                ))}
+              </span>
+            </p>
+          </div>
           <p className="mt-5 max-w-xl max-md:-translate-y-[55px] max-md:[@media(max-height:650px)]:leading-6 text-[17px] leading-7 text-paper/85 max-md:text-white sm:text-[18px]">
             <span className="max-md:block">Ai primit o recomandare</span>{" "}pentru radioterapie sau ai nevoie de o a doua opinie? Îți explic ce{" "}
             <Link href="/servicii" className="no-underline">opțiuni de tratament</Link>{" "}
