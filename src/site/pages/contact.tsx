@@ -26,15 +26,24 @@ const info: Array<[string, string, string | null]> = [
 export default function ContactPage() {
   const formCardRef = useRef<HTMLDivElement>(null);
   const [mapHeight, setMapHeight] = useState(400);
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
     const card = formCardRef.current;
     if (!card) return;
-    const update = () => setMapHeight(card.getBoundingClientRect().height);
+    const mobile = window.matchMedia("(max-width: 767px)");
+    const update = () => {
+      setMapHeight(card.getBoundingClientRect().height);
+      setIsMobile(mobile.matches);
+    };
     update();
     const observer = new ResizeObserver(update);
     observer.observe(card);
-    return () => observer.disconnect();
+    mobile.addEventListener("change", update);
+    return () => {
+      observer.disconnect();
+      mobile.removeEventListener("change", update);
+    };
   }, []);
 
   return (
@@ -101,10 +110,10 @@ export default function ContactPage() {
           </FadeIn>
         </Stagger>
       </div>
-      <div className="mx-auto w-full max-w-6xl pb-[30px] md:px-8">
-        <div className="mx-auto w-[70%] md:w-full">
+      <div className="mx-auto w-full max-w-6xl px-5 pb-[30px] sm:px-8">
+        <div className="mx-auto w-full">
           <div className="overflow-hidden rounded-[10px]">
-            <MapEmbed src={clinic.maps.embed} height={mapHeight} />
+            <MapEmbed src={clinic.maps.embed} height={isMobile ? mapHeight / 2 : mapHeight} />
           </div>
           <a
             href={clinic.maps.address}
@@ -115,7 +124,7 @@ export default function ContactPage() {
             Obține indicații
           </a>
         </div>
-        <FadeIn className="mt-10 px-5 md:px-0">
+        <FadeIn className="mt-10">
           <Breadcrumbs
             items={[{ href: "/", label: "Acasă" }, { label: "Contact și programare" }]}
           />
