@@ -169,7 +169,7 @@ const sources = [
   },
   {
     label: "Amethyst Piatra Neamț - Radioterapie și decontare CNAS",
-    href: "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/",
+    href: "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/radioterapie/",
   },
 ] as const;
 

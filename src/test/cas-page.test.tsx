@@ -128,7 +128,7 @@ describe("Radioterapie decontată prin CAS", () => {
     for (const href of [
       "https://cnas.ro/wp-content/uploads/2024/06/PROGRAMUL-NATIONAL-DE-ONCOLOGIE.pdf",
       "https://amethyst-radiotherapy.ro/pacienti/decontare-cnas/",
-      "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/",
+      "https://amethyst-radiotherapy.ro/centre-amethyst/piatra-neamt/radioterapie/",
     ]) {
       expect(container.querySelector(`a[href="${href}"]`)).toHaveAttribute("rel", expect.stringContaining("nofollow"));
     }
