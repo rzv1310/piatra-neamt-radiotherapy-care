@@ -147,6 +147,17 @@ export const casFaqs = [
   },
 ] as const;
 
+const tableOfContents = [
+  { label: "Cât costă radioterapia?", href: "#costuri" },
+  { label: "Cine poate beneficia?", href: "#eligibilitate" },
+  { label: "Documente necesare", href: "#documente" },
+  { label: "Bilet de trimitere", href: "#bilet-trimitere" },
+  { label: "Etapele tratamentului", href: "#etape" },
+  { label: "Întrebări frecvente", href: "#intrebari" },
+  { label: "Adresă și program", href: "#locatie" },
+  { label: "Programare", href: "#programare" },
+] as const;
+
 const sources = [
   {
     label: "Casa Națională de Asigurări de Sănătate - Programul Național de Oncologie",
@@ -163,18 +174,20 @@ const sources = [
 ] as const;
 
 function ContentSection({
+  id,
   index,
   eyebrow,
   title,
   children,
 }: {
+  id?: string;
   index: string;
   eyebrow: string;
   title: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className="mt-14 border-t border-line pt-12 sm:mt-16 sm:pt-14">
+    <section id={id} className="mt-14 scroll-mt-24 border-t border-line pt-12 sm:mt-16 sm:pt-14">
       <Eyebrow index={index}>{eyebrow}</Eyebrow>
       <h2 className="mt-4 max-w-4xl font-serif text-[clamp(1.8rem,1.35rem+1.7vw,2.8rem)] leading-[1.12] text-ink">{title}</h2>
       <div className="mt-6 max-w-3xl space-y-5 text-[16px] leading-8 text-muted">{children}</div>
@@ -228,12 +241,25 @@ export default function CasPage() {
             </div>
           </header>
 
+          <nav aria-label="Cuprins" className="mt-10 rounded-2xl border border-line bg-sand p-6 sm:p-8">
+            <h2 className="font-serif text-[24px] text-ink">Cuprins</h2>
+            <ol className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+              {tableOfContents.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className="text-[15px] font-semibold leading-7 text-teal-deep underline decoration-teal/40 underline-offset-4 transition-colors hover:decoration-teal">
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+
           <div className="mt-10">
             <Breadcrumbs items={[{ href: "/", label: "Acasă" }, { label: "Radioterapie decontată prin CAS" }]} />
             <ReviewedBy lastReviewed={CAS_LAST_REVIEWED} className="mt-4" />
           </div>
 
-          <ContentSection index="01" eyebrow="Costurile tratamentului" title="Cât costă radioterapia în Piatra Neamț?">
+          <ContentSection id="costuri" index="01" eyebrow="Costurile tratamentului" title="Cât costă radioterapia în Piatra Neamț?">
             <p>Una dintre primele întrebări pe care și le pune un pacient după ce primește recomandarea de radioterapie este dacă își va permite tratamentul. Mai ales atunci când află că ar putea avea nevoie de câteva săptămâni de ședințe.</p>
             <p>În Piatra Neamț, tratamentul de radioterapie poate fi efectuat fără ca pacientul eligibil să plătească ședințele de iradiere, prin decontarea serviciilor în cadrul Programului Național de Oncologie.</p>
             <p>Decontarea se realizează direct între furnizorul de servicii medicale și casa de asigurări de sănătate. Pentru serviciile acoperite integral prin program, nu trebuie să achiți tratamentul în avans și să soliciți ulterior recuperarea banilor.</p>
@@ -249,7 +275,7 @@ export default function CasPage() {
             </div>
           </ContentSection>
 
-          <ContentSection index="02" eyebrow="Eligibilitate" title="Cine poate beneficia de radioterapie gratuită prin CAS?">
+          <ContentSection id="eligibilitate" index="02" eyebrow="Eligibilitate" title="Cine poate beneficia de radioterapie gratuită prin CAS?">
             <p>Radioterapia decontată prin CAS se adresează pacienților cu afecțiuni oncologice pentru care există o indicație medicală de iradiere și care îndeplinesc condițiile de acces la program.</p>
             <p>În cadrul consultației, analizez diagnosticul, rezultatul biopsiei, investigațiile imagistice și tratamentele pe care le-ai urmat până în acel moment.</p>
             <p>În funcție de situația ta, radioterapia poate fi recomandată:</p>
@@ -278,7 +304,7 @@ export default function CasPage() {
             <p><Link href="/servicii" className="inline-flex items-center gap-2 font-semibold text-teal-deep underline-offset-4 hover:underline">Vezi toate tratamentele și tehnicile de radioterapie<ArrowIcon /></Link></p>
           </ContentSection>
 
-          <ContentSection index="04" eyebrow="Documente necesare" title="Ce acte trebuie să aduci pentru radioterapia prin CAS?">
+          <ContentSection id="documente" index="04" eyebrow="Documente necesare" title="Ce acte trebuie să aduci pentru radioterapia prin CAS?">
             <p>Poți începe prin a pregăti documentele pe care le-ai primit de la medicii care te-au diagnosticat sau te-au tratat până acum.</p>
             <p>Nu este nevoie să le ordonezi într-un anumit fel. Important este să am suficiente informații pentru a înțelege evoluția bolii și tratamentele efectuate.</p>
             <div className="grid max-w-none gap-5 lg:grid-cols-2">
@@ -292,7 +318,7 @@ export default function CasPage() {
             </div>
           </ContentSection>
 
-          <ContentSection index="05" eyebrow="Biletul de trimitere" title="Este necesar un bilet de trimitere pentru radioterapie?">
+          <ContentSection id="bilet-trimitere" index="05" eyebrow="Biletul de trimitere" title="Este necesar un bilet de trimitere pentru radioterapie?">
             <p>Depinde de serviciul medical pentru care te programezi.</p>
             <p>Pentru consultația de radioterapie în ambulatoriu, decontată prin CAS, este necesar, de regulă, un bilet de trimitere eliberat de medicul de familie sau de un medic specialist aflat în contract cu casa de asigurări.</p>
             <p>Pentru tratamentul de radioterapie efectuat prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicităm bilet de internare.</p>
@@ -300,7 +326,7 @@ export default function CasPage() {
             <p>Dacă nu știi ce tip de trimitere trebuie să ceri sau ai deja un bilet și vrei să afli dacă este potrivit, contactează cabinetul înainte de programare.</p>
           </ContentSection>
 
-          <ContentSection index="06" eyebrow="Etapele tratamentului" title="Cum începi radioterapia decontată prin CAS în Piatra Neamț?">
+          <ContentSection id="etape" index="06" eyebrow="Etapele tratamentului" title="Cum începi radioterapia decontată prin CAS în Piatra Neamț?">
             <ol className="max-w-none space-y-4">
               {steps.map((step, index) => (
                 <li key={step.title} className="grid gap-4 rounded-2xl border border-line bg-sand p-5 sm:grid-cols-[52px_1fr] sm:p-6">
@@ -347,7 +373,7 @@ export default function CasPage() {
       </Plate>
 
       <Plate tone="sand" fill={false} mobileFlow>
-        <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+        <section id="intrebari" className="mx-auto w-full max-w-6xl scroll-mt-24 px-5 py-16 sm:px-8 sm:py-20">
           <Eyebrow index="10">Întrebări frecvente</Eyebrow>
           <h2 className="mt-5 max-w-3xl font-serif text-h2 leading-[1.1] text-ink">Întrebări frecvente despre radioterapia decontată prin CAS</h2>
           <div className="mt-10"><FaqAccordion items={casFaqs} name="faq-radioterapie-decontata-cas" /></div>
@@ -373,7 +399,7 @@ export default function CasPage() {
             </div>
           </section>
 
-          <section className="mt-16 border-t border-line pt-14">
+          <section id="locatie" className="mt-16 scroll-mt-24 border-t border-line pt-14">
             <Eyebrow index="12">Locație</Eyebrow>
             <h2 className="mt-4 max-w-3xl font-serif text-h2 leading-[1.1] text-ink">Unde poți face radioterapie prin CAS în Piatra Neamț?</h2>
             <p className="mt-6 max-w-3xl text-[16px] leading-8 text-muted">Consultațiile cu Dr. Tudor Ciobanu au loc în Piatra Neamț, iar tratamentele de radioterapie decontate prin CNAS se efectuează în cadrul Centrului Medical Amethyst Piatra Neamț, furnizor aflat în contract cu sistemul public de asigurări de sănătate.</p>
@@ -395,7 +421,7 @@ export default function CasPage() {
       </Plate>
 
       <Plate tone="dark" fill={false}>
-        <section className="mx-auto w-full max-w-3xl px-5 py-20 sm:px-8 sm:py-24">
+        <section id="programare" className="mx-auto w-full max-w-3xl scroll-mt-24 px-5 py-20 sm:px-8 sm:py-24">
           <Eyebrow index="13" tone="soft">Programare</Eyebrow>
           <h2 className="mt-6 font-serif text-h2 leading-[1.08] text-paper">Ai primit o recomandare pentru radioterapie și vrei să afli dacă tratamentul poate fi decontat?</h2>
           <div className="mt-6 space-y-5 text-[16px] leading-8 text-paper/72">

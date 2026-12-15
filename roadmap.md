@@ -1,5 +1,11 @@
 # Lucrări curente
 
+## Cuprins pentru pagina Decontare CAS
+- [x] Cuprins cu cele opt linkuri imediat după introducere
+- [x] Identificatori pentru toate secțiunile vizate
+- [x] Salturi corecte și derulare lină, cu respectarea mișcării reduse
+- [x] Teste automate și verificare mobil/desktop
+
 ## Linkuri contextuale către Decontare CAS
 - [x] Linkurile cu ancorele cerute pe cele trei pagini de tratament
 - [x] Linkul într-un paragraf de introducere al paginii Afecțiuni, vizibil la derulare

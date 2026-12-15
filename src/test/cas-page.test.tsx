@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import CasPage, { CAS_LAST_REVIEWED, CAS_PATH, casFaqs, metadata } from "../site/pages/radioterapie-decontata-cas";
 import { DecontareCas } from "../site/_components/sections/DecontareCas";
@@ -30,6 +30,32 @@ describe("Radioterapie decontată prin CAS", () => {
       alternates: { canonical: "https://radioterapiepiatraneamt.ro/radioterapie-decontata-cas" },
     });
     expect(metadata).not.toHaveProperty("keywords");
+  });
+
+  it("places the requested table of contents immediately after the introduction", () => {
+    const { container } = render(<CasPage />);
+    const header = screen.getByRole("heading", { level: 1 }).closest("header");
+    const toc = screen.getByRole("navigation", { name: "Cuprins" });
+    const items = [
+      ["Cât costă radioterapia?", "costuri"],
+      ["Cine poate beneficia?", "eligibilitate"],
+      ["Documente necesare", "documente"],
+      ["Bilet de trimitere", "bilet-trimitere"],
+      ["Etapele tratamentului", "etape"],
+      ["Întrebări frecvente", "intrebari"],
+      ["Adresă și program", "locatie"],
+      ["Programare", "programare"],
+    ] as const;
+
+    expect(header?.nextElementSibling).toBe(toc);
+    expect(within(toc).getByRole("heading", { level: 2, name: "Cuprins" })).toBeInTheDocument();
+    expect(within(toc).getAllByRole("link")).toHaveLength(8);
+    for (const [label, id] of items) {
+      expect(within(toc).getByRole("link", { name: label })).toHaveAttribute("href", `#${id}`);
+      expect(container.querySelector(`#${id}`)).not.toBeNull();
+    }
+    const ids = Array.from(container.querySelectorAll("[id]")).map((element) => element.id);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
   it("places breadcrumbs and medical review between the header and treatment costs", () => {
