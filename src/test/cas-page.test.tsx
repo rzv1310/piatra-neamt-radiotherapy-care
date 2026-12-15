@@ -72,7 +72,9 @@ describe("Radioterapie decontată prin CAS", () => {
   it("renders the supplied sections, FAQs and treatment and condition links", () => {
     const { container } = render(<CasPage />);
     expect(screen.getByRole("heading", { level: 1, name: "Radioterapie decontată prin CAS în Piatra Neamț" })).toBeInTheDocument();
-    expect(screen.getAllByText("nu solicită bilet de internare.", { exact: false })).toHaveLength(1);
+    expect(screen.getAllByText("clinica nu solicită bilet de internare.", { exact: false })).toHaveLength(1);
+    expect(screen.queryByText(/Centrul Amethyst precizează/)).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Vreau să fiu sunat" })).toHaveAttribute("href", "/contact");
     expect(container.querySelectorAll("details")).toHaveLength(10);
     for (const href of [
       "/servicii/radioterapie-curativa",
@@ -106,7 +108,17 @@ describe("Radioterapie decontată prin CAS", () => {
 
   it("shows only linked treatment titles as bullets and removes the treatment location summary", () => {
     render(<CasPage />);
-    const treatmentList = screen.getByRole("list", { name: "Tipuri de radioterapie" });
+    const treatmentList = screen.getByRole("group", { name: "Tipuri de radioterapie" });
+    const groups = {
+      "În funcție de scopul tratamentului": ["Radioterapie curativă", "Radioterapie paliativă"],
+      "Tehnici de radioterapie": ["Radioterapie cu intensitate modulată (IMRT/VMAT)", "Radiochirurgie stereotaxică (SRS)", "Radioterapie stereotaxică (SRT/SBRT)"],
+      "Metode de ghidare și control al respirației": ["Radioterapie ghidată imagistic (IGRT)", "Tehnica retenției inspiratorii profunde (DIBH)"],
+    };
+    for (const [title, names] of Object.entries(groups)) {
+      expect(within(treatmentList).getByRole("heading", { level: 3, name: title })).toBeInTheDocument();
+      const list = within(treatmentList).getByRole("list", { name: title });
+      expect(within(list).getAllByRole("link").map((link) => link.textContent)).toEqual(names);
+    }
     expect(treatmentList.querySelectorAll("li")).toHaveLength(7);
     expect(treatmentList.querySelectorAll("a")).toHaveLength(7);
     expect(treatmentList).not.toHaveTextContent("Tratament cu intenție de vindecare");
@@ -116,7 +128,9 @@ describe("Radioterapie decontată prin CAS", () => {
 
   it("uses the revised scheduling step and initial-consultation answer", () => {
     render(<CasPage />);
-    expect(screen.getByText(/Mă suni la/)).toHaveTextContent("Mă suni la 0745 987 084 sau completezi formularul de programare.");
+    const step = screen.getByText(/Mă poți suna la/);
+    expect(step).toHaveTextContent("Mă poți suna la 0745 987 084 sau poți completa formularul pentru a fi contactat în vederea programării.");
+    expect(within(step).getByRole("link", { name: "formularul" })).toHaveAttribute("href", "/contact");
     expect(casFaqs).toContainEqual({
       q: "Consultația inițială de radioterapie este decontată?",
       a: "Consultația în ambulatoriu este decontată prin CAS în condițiile aplicabile furnizorului și în baza documentelor necesare.",

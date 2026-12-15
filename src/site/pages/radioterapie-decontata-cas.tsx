@@ -26,14 +26,29 @@ export const metadata: Metadata = buildMetadata({
   modifiedTime: CAS_LAST_REVIEWED,
 });
 
-const treatments = [
-  { title: "Radioterapie curativă", href: "/servicii/radioterapie-curativa" },
-  { title: "Radioterapie paliativă", href: "/servicii/radioterapie-paliativa" },
-  { title: "Radioterapie IMRT / VMAT", href: "/servicii/imrt-vmat" },
-  { title: "Radiochirurgie stereotaxică SRS", href: "/servicii/srs" },
-  { title: "Radioterapie stereotaxică SRT / SBRT", href: "/servicii/srt-sbrt" },
-  { title: "Radioterapie ghidată imagistic IGRT", href: "/servicii/igrt" },
-  { title: "DIBH - Tehnica retenției inspiratorii profunde", href: "/servicii/dibh" },
+const treatmentGroups = [
+  {
+    title: "În funcție de scopul tratamentului",
+    items: [
+      { title: "Radioterapie curativă", href: "/servicii/radioterapie-curativa" },
+      { title: "Radioterapie paliativă", href: "/servicii/radioterapie-paliativa" },
+    ],
+  },
+  {
+    title: "Tehnici de radioterapie",
+    items: [
+      { title: "Radioterapie cu intensitate modulată (IMRT/VMAT)", href: "/servicii/imrt-vmat" },
+      { title: "Radiochirurgie stereotaxică (SRS)", href: "/servicii/srs" },
+      { title: "Radioterapie stereotaxică (SRT/SBRT)", href: "/servicii/srt-sbrt" },
+    ],
+  },
+  {
+    title: "Metode de ghidare și control al respirației",
+    items: [
+      { title: "Radioterapie ghidată imagistic (IGRT)", href: "/servicii/igrt" },
+      { title: "Tehnica retenției inspiratorii profunde (DIBH)", href: "/servicii/dibh" },
+    ],
+  },
 ] as const;
 
 const treatedConditions = [
@@ -53,7 +68,7 @@ const administrativeDocuments = [
 ];
 
 const medicalDocuments = [
-  "Rezultatul biopsiei sau al examenului histopatologic.",
+  "Rezultatul examenului histopatologic al probei prelevate la biopsie sau în timpul operației, dacă este disponibil.",
   "Rezultatele analizelor imunohistochimice, dacă au fost efectuate.",
   "Rapoartele investigațiilor imagistice (CT, RMN, PET-CT) și imaginile disponibile pe CD, pe DVD sau printr-un link.",
   "Scrisorile medicale și biletele de externare.",
@@ -66,12 +81,12 @@ const medicalDocuments = [
 const steps = [
   {
     title: "Soliciți o programare",
-    body: <>Mă suni la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau completezi <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact">formularul de programare</Link>.</>,
+    body: <>Mă poți suna la <a className="font-semibold text-teal-deep underline-offset-4 hover:underline" href={`tel:${clinic.contact.phoneHref}`}>{phoneDisplay}</a> sau poți completa <Link className="font-semibold text-teal-deep underline-offset-4 hover:underline" href="/contact">formularul</Link> pentru a fi contactat în vederea programării.</>,
     extra: "Poți solicita o consultație și dacă ai primit deja o recomandare de radioterapie într-un alt centru medical.",
   },
   {
     title: "Vii la consultația de radioterapie",
-    body: "Analizez documentele medicale, investigațiile și tratamentele pe care le-ai urmat. Discutăm despre indicația de radioterapie, beneficiile pe care le putem urmări și posibilele efecte secundare.",
+    body: "Analizez documentele medicale, investigațiile și tratamentele pe care le-ai urmat. Discutăm despre motivele pentru care ți se recomandă radioterapia, beneficiile așteptate și posibilele efecte secundare.",
     extra: "Îți explic dacă radioterapia este potrivită în cazul tău și ce alte opțiuni există.",
   },
   {
@@ -80,7 +95,7 @@ const steps = [
   },
   {
     title: "Se efectuează CT-ul de simulare",
-    body: "Stabilim poziția în care vei efectua ședințele de radioterapie. Imaginile obținute sunt folosite pentru identificarea zonei care trebuie tratată și a organelor pe care trebuie să le protejăm.",
+    body: "Stabilim poziția în care vei sta în timpul ședințelor de radioterapie. Imaginile obținute sunt folosite pentru identificarea zonei care trebuie tratată și a organelor pe care trebuie să le protejăm.",
   },
   {
     title: "Se pregătește planul individual de tratament",
@@ -261,8 +276,8 @@ export default function CasPage() {
           <ContentSection id="costuri" index="01" eyebrow="Costurile tratamentului" title="Cât costă radioterapia în Piatra Neamț?">
             <p>Dacă ți s-a recomandat radioterapie, probabil te întrebi cât va costa tratamentul, mai ales dacă ședințele se întind pe mai multe săptămâni.</p>
             <p>În Piatra Neamț, tratamentul de radioterapie poate fi efectuat fără ca pacientul eligibil să plătească ședințele de iradiere, prin decontarea serviciilor în cadrul Programului Național de Oncologie.</p>
-            <p>Decontarea se realizează direct între furnizorul de servicii medicale și casa de asigurări de sănătate. Pentru serviciile acoperite integral prin program, nu trebuie să achiți tratamentul în avans și să soliciți ulterior recuperarea banilor.</p>
-            <p>Consultațiile, investigațiile suplimentare și alte servicii medicale pot avea condiții diferite de decontare. De aceea, este bine să verifici aceste aspecte înainte de programare.</p>
+            <p>Pentru ședințele decontate integral, nu plătești în avans. Centrul decontează serviciile direct cu casa de asigurări de sănătate.</p>
+            <p>Consultațiile, investigațiile suplimentare și alte servicii medicale pot avea condiții diferite de decontare. Întreabă la programare ce servicii sunt decontate și cât costă celelalte.</p>
             <div className="rounded-2xl border border-line bg-sand p-6 sm:p-8">
               <h3 className="font-serif text-[24px] text-ink">Pe scurt</h3>
               <ul className="mt-5 space-y-4 text-[15px] leading-7">
@@ -285,21 +300,28 @@ export default function CasPage() {
               <li>în asociere cu alte tratamente oncologice;</li>
               <li>pentru ameliorarea durerii sau a altor simptome provocate de boală.</li>
             </ul>
-            <p>Dacă ai deja o recomandare de la medicul oncolog sau de la chirurg, adu-o la consultație. Dacă încă nu știi dacă ai nevoie de radioterapie, putem discuta această posibilitate pe baza documentelor medicale pe care le ai.</p>
+            <p>Dacă ai deja o recomandare de la medicul oncolog sau de la chirurg, adu-o la consultație. Dacă ai nelămuriri, putem analiza împreună dosarul medical pentru a vedea dacă radioterapia este potrivită pentru tine.</p>
             <p>Vezi <Link href="/afectiuni" className="font-semibold text-teal-deep underline-offset-4 hover:underline">afecțiunile pentru care se poate recomanda radioterapia</Link></p>
           </ContentSection>
 
           <ContentSection index="03" eyebrow="Servicii medicale" title="Ce tipuri de radioterapie pot fi decontate?">
             <p>Tehnica de radioterapie este aleasă în funcție de localizarea tumorii, dimensiunea acesteia, organele aflate în apropiere și obiectivul tratamentului.</p>
             <p>În Piatra Neamț sunt disponibile mai multe tehnici de radioterapie externă, inclusiv tehnici moderne de iradiere cu intensitate modulată și tratamente stereotaxice.</p>
-            <ul aria-label="Tipuri de radioterapie" className="list-disc space-y-3 pl-5">
-              {treatments.map((treatment) => (
-                <li key={treatment.href}>
-                  <Link href={treatment.href} className="font-semibold text-teal-deep underline-offset-4 hover:underline">{treatment.title}</Link>
-                </li>
+            <div role="group" aria-label="Tipuri de radioterapie" className="space-y-6">
+              {treatmentGroups.map((group) => (
+                <div key={group.title}>
+                  <h3 className="font-serif text-[20px] leading-tight text-ink">{group.title}</h3>
+                  <ul aria-label={group.title} className="mt-3 list-disc space-y-3 pl-5">
+                    {group.items.map((treatment) => (
+                      <li key={treatment.href}>
+                        <Link href={treatment.href} className="font-semibold text-teal-deep underline-offset-4 hover:underline">{treatment.title}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
-            <p>Disponibilitatea și condițiile de decontare pentru procedura recomandată se confirmă individual, înainte de începerea tratamentului.</p>
+            </div>
+            <p>Înainte să începi tratamentul, întreabă centrul dacă procedura recomandată este disponibilă și dacă poate fi decontată în cazul tău.</p>
             <p><Link href="/servicii" className="inline-flex items-center gap-2 font-semibold text-teal-deep underline-offset-4 hover:underline">Vezi toate tratamentele și tehnicile de radioterapie<ArrowIcon /></Link></p>
           </ContentSection>
 
@@ -320,7 +342,7 @@ export default function CasPage() {
           <ContentSection id="bilet-trimitere" index="05" eyebrow="Biletul de trimitere" title="Este necesar un bilet de trimitere pentru radioterapie?">
             <p>Depinde de serviciul medical pentru care te programezi.</p>
             <p>Pentru consultația de radioterapie în ambulatoriu, decontată prin CAS, este necesar, de regulă, un bilet de trimitere eliberat de medicul de familie sau de un medic specialist aflat în contract cu casa de asigurări.</p>
-            <p>Centrul Amethyst precizează că pentru radioterapia efectuată prin Programul Național de Oncologie, în regim de spitalizare de zi, nu solicită bilet de internare.</p>
+            <p>Pentru radioterapia efectuată prin Programul Național de Oncologie, în regim de spitalizare de zi, clinica nu solicită bilet de internare.</p>
             <p>Recomandarea medicală, documentele care confirmă diagnosticul și verificarea eligibilității rămân importante pentru stabilirea tratamentului.</p>
             <p>Dacă nu știi ce tip de trimitere trebuie să ceri sau ai deja un bilet și vrei să afli dacă este potrivit, contactează cabinetul înainte de programare.</p>
           </ContentSection>
@@ -345,7 +367,7 @@ export default function CasPage() {
             <p>Intervalul dintre consultație și prima ședință depinde de mai mulți factori:</p>
             <ul className="list-disc space-y-2 pl-5">{durationFactors.map((factor) => <li key={factor}>{factor}</li>)}</ul>
             <p>În timpul consultației, îți explic ce etape mai sunt necesare în cazul tău și când ar fi indicat să începi tratamentul.</p>
-            <p>Dacă ai primit o recomandare de radioterapie cu caracter urgent, menționează acest lucru atunci când soliciți programarea.</p>
+            <p>Dacă medicul ți-a recomandat să începi urgent radioterapia, spune-mi acest lucru când mă contactezi.</p>
           </ContentSection>
 
           <ContentSection index="08" eyebrow="Afecțiuni tratate" title="Pentru ce tipuri de cancer se poate recomanda radioterapia?">
@@ -359,7 +381,7 @@ export default function CasPage() {
                 </li>
               ))}
             </ul>
-            <p>Lista nu cuprinde toate situațiile în care radioterapia poate fi indicată. Dacă diagnosticul tău nu se regăsește aici, poți solicita o evaluare pentru a afla dacă acest tratament poate avea un rol în cazul tău.</p>
+            <p>Lista nu cuprinde toate situațiile în care radioterapia poate fi indicată. Dacă diagnosticul tău nu apare în listă, poți solicita o evaluare pentru a afla dacă radioterapia te poate ajuta.</p>
           </ContentSection>
 
           <ContentSection index="09" eyebrow="Pacienți din alte localități" title="Pot face radioterapie în Piatra Neamț dacă sunt asigurat în alt județ?">
@@ -429,7 +451,7 @@ export default function CasPage() {
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button href={`tel:${clinic.contact.phoneHref}`} variant="light">Sună la {phoneDisplay}<ArrowIcon /></Button>
-            <Button href="/contact" variant="outline">Solicită o programare online</Button>
+            <Button href="/contact" variant="outline">Vreau să fiu sunat</Button>
           </div>
         </section>
       </Plate>
