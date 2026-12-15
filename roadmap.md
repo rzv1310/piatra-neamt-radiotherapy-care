@@ -31,4 +31,9 @@
 - [x] Răspuns FAQ sincronizat în schema paginii
 - [x] Teste automate și verificare mobil/desktop
 
+## Poziționare breadcrumb și revizuire CAS
+- [x] Breadcrumb deasupra secțiunii Costurile tratamentului
+- [x] Revizuirea medicală imediat sub breadcrumb
+- [x] Teste automate și verificare mobil/desktop
+
 Primirea efectivă a solicitărilor rămâne de verificat după republicarea pe Netlify.

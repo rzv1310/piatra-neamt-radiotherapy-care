@@ -203,9 +203,7 @@ export default function CasPage() {
     <>
       <Plate tone="page" fill={false} mobileFlow>
         <article className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-          <Breadcrumbs items={[{ href: "/", label: "Acasă" }, { label: "Radioterapie decontată prin CAS" }]} />
-
-          <header className="mt-8 border-y border-line py-10">
+          <header className="border-y border-line py-10">
             <Eyebrow>Decontare CAS</Eyebrow>
             <h1 className="mt-4 max-w-4xl font-serif text-[clamp(2.2rem,1.55rem+3vw,4rem)] leading-[1.04] text-ink">Radioterapie decontată prin CAS în Piatra Neamț</h1>
             <div className="mt-7 grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
@@ -214,7 +212,6 @@ export default function CasPage() {
                 <p>Îți explic ce documente sunt necesare, cum se face programarea și ce pași ai de parcurs până la prima ședință de tratament.</p>
               </div>
               <div>
-                <ReviewedBy lastReviewed={CAS_LAST_REVIEWED} />
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                   <Button href={`tel:${clinic.contact.phoneHref}`}>Sună pentru programare<ArrowIcon /></Button>
                   <a
@@ -231,6 +228,11 @@ export default function CasPage() {
               </div>
             </div>
           </header>
+
+          <div className="mt-10">
+            <Breadcrumbs items={[{ href: "/", label: "Acasă" }, { label: "Radioterapie decontată prin CAS" }]} />
+            <ReviewedBy lastReviewed={CAS_LAST_REVIEWED} className="mt-4" />
+          </div>
 
           <ContentSection index="01" eyebrow="Costurile tratamentului" title="Cât costă radioterapia în Piatra Neamț?">
             <p>Una dintre primele întrebări pe care și le pune un pacient după ce primește recomandarea de radioterapie este dacă își va permite tratamentul. Mai ales atunci când află că ar putea avea nevoie de câteva săptămâni de ședințe.</p>

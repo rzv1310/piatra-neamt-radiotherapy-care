@@ -32,6 +32,17 @@ describe("Radioterapie decontată prin CAS", () => {
     expect(metadata).not.toHaveProperty("keywords");
   });
 
+  it("places breadcrumbs and medical review between the header and treatment costs", () => {
+    render(<CasPage />);
+    const heading = screen.getByRole("heading", { level: 1 });
+    const breadcrumbs = screen.getByRole("navigation", { name: "Breadcrumb" });
+    const reviewed = screen.getByText(/^Revizuit medical de/);
+    const costs = screen.getByRole("heading", { level: 2, name: "Cât costă radioterapia în Piatra Neamț?" });
+    expect(heading.compareDocumentPosition(breadcrumbs) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(breadcrumbs.nextElementSibling).toBe(reviewed);
+    expect(reviewed.compareDocumentPosition(costs) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it("renders the supplied sections, FAQs and treatment and condition links", () => {
     const { container } = render(<CasPage />);
     expect(screen.getByRole("heading", { level: 1, name: "Radioterapie decontată prin CAS în Piatra Neamț" })).toBeInTheDocument();
